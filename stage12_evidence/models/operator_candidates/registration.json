@@ -1,0 +1,63 @@
+{
+  "candidates": [
+    {
+      "path": "stage12_evidence/models/operator_candidates/candidate_0.json",
+      "sha256": "24ab39ddae307c9c3c808c11fe3da76572f4485ef50033ee6ec5d7ca22ff7183"
+    },
+    {
+      "path": "stage12_evidence/models/operator_candidates/candidate_1.json",
+      "sha256": "179e836c68553a4a70f7fb17575d9bca48ab6e8cab8a911b222695fa6c40ee27"
+    },
+    {
+      "path": "stage12_evidence/models/operator_candidates/candidate_2.json",
+      "sha256": "7e03dfc759c33b9e7c81900ceb63059aa890d91528b63074932d4335ff9a9712"
+    },
+    {
+      "path": "stage12_evidence/models/operator_candidates/candidate_3.json",
+      "sha256": "e9425f8e7644288ae189c14cfd5d210b30128673da5fa781aded1325febe048b"
+    },
+    {
+      "path": "stage12_evidence/models/operator_candidates/candidate_4.json",
+      "sha256": "fd6a3dc11f9bcc7a30883bd110bf9cfa14c11c15682567f7db95a93b7a1ed05a"
+    },
+    {
+      "path": "stage12_evidence/models/operator_candidates/candidate_5.json",
+      "sha256": "d645f441efe4ea02e1949a704cf11ccb074b94dd961adec51d3f0ddeadb27ed3"
+    }
+  ],
+  "development_seeds": [
+    2201,
+    2202,
+    2203,
+    2204,
+    2205,
+    2206,
+    2207,
+    2208,
+    2209,
+    2210,
+    2211,
+    2212
+  ],
+  "evaluation_seeds_excluded": [
+    42,
+    73
+  ],
+  "audit_seeds_excluded": [
+    3101,
+    3102,
+    3103,
+    3104,
+    3105,
+    3106,
+    3107,
+    3108,
+    3109,
+    3110,
+    3111,
+    3112
+  ],
+  "selection_metric": "Per-demand paired all-vehicle time loss and waiting, conditional on all arrivals and zero ICV collisions",
+  "selected_operator": null,
+  "measured_gain": null
+}

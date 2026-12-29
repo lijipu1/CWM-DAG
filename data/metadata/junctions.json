@@ -1,0 +1,1888 @@
+{
+  "geojson": {
+    "junctions": [
+      {
+        "center": {
+          "lat": 29.520105796473153,
+          "lon": 106.3268342999923
+        },
+        "gate_count": 14,
+        "gates": [
+          {
+            "center": {
+              "lat": 29.519912377838573,
+              "lon": 106.32683364980736
+            },
+            "id": "{f2ca0cd8-2fec-4899-af25-1363c946c6f6}",
+            "lane_id": "{6378e949-8c5b-45e4-a0fa-e59a1de2a886}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.520056301503693,
+              "lon": 106.32665440464378
+            },
+            "id": "{aa9d71f5-bfb6-4e05-b980-dbb9dcf804f2}",
+            "lane_id": "{473a2e2c-e031-41f5-b58d-d6b7a9be1417}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.52029826602538,
+              "lon": 106.3267982857839
+            },
+            "id": "{ede4730d-6916-4e82-b0da-2626265a576f}",
+            "lane_id": "{495cbf44-57e2-4e57-af0a-9b5d1a45eca0}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.519912350277664,
+              "lon": 106.32686733344579
+            },
+            "id": "{cffbd99f-e148-4742-bc9e-e9b7c000fb96}",
+            "lane_id": "{77c92333-969a-4117-8560-47811f9e18f5}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.520120965834835,
+              "lon": 106.32703078493424
+            },
+            "id": "{d70b8072-8a2a-43b0-baa6-a5d885862590}",
+            "lane_id": "{f702275c-6874-46e1-af5c-890690b37935}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.51991235027763,
+              "lon": 106.32686733348967
+            },
+            "id": "{229293e0-0877-402d-aa0f-b8710ddb5d5f}",
+            "lane_id": "{f7aeac4d-a540-4188-a004-fc72e4c1a634}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.52029826602538,
+              "lon": 106.3267982857839
+            },
+            "id": "{f5983d4a-bfa9-4aaf-a3a9-dd121bb82932}",
+            "lane_id": "{2d341e8f-d10d-44f7-9760-9741dfd7476b}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.52008885105743,
+              "lon": 106.32665455254647
+            },
+            "id": "{d4d8085e-1822-4556-aa68-6b2c5ede848c}",
+            "lane_id": "{1c106e20-c864-4283-b608-ecdfffddca0c}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.520120965834835,
+              "lon": 106.32703078493424
+            },
+            "id": "{cf8f6ca8-301c-4bcf-a0fa-604b191da74a}",
+            "lane_id": "{da98fd29-701c-4701-bb17-1cbbafac61f2}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.52015419831543,
+              "lon": 106.3270306782361
+            },
+            "id": "{3c8b366c-2a92-4703-b7fd-81574d2d3d04}",
+            "lane_id": "{60f85d1b-8845-4396-994a-df9abfb6afc6}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.520056301503693,
+              "lon": 106.32665440464378
+            },
+            "id": "{4f540fa0-0f40-4091-a568-fbcc6a36365d}",
+            "lane_id": "{68ee52a0-151d-4250-82ad-d1fabae15e0a}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.52008885105743,
+              "lon": 106.32665455254647
+            },
+            "id": "{2c30aa77-3ea7-421e-a1fc-eb684d8d391d}",
+            "lane_id": "{87ac6b0d-7f04-4ca9-a8a2-34bbf8c7d917}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.520298266286222,
+              "lon": 106.32683385434866
+            },
+            "id": "{9338aa41-ec6d-4698-8529-7b2db7602b27}",
+            "lane_id": "{31a79476-b19e-4c5a-89d6-7f69e83227a2}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.52015419831543,
+              "lon": 106.3270306782361
+            },
+            "id": "{94098d21-62b3-4154-8697-7302f1f0ccc0}",
+            "lane_id": "{28ba849f-464e-444c-bf78-8d0741953472}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          }
+        ],
+        "id": "{ba691b08-25b0-4f1f-a85f-2e33e86426a6}",
+        "lane_count": 14,
+        "lanes": [
+          "{f7aeac4d-a540-4188-a004-fc72e4c1a634}",
+          "{2d341e8f-d10d-44f7-9760-9741dfd7476b}",
+          "{da98fd29-701c-4701-bb17-1cbbafac61f2}",
+          "{31a79476-b19e-4c5a-89d6-7f69e83227a2}",
+          "{77c92333-969a-4117-8560-47811f9e18f5}",
+          "{473a2e2c-e031-41f5-b58d-d6b7a9be1417}",
+          "{f702275c-6874-46e1-af5c-890690b37935}",
+          "{28ba849f-464e-444c-bf78-8d0741953472}",
+          "{495cbf44-57e2-4e57-af0a-9b5d1a45eca0}",
+          "{87ac6b0d-7f04-4ca9-a8a2-34bbf8c7d917}",
+          "{68ee52a0-151d-4250-82ad-d1fabae15e0a}",
+          "{1c106e20-c864-4283-b608-ecdfffddca0c}",
+          "{6378e949-8c5b-45e4-a0fa-e59a1de2a886}",
+          "{60f85d1b-8845-4396-994a-df9abfb6afc6}"
+        ],
+        "opendrive_junction_candidates": [
+          "67",
+          "99"
+        ],
+        "turn_relation_counts": {
+          "Left": 4,
+          "Right": 4,
+          "Straight": 6
+        }
+      },
+      {
+        "center": {
+          "lat": 29.520104197920787,
+          "lon": 106.32284731706235
+        },
+        "gate_count": 16,
+        "gates": [
+          {
+            "center": {
+              "lat": 29.52020009689577,
+              "lon": 106.3231172616756
+            },
+            "id": "{52a9dbb1-2d67-462d-adbb-76c8c6652552}",
+            "lane_id": "{d8526165-212a-42fd-aaa7-36de6f8c0a0e}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.520337905324347,
+              "lon": 106.32284930853757
+            },
+            "id": "{ab9c5b60-d0cb-46db-b0d5-cee5080b2ecf}",
+            "lane_id": "{d05c45b0-5339-41f8-9e36-e88e5a18d73b}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.52007111937546,
+              "lon": 106.32257900541916
+            },
+            "id": "{88d060a8-6f29-4a9e-b759-06f18675bc46}",
+            "lane_id": "{6e493c40-b32e-4dc4-9e1b-4dde7c8f11e7}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.520038735160373,
+              "lon": 106.32257900871039
+            },
+            "id": "{cebe2e27-e03c-409a-8573-3a8717a584f4}",
+            "lane_id": "{dca5fc78-bed9-4301-a1b6-63e71e06a307}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.520135978724777,
+              "lon": 106.3231176557425
+            },
+            "id": "{33296830-2331-49ae-b76b-43293197c203}",
+            "lane_id": "{f7669250-3b81-43dc-8f2e-b2973ca5ad5a}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.520169642659496,
+              "lon": 106.32311744884579
+            },
+            "id": "{0212601c-e3a0-4e58-a27a-d55d0aa33c17}",
+            "lane_id": "{63b4daaf-8502-4141-addb-6d46717cd55c}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.51986460273701,
+              "lon": 106.32295607917577
+            },
+            "id": "{72059566-7b87-4b22-a9dd-ca0502a9c10f}",
+            "lane_id": "{57a0fe77-4e2f-4eeb-8fd8-eaf90adc8d36}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.520102746738388,
+              "lon": 106.32311785998434
+            },
+            "id": "{3a03d431-551f-4206-b1a1-aced48a1b09e}",
+            "lane_id": "{519b8127-16ce-4b54-bd33-7d898ee48061}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.520336834338377,
+              "lon": 106.32274100875492
+            },
+            "id": "{c9af178b-9df1-4813-ae63-878013a376c4}",
+            "lane_id": "{e286a73e-0978-4d79-ac93-2976c42900d0}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.520105351406528,
+              "lon": 106.32257900194011
+            },
+            "id": "{2056160d-d33b-4331-b3d0-976ef876b48e}",
+            "lane_id": "{85c70ced-6c0b-4355-94cf-232d21f46b61}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.5203371913435,
+              "lon": 106.32277710868222
+            },
+            "id": "{10b896f1-6153-4413-875e-f1982f7d6b7d}",
+            "lane_id": "{0f68602a-75a5-4670-89c3-85dc0ebac6ba}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.51986507985861,
+              "lon": 106.32288387710196
+            },
+            "id": "{ca5c1996-97ab-412e-a20b-dd9cd8d52338}",
+            "lane_id": "{d9a13f66-8b85-4389-a83b-acd1f6dcb8f0}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.520337548338826,
+              "lon": 106.32281320860977
+            },
+            "id": "{0b0baafe-0b8b-47c7-854b-45a32b81e7e5}",
+            "lane_id": "{e974a890-157e-451c-bf18-65405e92c12b}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.519864841302923,
+              "lon": 106.32291997813894
+            },
+            "id": "{f2840b07-d119-42da-97c9-c459a88528d7}",
+            "lane_id": "{454feaa6-19ce-4585-85f1-4141a997999f}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.519865318404065,
+              "lon": 106.32284777606479
+            },
+            "id": "{1760c4eb-3afb-4d8c-9a74-04cc005177c1}",
+            "lane_id": "{a74149ea-e8c7-40a3-acfd-067d88439731}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.520007043870685,
+              "lon": 106.3225790119312
+            },
+            "id": "{1deb0102-f178-45f4-8602-b89beff19ead}",
+            "lane_id": "{2370c1d9-6a58-40fa-b64a-b9af069fa2a9}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          }
+        ],
+        "id": "{d811da15-e580-4eef-a639-c72fe2c11ba6}",
+        "lane_count": 16,
+        "lanes": [
+          "{f7669250-3b81-43dc-8f2e-b2973ca5ad5a}",
+          "{0f68602a-75a5-4670-89c3-85dc0ebac6ba}",
+          "{63b4daaf-8502-4141-addb-6d46717cd55c}",
+          "{85c70ced-6c0b-4355-94cf-232d21f46b61}",
+          "{57a0fe77-4e2f-4eeb-8fd8-eaf90adc8d36}",
+          "{dca5fc78-bed9-4301-a1b6-63e71e06a307}",
+          "{a74149ea-e8c7-40a3-acfd-067d88439731}",
+          "{e286a73e-0978-4d79-ac93-2976c42900d0}",
+          "{d8526165-212a-42fd-aaa7-36de6f8c0a0e}",
+          "{6e493c40-b32e-4dc4-9e1b-4dde7c8f11e7}",
+          "{454feaa6-19ce-4585-85f1-4141a997999f}",
+          "{519b8127-16ce-4b54-bd33-7d898ee48061}",
+          "{d9a13f66-8b85-4389-a83b-acd1f6dcb8f0}",
+          "{d05c45b0-5339-41f8-9e36-e88e5a18d73b}",
+          "{e974a890-157e-451c-bf18-65405e92c12b}",
+          "{2370c1d9-6a58-40fa-b64a-b9af069fa2a9}"
+        ],
+        "opendrive_junction_candidates": [
+          "82"
+        ],
+        "turn_relation_counts": {
+          "Left": 4,
+          "Right": 4,
+          "Straight": 8
+        }
+      },
+      {
+        "center": {
+          "lat": 29.51791824178522,
+          "lon": 106.32684365133338
+        },
+        "gate_count": 14,
+        "gates": [
+          {
+            "center": {
+              "lat": 29.51785750964919,
+              "lon": 106.3266726902518
+            },
+            "id": "{3f6557d6-cd99-470c-bf21-0a14a1a62506}",
+            "lane_id": "{980c68aa-3a2d-4d93-abb5-635d1d1bb3fc}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.51770939005685,
+              "lon": 106.3268354122357
+            },
+            "id": "{be35c54c-0c7c-4b52-9b60-d1b84f884847}",
+            "lane_id": "{4defcd70-0ee2-457e-aa82-369551a78fa0}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.51789266456332,
+              "lon": 106.3266691931309
+            },
+            "id": "{52808f48-119e-44d7-820a-75343616bddb}",
+            "lane_id": "{cf73e78a-04c5-432f-a9f1-a190082e19f0}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.51798786345823,
+              "lon": 106.32704984904494
+            },
+            "id": "{4563b28f-73c6-48d3-af88-958940b099c3}",
+            "lane_id": "{51385082-dcfe-48af-a274-0c0c53233cac}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.51785750964919,
+              "lon": 106.3266726902518
+            },
+            "id": "{f7140efe-ebab-4919-a537-45ce6f046cef}",
+            "lane_id": "{89b7e576-1174-4a5c-9f74-6af9c3b57021}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.517954012747037,
+              "lon": 106.32705331275376
+            },
+            "id": "{6cd7a836-4964-4a92-bc10-4c179ab72db0}",
+            "lane_id": "{e4bccf64-5b6a-4bb4-a08d-53bb7325a649}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.518128570684198,
+              "lon": 106.3268015840433
+            },
+            "id": "{b5c448f6-60f7-4ea4-a514-25fe693c5cfe}",
+            "lane_id": "{3e011b30-ba79-49a6-bebf-7922ed4ee033}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.51789266456332,
+              "lon": 106.3266691931309
+            },
+            "id": "{6be85840-cea9-407e-9695-f3009fc47811}",
+            "lane_id": "{1759c47d-f269-44e1-9648-467f2df0d38e}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.517708891067436,
+              "lon": 106.32686915170767
+            },
+            "id": "{c3040fe6-a72c-4cfa-aa66-5d3bb240a8b2}",
+            "lane_id": "{0f49fe2b-2969-4142-9b10-2cfcaf77a803}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.517954012747037,
+              "lon": 106.32705331275376
+            },
+            "id": "{6acc06c4-2ef5-457c-8670-5a41ab574856}",
+            "lane_id": "{c858a46a-5c86-47fb-ab8d-fa57ceaf221f}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.517708891059094,
+              "lon": 106.32686915227163
+            },
+            "id": "{3adcaa5c-e697-4efa-a78a-af8a76ef3a22}",
+            "lane_id": "{e4d2e81a-20c9-4a34-b250-3db763393f72}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.518128570684198,
+              "lon": 106.3268015840433
+            },
+            "id": "{e052a3f6-73bf-4dc0-92e5-19acc0ca7682}",
+            "lane_id": "{f9e1d8c5-212e-4675-b48d-d8f384d4f97b}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.51798786345823,
+              "lon": 106.32704984904494
+            },
+            "id": "{0cf4a761-a76c-4546-81ac-a506185372a3}",
+            "lane_id": "{cd317899-56cf-48db-8054-34778ac6bba4}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.518128909114743,
+              "lon": 106.32683642895495
+            },
+            "id": "{aa361385-fc42-4915-a304-a81cfffddf75}",
+            "lane_id": "{dc61ac66-0c35-4836-b201-d80ef1a73227}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          }
+        ],
+        "id": "{3ac9bb9b-22a4-40c8-9256-b277e4b91d13}",
+        "lane_count": 14,
+        "lanes": [
+          "{980c68aa-3a2d-4d93-abb5-635d1d1bb3fc}",
+          "{3e011b30-ba79-49a6-bebf-7922ed4ee033}",
+          "{1759c47d-f269-44e1-9648-467f2df0d38e}",
+          "{cd317899-56cf-48db-8054-34778ac6bba4}",
+          "{89b7e576-1174-4a5c-9f74-6af9c3b57021}",
+          "{dc61ac66-0c35-4836-b201-d80ef1a73227}",
+          "{c858a46a-5c86-47fb-ab8d-fa57ceaf221f}",
+          "{4defcd70-0ee2-457e-aa82-369551a78fa0}",
+          "{e4d2e81a-20c9-4a34-b250-3db763393f72}",
+          "{51385082-dcfe-48af-a274-0c0c53233cac}",
+          "{0f49fe2b-2969-4142-9b10-2cfcaf77a803}",
+          "{f9e1d8c5-212e-4675-b48d-d8f384d4f97b}",
+          "{cf73e78a-04c5-432f-a9f1-a190082e19f0}",
+          "{e4bccf64-5b6a-4bb4-a08d-53bb7325a649}"
+        ],
+        "opendrive_junction_candidates": [
+          "67",
+          "99"
+        ],
+        "turn_relation_counts": {
+          "Left": 4,
+          "Right": 4,
+          "Straight": 6
+        }
+      },
+      {
+        "center": {
+          "lat": 29.52011439736091,
+          "lon": 106.31870356759684
+        },
+        "gate_count": 20,
+        "gates": [
+          {
+            "center": {
+              "lat": 29.520333768321265,
+              "lon": 106.31878708256565
+            },
+            "id": "{b9f29dc3-77ef-40e2-88fe-272a7683f425}",
+            "lane_id": "{0c6a443c-00e1-4c90-b2f9-3dd1bc0c994c}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.520358963355832,
+              "lon": 106.3187208733865
+            },
+            "id": "{d663f8b3-0b76-45b6-82e9-37770e1b679c}",
+            "lane_id": "{994a1fd6-81b0-4fee-929d-46672fd91d95}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.51987642207699,
+              "lon": 106.3186735491705
+            },
+            "id": "{3eef8a5f-5179-4ce7-aee8-9eb34bbd63b2}",
+            "lane_id": "{214640e3-37f3-4f0b-b113-50aa3d59415a}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.51988627547783,
+              "lon": 106.3186392498954
+            },
+            "id": "{20a31318-df96-4669-8915-d3156d0f7a8f}",
+            "lane_id": "{09cd3816-f550-45e8-a89e-16b20a1c67ff}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.519868093161165,
+              "lon": 106.31870254175037
+            },
+            "id": "{ca3b469a-4d21-417f-a1df-39b8e250e1d9}",
+            "lane_id": "{4abdb47e-bf72-4d74-a32e-f154712d803a}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.52034636584268,
+              "lon": 106.31875397798018
+            },
+            "id": "{a976140d-ff29-4941-9fa8-42e91e0a42d4}",
+            "lane_id": "{f12260f2-fb97-44b5-8a93-bcb620809d85}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.520358963355832,
+              "lon": 106.3187208733865
+            },
+            "id": "{b276865e-4852-47fb-91a2-25e890ddac64}",
+            "lane_id": "{ac122ae4-0dad-497e-a089-4a776ff103cd}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.52012311958572,
+              "lon": 106.31841742430032
+            },
+            "id": "{cb206559-f69e-4a4c-8b61-c06f6f5ee61a}",
+            "lane_id": "{38823ba6-8c42-4565-b002-c9fe90eaf350}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.52019590350462,
+              "lon": 106.31896475197873
+            },
+            "id": "{a395d638-6448-4a7a-80e9-187563fa972c}",
+            "lane_id": "{96acf90f-1747-4ce9-a8ce-3cde4f1c0170}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.520333768321265,
+              "lon": 106.31878708256565
+            },
+            "id": "{3ad85488-1d15-4b0b-a5ff-0a0c80a7f3fb}",
+            "lane_id": "{e3d71a28-59c9-4fd3-9be0-c1cd49b631b7}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.52006112385841,
+              "lon": 106.3184111535137
+            },
+            "id": "{1f1dbe96-bb51-4b0a-b482-eb6538ef81a4}",
+            "lane_id": "{72a66661-64e6-4e04-b4b1-d98ca5fe8ae9}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.51988627547783,
+              "lon": 106.3186392498954
+            },
+            "id": "{999e3b03-51b4-40bd-a996-c8952869947e}",
+            "lane_id": "{1dc016a6-b3c0-47a4-8e82-0260c0ea67fa}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.520129890193697,
+              "lon": 106.31896261985449
+            },
+            "id": "{59072d1e-57fb-4096-a551-92bb07bccf50}",
+            "lane_id": "{181e6b4f-e3dc-4871-b59c-21068862023c}",
+            "signal_count": 0,
+            "turn_relation": "Left"
+          },
+          {
+            "center": {
+              "lat": 29.51986809316948,
+              "lon": 106.31870254175348
+            },
+            "id": "{57abfd6a-a461-4078-b980-98610ea792fd}",
+            "lane_id": "{d31c9b16-f650-42b3-be5f-10f928b9fce8}",
+            "signal_count": 0,
+            "turn_relation": "Right"
+          },
+          {
+            "center": {
+              "lat": 29.52019590350462,
+              "lon": 106.31896475197873
+            },
+            "id": "{895e5005-cbb0-4fdc-8ccc-2692c52e0908}",
+            "lane_id": "{712d934f-f0eb-4d25-b8e2-128037a0977d}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.520061123857687,
+              "lon": 106.31841115351386
+            },
+            "id": "{60863747-185d-4d98-8890-da5e77f74494}",
+            "lane_id": "{4f0cdc39-1217-4c08-85b0-732a7a23c2fe}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.520129890193697,
+              "lon": 106.31896261985449
+            },
+            "id": "{94da95ec-dc9a-4ba0-a5bd-369faa0bd40b}",
+            "lane_id": "{4d6eba62-d049-4512-aef3-df1dd4104c69}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.52008902073092,
+              "lon": 106.31841397524508
+            },
+            "id": "{c63d9c97-ff6e-40bd-8403-75e9b4d976be}",
+            "lane_id": "{16e688a8-ecba-46e3-9c09-7dd9d75f78d6}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.52012311958571,
+              "lon": 106.31841742430045
+            },
+            "id": "{d2589ff4-f145-423b-adb8-76038636efe9}",
+            "lane_id": "{3ed80a64-43eb-4046-9064-ed1052ed1d98}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          },
+          {
+            "center": {
+              "lat": 29.520161453397606,
+              "lon": 106.31896363929506
+            },
+            "id": "{2d9d071a-dae9-4614-854a-0f3f2d8e5587}",
+            "lane_id": "{ff7c576f-dcf9-4025-8d19-3420d3da843f}",
+            "signal_count": 0,
+            "turn_relation": "Straight"
+          }
+        ],
+        "id": "{27ca111c-a037-454c-9239-ad8379f859a4}",
+        "lane_count": 20,
+        "lanes": [
+          "{96acf90f-1747-4ce9-a8ce-3cde4f1c0170}",
+          "{3ed80a64-43eb-4046-9064-ed1052ed1d98}",
+          "{ff7c576f-dcf9-4025-8d19-3420d3da843f}",
+          "{181e6b4f-e3dc-4871-b59c-21068862023c}",
+          "{e3d71a28-59c9-4fd3-9be0-c1cd49b631b7}",
+          "{ac122ae4-0dad-497e-a089-4a776ff103cd}",
+          "{994a1fd6-81b0-4fee-929d-46672fd91d95}",
+          "{4abdb47e-bf72-4d74-a32e-f154712d803a}",
+          "{4f0cdc39-1217-4c08-85b0-732a7a23c2fe}",
+          "{1dc016a6-b3c0-47a4-8e82-0260c0ea67fa}",
+          "{0c6a443c-00e1-4c90-b2f9-3dd1bc0c994c}",
+          "{f12260f2-fb97-44b5-8a93-bcb620809d85}",
+          "{712d934f-f0eb-4d25-b8e2-128037a0977d}",
+          "{4d6eba62-d049-4512-aef3-df1dd4104c69}",
+          "{d31c9b16-f650-42b3-be5f-10f928b9fce8}",
+          "{72a66661-64e6-4e04-b4b1-d98ca5fe8ae9}",
+          "{09cd3816-f550-45e8-a89e-16b20a1c67ff}",
+          "{38823ba6-8c42-4565-b002-c9fe90eaf350}",
+          "{16e688a8-ecba-46e3-9c09-7dd9d75f78d6}",
+          "{214640e3-37f3-4f0b-b113-50aa3d59415a}"
+        ],
+        "opendrive_junction_candidates": [
+          "114"
+        ],
+        "turn_relation_counts": {
+          "Left": 4,
+          "Right": 4,
+          "Straight": 12
+        }
+      }
+    ],
+    "statistics": {
+      "feature_count": 1020,
+      "feature_type_counts": {
+        "Crosswalk": 4,
+        "Gate": 64,
+        "Junction": 4,
+        "Lane": 406,
+        "LaneBoundary": 537,
+        "Surface": 5
+      },
+      "geometry_type_counts": {
+        "LineString": 1007,
+        "MultiPolygon": 9,
+        "Polygon": 4
+      },
+      "junction_count": 4,
+      "path": "/home/pc/ii/data/raw/chongqing_inter.geojson"
+    }
+  },
+  "opendrive": {
+    "header": {
+      "date": "2026-05-25T18:14:22",
+      "east": "-2.8095418382944291e+02",
+      "name": "",
+      "north": "-1.7687982508205580e+03",
+      "revMajor": "1",
+      "revMinor": "5",
+      "south": "-2.4286025467644827e+03",
+      "vendor": "MathWorks",
+      "version": "0.7",
+      "west": "-1.6137318316912822e+03"
+    },
+    "junctions": {
+      "114": {
+        "connecting_roads": [
+          "115",
+          "116",
+          "117",
+          "118",
+          "119",
+          "120",
+          "121",
+          "122",
+          "123",
+          "124",
+          "125",
+          "126",
+          "127",
+          "128",
+          "129",
+          "130",
+          "131",
+          "132",
+          "133",
+          "134"
+        ],
+        "connection_count": 20,
+        "connections": [
+          {
+            "connecting_road": "115",
+            "contact_point": "start",
+            "id": "0",
+            "incoming_road": "36",
+            "lane_links": [
+              {
+                "from": "-3",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "58"
+          },
+          {
+            "connecting_road": "116",
+            "contact_point": "end",
+            "id": "1",
+            "incoming_road": "58",
+            "lane_links": [
+              {
+                "from": "1",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "36"
+          },
+          {
+            "connecting_road": "117",
+            "contact_point": "end",
+            "id": "2",
+            "incoming_road": "34",
+            "lane_links": [
+              {
+                "from": "1",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "36"
+          },
+          {
+            "connecting_road": "118",
+            "contact_point": "start",
+            "id": "3",
+            "incoming_road": "36",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "34"
+          },
+          {
+            "connecting_road": "119",
+            "contact_point": "end",
+            "id": "4",
+            "incoming_road": "34",
+            "lane_links": [
+              {
+                "from": "3",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "36"
+          },
+          {
+            "connecting_road": "120",
+            "contact_point": "start",
+            "id": "5",
+            "incoming_road": "36",
+            "lane_links": [
+              {
+                "from": "-3",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "34"
+          },
+          {
+            "connecting_road": "121",
+            "contact_point": "start",
+            "id": "6",
+            "incoming_road": "36",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "34"
+          },
+          {
+            "connecting_road": "122",
+            "contact_point": "end",
+            "id": "7",
+            "incoming_road": "34",
+            "lane_links": [
+              {
+                "from": "2",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "36"
+          },
+          {
+            "connecting_road": "123",
+            "contact_point": "start",
+            "id": "8",
+            "incoming_road": "36",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "15"
+          },
+          {
+            "connecting_road": "124",
+            "contact_point": "start",
+            "id": "9",
+            "incoming_road": "15",
+            "lane_links": [
+              {
+                "from": "-3",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "36"
+          },
+          {
+            "connecting_road": "125",
+            "contact_point": "end",
+            "id": "10",
+            "incoming_road": "58",
+            "lane_links": [
+              {
+                "from": "3",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "34"
+          },
+          {
+            "connecting_road": "126",
+            "contact_point": "end",
+            "id": "11",
+            "incoming_road": "34",
+            "lane_links": [
+              {
+                "from": "1",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "58"
+          },
+          {
+            "connecting_road": "127",
+            "contact_point": "end",
+            "id": "12",
+            "incoming_road": "58",
+            "lane_links": [
+              {
+                "from": "3",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "15"
+          },
+          {
+            "connecting_road": "128",
+            "contact_point": "start",
+            "id": "13",
+            "incoming_road": "15",
+            "lane_links": [
+              {
+                "from": "-3",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "58"
+          },
+          {
+            "connecting_road": "129",
+            "contact_point": "end",
+            "id": "14",
+            "incoming_road": "58",
+            "lane_links": [
+              {
+                "from": "1",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "15"
+          },
+          {
+            "connecting_road": "130",
+            "contact_point": "end",
+            "id": "15",
+            "incoming_road": "58",
+            "lane_links": [
+              {
+                "from": "2",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "15"
+          },
+          {
+            "connecting_road": "131",
+            "contact_point": "start",
+            "id": "16",
+            "incoming_road": "15",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "58"
+          },
+          {
+            "connecting_road": "132",
+            "contact_point": "start",
+            "id": "17",
+            "incoming_road": "15",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "58"
+          },
+          {
+            "connecting_road": "133",
+            "contact_point": "start",
+            "id": "18",
+            "incoming_road": "15",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "34"
+          },
+          {
+            "connecting_road": "134",
+            "contact_point": "end",
+            "id": "19",
+            "incoming_road": "34",
+            "lane_links": [
+              {
+                "from": "3",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "15"
+          }
+        ],
+        "id": "114",
+        "incoming_roads": [
+          "15",
+          "34",
+          "36",
+          "58"
+        ],
+        "lane_link_count": 20,
+        "name": "junction284",
+        "outgoing_roads": [
+          "15",
+          "34",
+          "36",
+          "58"
+        ]
+      },
+      "67": {
+        "connecting_roads": [
+          "68",
+          "69",
+          "70",
+          "71",
+          "72",
+          "73",
+          "74",
+          "75",
+          "76",
+          "77",
+          "78",
+          "79",
+          "80",
+          "81"
+        ],
+        "connection_count": 14,
+        "connections": [
+          {
+            "connecting_road": "68",
+            "contact_point": "start",
+            "id": "0",
+            "incoming_road": "6",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "10"
+          },
+          {
+            "connecting_road": "69",
+            "contact_point": "end",
+            "id": "1",
+            "incoming_road": "10",
+            "lane_links": [
+              {
+                "from": "1",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "6"
+          },
+          {
+            "connecting_road": "70",
+            "contact_point": "start",
+            "id": "2",
+            "incoming_road": "38",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "6"
+          },
+          {
+            "connecting_road": "71",
+            "contact_point": "start",
+            "id": "3",
+            "incoming_road": "6",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "38"
+          },
+          {
+            "connecting_road": "72",
+            "contact_point": "start",
+            "id": "4",
+            "incoming_road": "6",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "4"
+          },
+          {
+            "connecting_road": "73",
+            "contact_point": "end",
+            "id": "5",
+            "incoming_road": "4",
+            "lane_links": [
+              {
+                "from": "2",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "6"
+          },
+          {
+            "connecting_road": "74",
+            "contact_point": "end",
+            "id": "6",
+            "incoming_road": "10",
+            "lane_links": [
+              {
+                "from": "1",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "38"
+          },
+          {
+            "connecting_road": "75",
+            "contact_point": "start",
+            "id": "7",
+            "incoming_road": "38",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "10"
+          },
+          {
+            "connecting_road": "76",
+            "contact_point": "start",
+            "id": "8",
+            "incoming_road": "38",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "10"
+          },
+          {
+            "connecting_road": "77",
+            "contact_point": "end",
+            "id": "9",
+            "incoming_road": "10",
+            "lane_links": [
+              {
+                "from": "2",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "38"
+          },
+          {
+            "connecting_road": "78",
+            "contact_point": "end",
+            "id": "10",
+            "incoming_road": "4",
+            "lane_links": [
+              {
+                "from": "1",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "10"
+          },
+          {
+            "connecting_road": "79",
+            "contact_point": "end",
+            "id": "11",
+            "incoming_road": "10",
+            "lane_links": [
+              {
+                "from": "2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "4"
+          },
+          {
+            "connecting_road": "80",
+            "contact_point": "end",
+            "id": "12",
+            "incoming_road": "4",
+            "lane_links": [
+              {
+                "from": "2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "38"
+          },
+          {
+            "connecting_road": "81",
+            "contact_point": "start",
+            "id": "13",
+            "incoming_road": "38",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "4"
+          }
+        ],
+        "id": "67",
+        "incoming_roads": [
+          "10",
+          "38",
+          "4",
+          "6"
+        ],
+        "lane_link_count": 14,
+        "name": "junction379",
+        "outgoing_roads": [
+          "10",
+          "38",
+          "4",
+          "6"
+        ]
+      },
+      "82": {
+        "connecting_roads": [
+          "83",
+          "84",
+          "85",
+          "86",
+          "87",
+          "88",
+          "89",
+          "90",
+          "91",
+          "92",
+          "93",
+          "94",
+          "95",
+          "96",
+          "97",
+          "98"
+        ],
+        "connection_count": 16,
+        "connections": [
+          {
+            "connecting_road": "83",
+            "contact_point": "start",
+            "id": "0",
+            "incoming_road": "66",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "23"
+          },
+          {
+            "connecting_road": "84",
+            "contact_point": "start",
+            "id": "1",
+            "incoming_road": "66",
+            "lane_links": [
+              {
+                "from": "-3",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "23"
+          },
+          {
+            "connecting_road": "85",
+            "contact_point": "start",
+            "id": "2",
+            "incoming_road": "23",
+            "lane_links": [
+              {
+                "from": "-3",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "66"
+          },
+          {
+            "connecting_road": "86",
+            "contact_point": "start",
+            "id": "3",
+            "incoming_road": "23",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "66"
+          },
+          {
+            "connecting_road": "87",
+            "contact_point": "start",
+            "id": "4",
+            "incoming_road": "66",
+            "lane_links": [
+              {
+                "from": "-4",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "30"
+          },
+          {
+            "connecting_road": "88",
+            "contact_point": "start",
+            "id": "5",
+            "incoming_road": "30",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "66"
+          },
+          {
+            "connecting_road": "89",
+            "contact_point": "start",
+            "id": "6",
+            "incoming_road": "54",
+            "lane_links": [
+              {
+                "from": "-4",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "66"
+          },
+          {
+            "connecting_road": "90",
+            "contact_point": "start",
+            "id": "7",
+            "incoming_road": "66",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "54"
+          },
+          {
+            "connecting_road": "91",
+            "contact_point": "start",
+            "id": "8",
+            "incoming_road": "23",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "30"
+          },
+          {
+            "connecting_road": "92",
+            "contact_point": "start",
+            "id": "9",
+            "incoming_road": "30",
+            "lane_links": [
+              {
+                "from": "-4",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "23"
+          },
+          {
+            "connecting_road": "93",
+            "contact_point": "start",
+            "id": "10",
+            "incoming_road": "54",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "23"
+          },
+          {
+            "connecting_road": "94",
+            "contact_point": "start",
+            "id": "11",
+            "incoming_road": "23",
+            "lane_links": [
+              {
+                "from": "-4",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "54"
+          },
+          {
+            "connecting_road": "95",
+            "contact_point": "start",
+            "id": "12",
+            "incoming_road": "30",
+            "lane_links": [
+              {
+                "from": "-3",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "54"
+          },
+          {
+            "connecting_road": "96",
+            "contact_point": "start",
+            "id": "13",
+            "incoming_road": "54",
+            "lane_links": [
+              {
+                "from": "-3",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "30"
+          },
+          {
+            "connecting_road": "97",
+            "contact_point": "start",
+            "id": "14",
+            "incoming_road": "54",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "30"
+          },
+          {
+            "connecting_road": "98",
+            "contact_point": "start",
+            "id": "15",
+            "incoming_road": "30",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "54"
+          }
+        ],
+        "id": "82",
+        "incoming_roads": [
+          "23",
+          "30",
+          "54",
+          "66"
+        ],
+        "lane_link_count": 16,
+        "name": "junction433",
+        "outgoing_roads": [
+          "23",
+          "30",
+          "54",
+          "66"
+        ]
+      },
+      "99": {
+        "connecting_roads": [
+          "100",
+          "101",
+          "102",
+          "103",
+          "104",
+          "105",
+          "106",
+          "107",
+          "108",
+          "109",
+          "110",
+          "111",
+          "112",
+          "113"
+        ],
+        "connection_count": 14,
+        "connections": [
+          {
+            "connecting_road": "100",
+            "contact_point": "end",
+            "id": "0",
+            "incoming_road": "0",
+            "lane_links": [
+              {
+                "from": "2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "59"
+          },
+          {
+            "connecting_road": "101",
+            "contact_point": "start",
+            "id": "1",
+            "incoming_road": "59",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "0"
+          },
+          {
+            "connecting_road": "102",
+            "contact_point": "start",
+            "id": "2",
+            "incoming_road": "59",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "1"
+          },
+          {
+            "connecting_road": "103",
+            "contact_point": "end",
+            "id": "3",
+            "incoming_road": "1",
+            "lane_links": [
+              {
+                "from": "2",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "59"
+          },
+          {
+            "connecting_road": "104",
+            "contact_point": "start",
+            "id": "4",
+            "incoming_road": "62",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "59"
+          },
+          {
+            "connecting_road": "105",
+            "contact_point": "start",
+            "id": "5",
+            "incoming_road": "59",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "62"
+          },
+          {
+            "connecting_road": "106",
+            "contact_point": "end",
+            "id": "6",
+            "incoming_road": "1",
+            "lane_links": [
+              {
+                "from": "2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "0"
+          },
+          {
+            "connecting_road": "107",
+            "contact_point": "end",
+            "id": "7",
+            "incoming_road": "0",
+            "lane_links": [
+              {
+                "from": "1",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "1"
+          },
+          {
+            "connecting_road": "108",
+            "contact_point": "end",
+            "id": "8",
+            "incoming_road": "0",
+            "lane_links": [
+              {
+                "from": "2",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "62"
+          },
+          {
+            "connecting_road": "109",
+            "contact_point": "start",
+            "id": "9",
+            "incoming_road": "62",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "0"
+          },
+          {
+            "connecting_road": "110",
+            "contact_point": "end",
+            "id": "10",
+            "incoming_road": "0",
+            "lane_links": [
+              {
+                "from": "1",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "62"
+          },
+          {
+            "connecting_road": "111",
+            "contact_point": "start",
+            "id": "11",
+            "incoming_road": "62",
+            "lane_links": [
+              {
+                "from": "-1",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "0"
+          },
+          {
+            "connecting_road": "112",
+            "contact_point": "start",
+            "id": "12",
+            "incoming_road": "62",
+            "lane_links": [
+              {
+                "from": "-2",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "1"
+          },
+          {
+            "connecting_road": "113",
+            "contact_point": "end",
+            "id": "13",
+            "incoming_road": "1",
+            "lane_links": [
+              {
+                "from": "1",
+                "to": "1"
+              }
+            ],
+            "outgoing_road": "62"
+          }
+        ],
+        "id": "99",
+        "incoming_roads": [
+          "0",
+          "1",
+          "59",
+          "62"
+        ],
+        "lane_link_count": 14,
+        "name": "junction470",
+        "outgoing_roads": [
+          "0",
+          "1",
+          "59",
+          "62"
+        ]
+      }
+    },
+    "statistics": {
+      "controller_count": 0,
+      "driving_lane_count": 391,
+      "junction_connection_counts": {
+        "114": 20,
+        "67": 14,
+        "82": 16,
+        "99": 14
+      },
+      "junction_count": 4,
+      "junction_road_counts": {
+        "-1": 58,
+        "114": 20,
+        "67": 14,
+        "82": 16,
+        "99": 14
+      },
+      "lane_count": 406,
+      "path": "/home/pc/ii/data/raw/chongqing_inter.xodr",
+      "road_count": 122,
+      "signal_count": 0,
+      "signal_reference_count": 0
+    }
+  },
+  "sumo": {
+    "exists": true,
+    "net_path": "/home/pc/ii/data/sumo/chongqing_full.net.xml",
+    "statistics": {
+      "connection_count": 858,
+      "edge_count": 360,
+      "has_traffic_lights": false,
+      "junction_count": 87,
+      "path": "/home/pc/ii/data/sumo/chongqing_full.net.xml",
+      "tl_logic_count": 0,
+      "traffic_light_connection_count": 0,
+      "traffic_light_junctions": []
+    },
+    "target_junction": {
+      "incoming_edges": [
+        "-15",
+        "-36",
+        "34",
+        "58"
+      ],
+      "internal_lanes": [
+        ":114_0_0",
+        ":114_0_1",
+        ":114_0_2",
+        ":114_3_0",
+        ":114_4_0",
+        ":114_5_0",
+        ":114_5_1",
+        ":114_5_2",
+        ":114_18_0",
+        ":114_9_0",
+        ":114_10_0",
+        ":114_10_1",
+        ":114_10_2",
+        ":114_13_0",
+        ":114_14_0",
+        ":114_14_1",
+        ":114_14_2",
+        ":114_19_0"
+      ],
+      "outgoing_edges": [
+        "-34",
+        "-58",
+        "15",
+        "36"
+      ],
+      "sumo_junction_id": "114"
+    },
+    "target_opendrive_junction_id": "114",
+    "target_sumo_junction_id": "114"
+  }
+}

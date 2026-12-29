@@ -1,0 +1,79 @@
+{
+  "schema_version": "joint_long_horizon_causal_risk_data_protocol_v2",
+  "frozen_at_local_date": "2026-08-13",
+  "purpose": "Rebuild the failed v1 risk corpus around same-state plan-attributed outcomes and tail-clearance PET.",
+  "traffic_contract": {
+    "base_config_path": "configs/experiments/joint_coordination_replay_recovery_smoke_low_80_seed42.yaml",
+    "target_vehicles_per_hour": 1400.0,
+    "icv_penetration": 0.8,
+    "penetration_assignment": "exact",
+    "demand_duration_seconds": 300.0,
+    "warmup_seconds": 20.0,
+    "cooldown_seconds": 60.0,
+    "spawn_distance_to_stop_line_m": 65.0,
+    "roadside_perception_distance_to_stop_line_m": 50.0
+  },
+  "seed_access_contract": {
+    "gradient_seeds": [7, 13, 17, 29, 37, 53, 61],
+    "design_calibration_threshold_seed": 67,
+    "formal_gate_seed": 73,
+    "failed_v1_formal_seed_excluded": 42,
+    "formal_seed_access_before_complete_freeze": 0,
+    "seed100_access_count": 0
+  },
+  "branch_contract": {
+    "simulation_step_seconds": 0.2,
+    "trajectory_horizon_steps": 50,
+    "trajectory_stride_steps": 2,
+    "trajectory_step_seconds": 0.4,
+    "causal_risk_horizon_seconds": 20.0,
+    "safety_outcome_horizon_simulation_steps": 100,
+    "minimum_branch_spacing_seconds": 0.2,
+    "failed_target_pair_cooldown_seconds": 1.0,
+    "accepted_target_pair_cooldown_seconds": 15.0,
+    "maximum_branch_points_per_seed": 30,
+    "maximum_preflight_target_pairs": 12,
+    "offline_reservation_minimum_pet_seconds": 1.5,
+    "minimum_target_pair_pet_delta_seconds": 0.05,
+    "branch_strategies": [
+      "boundary_minimum_pet",
+      "boundary_intermediate_buffer",
+      "boundary_extra_buffer",
+      "boundary_reverse_minimum_pet",
+      "boundary_reverse_extra_buffer"
+    ],
+    "teacher_future_role": "offline_branch_state_and_target_pair_selection_only_never_model_input_or_online_control",
+    "pet_observation_semantics": "both_vehicle_tails_clear_the_same_lane_resolved_conflict_point"
+  },
+  "causal_label_contract": {
+    "group_key": "source_scenario_id_plus_simulation_time_plus_initial_state_sha256",
+    "absolute_emergency_threshold_mps2": -4.501,
+    "plan_attributed_emergency_count": "max(0, branch_emergency_count - minimum_emergency_count_within_same_state_group)",
+    "plan_attributed_collision_count": "max(0, branch_collision_count - minimum_collision_count_within_same_state_group)",
+    "adverse_plan_label": "plan_attributed_emergency_count_gt_0_or_plan_attributed_collision_count_gt_0",
+    "background_adverse_event": "absolute_adverse_event_with_zero_plan_attributed_count",
+    "pet_regression_target": "target_pair_executed_pet_seconds_after_both_tails_clear",
+    "same_state_pair_ranking_required": true
+  },
+  "minimum_pre_freeze_evidence": {
+    "gradient_effective_group_count": 20,
+    "gradient_unique_target_pair_count": 20,
+    "gradient_label_varying_group_count": 6,
+    "design_effective_group_count": 4,
+    "design_label_varying_group_count": 2,
+    "both_causal_label_classes_required_in_gradient_and_design": true
+  },
+  "planned_formal_gate_thresholds": {
+    "minimum_classification_roc_auc": 0.7,
+    "minimum_classification_recall": 0.8,
+    "maximum_classification_false_positive_rate": 0.25,
+    "minimum_classification_brier_skill_score": 0.0,
+    "minimum_strict_pet_pair_accuracy": 0.7,
+    "minimum_strict_pet_weighted_pair_accuracy": 0.72
+  },
+  "authority": {
+    "approved_for_risk_scoring": false,
+    "approved_for_control": false,
+    "formal_gate_seed_may_be_generated": false
+  }
+}

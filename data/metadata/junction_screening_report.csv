@@ -1,0 +1,5 @@
+opendrive_junction_id,sumo_junction_id,mapped,junction_type,incoming_edge_count,outgoing_edge_count,incoming_lane_count,outgoing_lane_count,internal_lane_count,lane_connection_count,left_connected_count,straight_connected_count,right_connected_count,total_connected_count,total_movement_count,connectivity_ratio,all_connected,has_traffic_light,four_in_four_out,lane_to_lane_complete,geometry_clear,netconvert_warning_count,netconvert_warnings_affect_target,target_affecting_warning_count,incoming_lane_balance_delta,suitable_for_main_experiment
+67,67,True,priority,4,4,8,6,14,12,4,4,2,10,12,10/12,False,False,True,False,True,11,True,1,0,False
+82,82,True,priority,4,4,16,8,18,16,4,4,4,12,12,12/12,True,False,True,True,True,11,False,0,0,True
+99,99,True,priority,4,4,8,6,14,12,4,4,2,10,12,10/12,False,False,True,False,True,11,False,0,0,False
+114,114,True,priority,4,4,12,12,20,18,4,4,2,10,12,10/12,False,False,True,False,True,11,False,0,0,False

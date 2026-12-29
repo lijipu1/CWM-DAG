@@ -1,0 +1,195 @@
+schema_version: v39_model_driven_curriculum_stage_v1
+stage_id: 3
+stage_name: v104_priority_quantized_one_shot_wait_replan_fixed_10_percent_flow400_all_movements
+# Broader route/arrival coverage is required to distinguish true conflict
+# yielding from unnecessary generic slowing. Seeds 42/73 remain untouched
+# holdouts and are never used for Actor updates.
+train_seeds: [7, 13, 17, 21, 29, 37, 53]
+validation_seeds: [42, 73]
+max_iterations: 8
+episodes_per_seed: 2
+evaluation_repeats: 1
+random_service_probability: 0.70
+random_efss_boundary_probability: 0.50
+random_denial_hold_seconds: 2.0
+random_residual_exploration_mode: stratified_grid
+collection_exploration_std: 0.08
+collection_residual_exploration_std: 0.25
+random_exploration_episode_fraction: 0.50
+random_validation_exploration_episode_fraction: 0.50
+optimization:
+  imagination_horizon: 64
+  # All twelve movements replace the Stage 2b left-turn-only distribution.
+  # Adapt the full action-conditioned RSSM and reward/cost heads on fresh SUMO
+  # interaction; no projected action, teacher target, or cost-only shortcut is
+  # part of the v97 learning contract.
+  world_model_updates: 750
+  actor_updates: 100
+  actor_real_environment_checkpoint_every: 25
+  sequence_length: 64
+  batch_size: 8
+  validation_batch_size: 8
+  validation_sample_count: 1024
+  safety_validation_sample_count: 96
+  validation_every: 10
+  world_model_learning_rate: 0.000005
+  actor_learning_rate: 0.00003
+  lagrange_learning_rate: 0.005
+  actor_imagination_exploration_std: 0.25
+  active_reward_loss_weight: 5.0
+  safety_event_reward_loss_weight: 1.0
+  positive_cost_loss_weight: 8.0
+  adaptive_positive_cost_field_weighting: false
+  active_cost_loss_weight: 25.0
+  cost_head_only_updates: false
+  option_cost_head_only_updates: false
+  reward_option_heads_only_updates: false
+  causal_option_heads_only_updates: false
+  actor_prediction_heads_only_updates: false
+  actor_calibration_heads_only_updates: false
+  option_reward_head_only_updates: false
+  reward_cost_heads_only_updates: false
+  dynamics_reward_only_updates: false
+  reward_action_conditioned: true
+  cost_action_conditioned: true
+  transition_action_interaction: true
+  transition_action_architecture: gated_state_baseline_residual_v1
+  transition_action_head_outscale: 0.01
+  transition_reward_head_output: mse
+  cost_hurdle_head: true
+  safety_validation_contract_version: cost_hurdle_v2
+  optimizer_reset_contract_version: objective_aware_v2
+  maximum_online_reward_loss_ratio: 1.015
+  # Matched option contrasts remain audit-only: future policy actions differ
+  # after intervention, so they are not causal Actor targets. The Actor learns
+  # directly from RSSM imagined return and the nine constrained cost heads.
+  option_cost_head: false
+  option_cost_state_conditioned: false
+  option_cost_auxiliary_scale: 0.0
+  option_reward_head: false
+  option_advantage_head: false
+  option_advantage_loss_weight: 5.0
+  option_action_semantic_canonicalization: true
+  option_state_action_interaction: false
+  option_advantage_causal_focus_loss_weight: 1.0
+  counterfactual_incremental_cost: false
+  causal_option_reward: false
+  causal_option_advantage_scale: 0.0
+  detach_absolute_option_reward_for_actor: false
+  causal_preference_ranking_scale: 0.0
+  causal_preference_temperature: 0.05
+  # Diagnostic self-imitation remains available but is disabled in the formal
+  # Dreamer objective; real-environment tests showed it conflicts with an
+  # incorrectly ranked option-value surface instead of fixing that surface.
+  environment_winner_residual_anchor_scale: 0.0
+  safety_priority_fraction: 0.25
+  # Unique roadside decisions are sparse at 10% penetration. Guarantee one
+  # quarter of minibatch windows around real decisions while retaining a
+  # majority of uniform sequences for the state baseline.
+  active_action_priority_fraction: 0.25
+  causal_countertrend_priority_fraction: 0.04
+  causal_boundary_priority_fraction: 0.04
+  causal_advantage_sequence_fraction: 0.0
+  causal_countertrend_sequence_fraction: 0.0
+  # Preserve the accepted Stage 2b residual action contract. A neutral policy
+  # executes the EFSS boundary exactly; learned positive residuals must earn
+  # their delay/speed cost through improved imagined safety or throughput.
+  delay_regularization: 0.15
+  speed_regularization: 0.08
+  delay_residual_bias: 0.0
+  speed_reduction_bias: 0.0
+  delay_logit_temperature: 1.0
+  speed_logit_temperature: 1.0
+supervision:
+  plateau_patience: 3
+  minimum_score_improvement: 0.5
+  deadlock_consecutive_steps: 120
+  maximum_icv_wait_seconds: 45.0
+  unnecessary_wait_consecutive_steps: 25
+  authorized_stop_consecutive_steps: 50
+acceptance:
+  require_paired_evaluation: true
+  # At low flow SUMO's native right-turn driver enters at about 11 m/s by
+  # braking at its emergency limit. The controlled S-curve respects the
+  # geometry-derived comfortable turn speed, so strict per-seed p95 time-loss
+  # noninferiority would reject every safe controller. Accept that trade only
+  # when the exact-route pair proves a strict safety improvement and every
+  # efficiency/externality bound below remains satisfied.
+  paired_acceptance_mode: lowflow_safety_pareto
+  maximum_mean_icv_wait_regression_seconds: 0.0
+  maximum_individual_icv_wait_regression_seconds: 0.5
+  maximum_mean_icv_time_loss_regression_seconds: 1.5
+  maximum_individual_icv_time_loss_regression_seconds: 3.2
+  maximum_mean_throughput_loss_vph: 0.0
+  minimum_completion_rate: 0.99
+  minimum_icv_completion_rate: 0.99
+  maximum_icv_average_wait_seconds: 10.0
+  maximum_icv_wait_seconds: 30.0
+  maximum_shield_intervention_rate: 0.10
+  maximum_st_graph_rejection_rate: 0.15
+coordination:
+  # A 50 m approach horizon is shorter than the comfort-stopping distance plus
+  # the 25 m path-distance offset of S_S/E_R's downstream merge. Keep one
+  # consistent 100 m roadside perception/request/HDV-preview contract while
+  # spawning traffic outside it at 150 m.
+  control_zone_distance_m: 100.0
+  v39_live_ttc_shield_floor_seconds: 3.0
+  v39_transaction_lock_horizon_seconds: 6.0
+  v39_internal_conflict_hold_ttc_seconds: 0.5
+  v39_internal_icv_geometry_guard_min_penetration: 0.8
+  v39_learned_icv_authority_enabled: true
+  v39_maximum_jerk_mps3: 4.0
+  v39_native_no_regret_reactivation_distance_m: 100.0
+  v39_native_free_flow_slot_handoff_enabled: false
+  v39_native_advisory_slot_handoff_enabled: false
+  v39_native_no_regret_on_rolling_hdv_rollback: false
+  v39_starvation_native_handoff_enabled: false
+  v39_provisional_profile_tracking_horizon_seconds: 2.0
+  joint_conflict_profile_minimum_hdv_pet_seconds: 2.7
+  joint_conflict_profile_quantization_guard_seconds: 0.2
+  joint_conflict_profile_minimum_leading_hdv_pet_seconds: 1.5
+episode:
+  junction_id: "82"
+  run_type: v39_stage_3_flow400_p010
+  simulation_step: 0.2
+  warmup_seconds: 30
+  simulation_seconds: 600
+  cooldown_seconds: 90
+  traffic_level: v39_flow400
+  target_vehicles_per_hour: 400
+  weibull_shape: 1.6
+  icv_penetration: 0.10
+  seed: 7
+  traffic: {penetration_assignment: exact}
+  route_generation:
+    extend_routes_upstream: true
+    spawn_distance_to_stop_line: 150.0
+    depart_speed_by_type: {ICV: max, HDV: max}
+  sumo: {backend: libsumo, allow_subprocess_fallback: false}
+  surrogate_safety:
+    enabled: true
+    measures: [TTC, DRAC, PET]
+    thresholds: [3.0, 3.0, 2.0]
+    range_m: 100.0
+    extra_time_seconds: 5.0
+  metrics:
+    queue_speed_threshold_mps: 0.1
+    stuck_speed_threshold_mps: 0.1
+    stuck_duration_threshold_seconds: 30
+  paths: {}
+  movement_probabilities:
+    E_L: 0.08333333333333333
+    E_S: 0.08333333333333333
+    E_R: 0.08333333333333333
+    S_L: 0.08333333333333333
+    S_S: 0.08333333333333333
+    S_R: 0.08333333333333333
+    W_L: 0.08333333333333333
+    W_S: 0.08333333333333333
+    W_R: 0.08333333333333333
+    N_L: 0.08333333333333333
+    N_S: 0.08333333333333333
+    N_R: 0.08333333333333337
+  vehicle_types:
+    ICV: {vClass: passenger, length: 5.0, minGap: 2.5, accel: 2.6, decel: 4.5, sigma: 0.0, maxSpeed: 13.89}
+    HDV: {vClass: passenger, length: 5.0, minGap: 2.5, accel: 2.4, decel: 4.2, sigma: 0.6, maxSpeed: 13.89}

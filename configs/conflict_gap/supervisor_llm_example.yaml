@@ -1,0 +1,7 @@
+# Example: local OpenAI-compatible server (e.g. llama.cpp serving Qwen).
+backend: openai_compatible
+endpoint: http://127.0.0.1:8080/v1/chat/completions
+model: qwen
+period_s: 30
+latency_s: 10
+timeout_s: 120

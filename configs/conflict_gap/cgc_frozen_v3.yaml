@@ -1,0 +1,5 @@
+# Frozen v3 after training-seed (7/13) development, 2026-11-04:
+# frozen v2 + merge-entry window measured from the foe's observed junction entry.
+courtesy_enabled: true
+plan_log: true
+merge_entry_from_observed_entry: true

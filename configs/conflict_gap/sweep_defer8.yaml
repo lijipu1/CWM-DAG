@@ -1,0 +1,3 @@
+courtesy_enabled: true
+plan_log: true
+native_deferral_threshold_s: 8.0

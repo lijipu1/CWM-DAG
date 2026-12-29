@@ -1,0 +1,212 @@
+schema_version: v39_model_driven_curriculum_stage_v1
+stage_id: 2
+stage_name: v104_priority_quantized_one_shot_wait_replan_stage2b_action_calibration_10_percent
+train_seeds: [7, 13, 21]
+validation_seeds: [42, 73]
+max_iterations: 8
+episodes_per_seed: 6
+evaluation_repeats: 1
+random_service_probability: 0.90
+random_efss_boundary_probability: 0.50
+random_denial_hold_seconds: 2.0
+collection_exploration_std: 0.08
+collection_residual_exploration_std: 0.30
+random_exploration_episode_fraction: 0.50
+random_validation_exploration_episode_fraction: 0.50
+optimization:
+  imagination_horizon: 64
+  # Stage 2b changes both traffic density and movement support. Adapt the full
+  # residual dynamics and reward/cost heads on fresh SUMO interaction instead
+  # of treating an old cost-only calibration as a teacher.
+  world_model_updates: 500
+  actor_updates: 100
+  actor_real_environment_checkpoint_every: 25
+  actor_validation_every: 5
+  # Match the 12.8 s imagined horizon so the RSSM sees delayed reservation,
+  # rollback, and crossing outcomes instead of only the immediate decision tick.
+  sequence_length: 64
+  batch_size: 8
+  validation_batch_size: 8
+  # Sparse active-control rows made the 256-window calibration estimate jump
+  # across the Actor transfer bound. Keep a larger, fixed independent set so
+  # checkpoint promotion is based on a stable downstream-quality estimate.
+  validation_sample_count: 1024
+  safety_validation_sample_count: 96
+  # Online transfer has a narrow Pareto window: active reward calibration
+  # becomes Actor-ready before the inactive baseline starts to drift. Use a
+  # small adaptation step and inspect that frontier every ten updates.
+  validation_every: 10
+  # The low-flow checkpoint is already a stable RSSM/risk model. Stage 2b
+  # first calibrates only the action-conditioned efficiency response on the
+  # conflict-rich SUMO outcomes; full dynamics adaptation follows once this
+  # transfer gate is passed.
+  world_model_learning_rate: 0.00003
+  actor_learning_rate: 0.00003
+  lagrange_learning_rate: 0.005
+  active_reward_loss_weight: 5.0
+  # Safety outcomes are represented in the nine-dimensional constrained cost
+  # vector. Reweighting the scalar efficiency reward on the same sparse rows
+  # double-counts those events and corrupts the inactive-state reward baseline.
+  safety_event_reward_loss_weight: 1.0
+  positive_cost_loss_weight: 8.0
+  active_cost_loss_weight: 25.0
+  cost_head_only_updates: false
+  option_cost_head_only_updates: false
+  reward_option_heads_only_updates: false
+  causal_option_heads_only_updates: false
+  actor_prediction_heads_only_updates: false
+  actor_calibration_heads_only_updates: false
+  reward_action_calibration_only_updates: true
+  option_reward_head_only_updates: false
+  reward_cost_heads_only_updates: false
+  dynamics_reward_only_updates: false
+  reward_action_conditioned: true
+  cost_action_conditioned: true
+  transition_action_interaction: true
+  transition_action_architecture: gated_state_baseline_residual_v1
+  transition_action_head_outscale: 0.01
+  transition_reward_head_output: mse
+  cost_hurdle_head: true
+  safety_validation_contract_version: cost_hurdle_reward_action_calibration_v3
+  optimizer_reset_contract_version: objective_aware_v2
+  # The held-out Pareto trace reaches Actor-ready risk calibration with a
+  # 1.07% ordinary reward-loss tradeoff. Real SUMO paired gates remain final.
+  maximum_online_reward_loss_ratio: 1.015
+  option_cost_head: false
+  option_cost_state_conditioned: false
+  option_reward_head: false
+  option_advantage_head: false
+  option_advantage_loss_weight: 5.0
+  option_action_semantic_canonicalization: true
+  option_state_action_interaction: false
+  option_advantage_causal_focus_loss_weight: 1.0
+  counterfactual_incremental_cost: false
+  option_cost_auxiliary_scale: 0.0
+  # A same-step reward is not a valid long-horizon option target. Credit the
+  # decision through RSSM imagined trajectories instead.
+  causal_option_reward: false
+  service_denial_regularization: 2.0
+  causal_option_advantage_scale: 0.0
+  detach_absolute_option_reward_for_actor: false
+  causal_preference_ranking_scale: 0.0
+  causal_preference_temperature: 0.05
+  environment_winner_residual_anchor_scale: 0.0
+  # Keep a majority of uniform sequences so the state baseline remains
+  # identifiable while explicitly sampling sparse action and safety events.
+  safety_priority_fraction: 0.25
+  active_action_priority_fraction: 0.50
+  causal_countertrend_priority_fraction: 0.04
+  causal_boundary_priority_fraction: 0.04
+  causal_advantage_sequence_fraction: 0.0
+  causal_countertrend_sequence_fraction: 0.0
+  # A feasible slot delay is still a real control cost. Keeping this positive
+  # prevents the imagined Actor from exploiting Critic bootstrap by growing
+  # Delta-t without improving the SUMO return.
+  delay_regularization: 0.15
+  speed_regularization: 0.08
+  actor_imagination_exploration_std: 0.25
+  delay_residual_bias: 0.0
+  speed_reduction_bias: 0.0
+  delay_logit_temperature: 1.0
+  speed_logit_temperature: 1.0
+supervision:
+  plateau_patience: 3
+  minimum_score_improvement: 0.5
+  deadlock_consecutive_steps: 120
+  maximum_icv_wait_seconds: 30.0
+  unnecessary_wait_consecutive_steps: 25
+  authorized_stop_consecutive_steps: 50
+acceptance:
+  require_paired_evaluation: true
+  # Stage 2B uses only left turns. SUMO native reaches its shorter free-flow
+  # travel time with repeated -4.5 m/s2 turn-entry brakes, while the controlled
+  # executor obeys the curvature and jerk contract. Require strict safety gain
+  # with no completion/wait/flow regression and bound that deterministic
+  # low-flow safety cost here. Design-flow stages still require net efficiency
+  # improvement and do not inherit these limits.
+  paired_acceptance_mode: lowflow_safety_pareto
+  maximum_mean_icv_wait_regression_seconds: 0.0
+  maximum_individual_icv_wait_regression_seconds: 0.0
+  maximum_mean_icv_time_loss_regression_seconds: 3.0
+  maximum_individual_icv_time_loss_regression_seconds: 3.2
+  maximum_mean_throughput_loss_vph: 0.0
+  minimum_completion_rate: 0.99
+  minimum_icv_completion_rate: 0.99
+  maximum_icv_average_wait_seconds: 5.0
+  maximum_icv_wait_seconds: 20.0
+  maximum_shield_intervention_rate: 0.10
+  maximum_st_graph_rejection_rate: 0.15
+coordination:
+  control_zone_distance_m: 100.0
+  # Align the live ICV shield with the 3.0 s critical TTC evaluation gate in
+  # conflict-rich training; the default remains the legal 1.5 s floor.
+  v39_live_ttc_shield_floor_seconds: 3.0
+  # Revalidate future reservations before the vehicle reaches the irreversible
+  # braking boundary when a newly observed HDV enters the junction.
+  v39_transaction_lock_horizon_seconds: 6.0
+  v39_internal_conflict_hold_ttc_seconds: 0.5
+  v39_internal_icv_geometry_guard_min_penetration: 0.8
+  v39_learned_icv_authority_enabled: true
+  v39_maximum_jerk_mps3: 4.0
+  v39_native_no_regret_reactivation_distance_m: 100.0
+  v39_native_free_flow_slot_handoff_enabled: false
+  v39_native_advisory_slot_handoff_enabled: false
+  v39_native_no_regret_on_rolling_hdv_rollback: false
+  v39_starvation_native_handoff_enabled: false
+  # Exact ETA tracking is deferred until the provisional slot is close enough
+  # to be stable; the earlier approach still obeys the stopping envelope.
+  v39_provisional_profile_tracking_horizon_seconds: 2.0
+  # The 2.7 s mixed-traffic PET is the hard legal floor, not an uncertainty
+  # budget.  A native turning HDV is re-estimated from SUMO at 5 Hz and its
+  # stop-line prediction can move by roughly one control tick while braking to
+  # the internal-lane speed cap.  Reserve one additional 0.3 s so a valid
+  # transaction does not alternate between roadside tracking and SUMO's
+  # junction brake as that estimate moves.
+  joint_conflict_profile_minimum_hdv_pet_seconds: 2.7
+  joint_conflict_profile_minimum_leading_hdv_pet_seconds: 1.5
+  joint_conflict_profile_quantization_guard_seconds: 0.2
+episode:
+  junction_id: "82"
+  run_type: v39_stage_2b_conflict_rich_p010
+  simulation_step: 0.2
+  warmup_seconds: 30
+  simulation_seconds: 600
+  cooldown_seconds: 90
+  traffic_level: v39_conflict_rich_flow400
+  target_vehicles_per_hour: 400
+  weibull_shape: 1.6
+  icv_penetration: 0.10
+  seed: 7
+  traffic: {penetration_assignment: exact}
+  route_generation:
+    extend_routes_upstream: true
+    spawn_distance_to_stop_line: 150.0
+    depart_speed_by_type: {ICV: max, HDV: max}
+  sumo: {backend: libsumo, allow_subprocess_fallback: false}
+  surrogate_safety:
+    enabled: true
+    measures: [TTC, DRAC, PET]
+    thresholds: [3.0, 3.0, 2.0]
+    range_m: 100.0
+    extra_time_seconds: 5.0
+  metrics:
+    queue_speed_threshold_mps: 0.1
+    stuck_speed_threshold_mps: 0.1
+    stuck_duration_threshold_seconds: 30
+  paths: {}
+  movement_probabilities:
+    E_L: 0.25
+    E_S: 0.0
+    E_R: 0.0
+    S_L: 0.25
+    S_S: 0.0
+    S_R: 0.0
+    W_L: 0.25
+    W_S: 0.0
+    W_R: 0.0
+    N_L: 0.25
+    N_S: 0.0
+    N_R: 0.0
+  vehicle_types:
+    ICV: {vClass: passenger, length: 5.0, minGap: 2.5, accel: 2.6, decel: 4.5, sigma: 0.0, maxSpeed: 13.89}
+    HDV: {vClass: passenger, length: 5.0, minGap: 2.5, accel: 2.4, decel: 4.2, sigma: 0.6, maxSpeed: 13.89}

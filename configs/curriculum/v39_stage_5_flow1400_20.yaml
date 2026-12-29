@@ -1,0 +1,267 @@
+schema_version: v39_model_driven_curriculum_stage_v1
+stage_id: 7
+stage_name: v104_priority_quantized_one_shot_wait_replan_flow1400_fixed_20_percent_learning
+train_seeds: [7, 13, 17, 21, 29, 37, 53]
+validation_seeds: [42, 73]
+max_iterations: 8
+episodes_per_seed: 2
+evaluation_repeats: 1
+random_service_probability: 0.75
+random_efss_boundary_probability: 0.55
+random_denial_hold_seconds: 2.0
+random_residual_exploration_mode: stratified_grid
+collection_exploration_std: 0.12
+collection_residual_exploration_std: 0.30
+random_exploration_episode_fraction: 0.50
+random_validation_exploration_episode_fraction: 0.50
+optimization:
+  imagination_horizon: 64
+  # Keep the verified v71/v66 execution contract fixed.  Replay v8 adds a
+  # continuous mean/tail service-debt objective and remains fully teacher-free.
+  # The bounded state/action interaction head is stable under MSE. At 1400
+  # veh/h the low-flow state-reward baseline is out of distribution, so the
+  # complete reward head must adapt while RSSM dynamics and every safety-cost
+  # head remain frozen. Action-branch-only calibration improved mean bias but
+  # could not beat the held-out active-reward MAE gate.
+  world_model_updates: 750
+  actor_updates: 100
+  # Validate both models every 25 updates and retain each Actor validation
+  # checkpoint for exact-route SUMO portfolio selection.  The v234 sweep found
+  # the safe real-environment optimum at step 50 and rejected later drift.
+  actor_real_environment_checkpoint_every: 25
+  actor_validation_every: 25
+  sequence_length: 64
+  batch_size: 8
+  validation_batch_size: 8
+  validation_sample_count: 1024
+  safety_validation_sample_count: 128
+  validation_every: 10
+  world_model_learning_rate: 0.0001
+  # The runtime scheduler changes only when priorities cross a 0.02 decoded
+  # rank. Exploration spans multiple ranks; fine imagined-policy steps keep
+  # real-SUMO checkpoints close to each learned boundary.
+  actor_learning_rate: 0.00003
+  lagrange_learning_rate: 0.005
+  # Do not improve ICV tail delay by exporting emergency braking to native HDVs.
+  # Field order follows V39_COST_FIELDS; only hdv_disturbance is strengthened.
+  initial_cost_multipliers: [20.0, 2.0, 2.0, 2.0, 6.0, 10.0, 20.0, 1.0, 2.0]
+  active_reward_loss_weight: 5.0
+  safety_event_reward_loss_weight: 1.0
+  positive_cost_loss_weight: 8.0
+  adaptive_positive_cost_field_weighting: false
+  active_cost_loss_weight: 25.0
+  cost_head_only_updates: false
+  option_cost_head_only_updates: false
+  reward_option_heads_only_updates: false
+  reward_semantics_heads_only_updates: false
+  reward_head_only_updates: true
+  causal_option_heads_only_updates: false
+  actor_prediction_heads_only_updates: false
+  actor_calibration_heads_only_updates: false
+  reward_action_calibration_only_updates: false
+  option_reward_head_only_updates: false
+  reward_cost_heads_only_updates: false
+  dynamics_reward_only_updates: false
+  reward_action_conditioned: true
+  cost_action_conditioned: true
+  # Make the action effect identifiable from sparse teacher-free Replay:
+  # transition heads receive state, action, and state*action features.
+  transition_action_interaction: true
+  transition_action_architecture: gated_state_baseline_residual_v1
+  transition_action_head_outscale: 0.01
+  transition_reward_head_output: mse
+  cost_hurdle_head: true
+  safety_validation_contract_version: cost_hurdle_frozen_reward_calibration_v3
+  optimizer_reset_contract_version: objective_aware_v2
+  maximum_online_reward_loss_ratio: 1.015
+  option_cost_head: false
+  option_cost_state_conditioned: false
+  option_reward_head: false
+  option_advantage_head: false
+  option_advantage_loss_weight: 5.0
+  option_action_semantic_canonicalization: true
+  option_state_action_interaction: false
+  option_advantage_causal_focus_loss_weight: 1.0
+  counterfactual_incremental_cost: false
+  option_cost_auxiliary_scale: 0.0
+  causal_option_reward: false
+  service_denial_regularization: 2.0
+  causal_option_advantage_scale: 0.0
+  detach_absolute_option_reward_for_actor: false
+  causal_preference_ranking_scale: 0.0
+  causal_preference_temperature: 0.05
+  environment_winner_residual_anchor_scale: 0.0
+  safety_priority_fraction: 0.25
+  causal_countertrend_priority_fraction: 0.04
+  causal_boundary_priority_fraction: 0.04
+  active_action_priority_fraction: 0.25
+  causal_advantage_sequence_fraction: 0.0
+  causal_countertrend_sequence_fraction: 0.0
+  # Keep safety decisions learned, but price avoidable positive residuals
+  # explicitly. The v94 Actor delayed a seed-73 straight ICV by 4.83 s before
+  # any hard projection, so the imagined objective must prefer the EFSS boundary
+  # unless predicted reward/cost justifies a later or slower trajectory.
+  delay_regularization: 0.15
+  speed_regularization: 0.08
+  actor_imagination_exploration_std: 0.08
+  # Residual outputs are affinely zeroed at their configured bias, so a neutral
+  # bias still executes the exact EFSS baseline. Keeping the logits near the
+  # sigmoid midpoint gives Dreamer's policy gradient enough sensitivity to
+  # learn meaningful sub-second slot delays and speed margins.
+  delay_residual_bias: 0.0
+  speed_reduction_bias: 0.0
+  delay_logit_temperature: 1.0
+  speed_logit_temperature: 1.0
+supervision:
+  plateau_patience: 3
+  minimum_score_improvement: 0.5
+  deadlock_consecutive_steps: 120
+  maximum_icv_wait_seconds: 60.0
+  # Saturated unsignalized traffic may legally exceed an absolute wait bound.
+  # Fail only on vehicle-specific continuously-clear-gap starvation.
+  enforce_absolute_icv_wait_gate: false
+  # Preserve the full matched cohort. Warning-level braking is evaluated
+  # relative to native trajectory emergencies and critical encounters; zero
+  # collisions and zero teleports remain mandatory hard gates.
+  enforce_absolute_sumo_emergency_braking_gate: false
+  unnecessary_wait_consecutive_steps: 25
+  authorized_stop_consecutive_steps: 50
+acceptance:
+  require_paired_evaluation: true
+  # At saturated unsignalized demand, judge the controller against the exact
+  # native route/seed pair. Require a material safety gain and completion
+  # continuity while bounding system-level efficiency cost; individual raw
+  # maxima remain diagnostics because legal right-of-way can create long tails.
+  paired_acceptance_mode: highflow_native_relative_pareto
+  require_strict_paired_safety_improvement: true
+  minimum_safety_reduction_fraction: 0.20
+  minimum_completion_rate_ratio: 0.98
+  maximum_mean_all_wait_regression_seconds: 1.0
+  maximum_mean_all_time_loss_regression_seconds: 2.0
+  maximum_mean_hdv_wait_regression_seconds: 3.0
+  maximum_mean_throughput_loss_vph: 28.0
+  minimum_completion_rate: 0.99
+  minimum_icv_completion_rate: 0.99
+  maximum_icv_average_wait_seconds: 15.0
+  maximum_icv_wait_seconds: 45.0
+  maximum_shield_intervention_rate: 0.10
+  maximum_st_graph_rejection_rate: 0.15
+coordination:
+  control_zone_distance_m: 150.0
+  v39_live_ttc_shield_floor_seconds: 3.0
+  v39_transaction_lock_horizon_seconds: 6.0
+  v39_internal_conflict_hold_ttc_seconds: 0.5
+  v39_internal_icv_geometry_guard_min_penetration: 0.8
+  v39_internal_icv_geometry_guard_enabled: false
+  v39_learned_icv_authority_enabled: true
+  v39_conflict_local_execution_enabled: false
+  v39_native_capture_service_order_protection_enabled: false
+  v39_maximum_jerk_mps3: 4.0
+  v39_native_no_regret_reactivation_distance_m: 100.0
+  v39_native_free_flow_slot_handoff_enabled: false
+  v39_explicit_open_native_capture_enabled: false
+  v39_explicit_open_native_capture_distance_m: 6.5
+  v39_explicit_open_native_capture_maximum_speed_mps: 6.0
+  v39_explicit_open_native_capture_minimum_duration_seconds: 0.4
+  # A forecast-only SUMO handoff can strand a stopped ICV behind a continuous
+  # HDV priority stream. Keep learned ownership until an explicitly open gap
+  # is observed and atomically committed.
+  v39_forecast_delay_native_capture_enabled: false
+  v39_forecast_delay_native_capture_minimum_delay_seconds: 2.0
+  v39_forecast_delay_native_capture_maximum_distance_m: 60.0
+  v39_forecast_delay_native_capture_minimum_wait_seconds: 10.0
+  # A legal ICV-first merge remains PREPARE until measured HDV response.
+  v39_yield_response_preview_enabled: true
+  v39_yield_response_preview_commit_distance_m: 28.0
+  v39_yield_response_preview_hdv_commit_distance_m: 2.0
+  v39_yield_response_preview_hdv_deceleration_mps2: 4.2
+  v39_yield_response_preview_response_threshold_mps2: -0.5
+  v39_yield_response_preview_response_duration_seconds: 0.6
+  v39_yield_response_preview_static_fallback_enabled: true
+  joint_conflict_profile_minimum_hdv_pet_seconds: 2.0
+  joint_conflict_profile_quantization_guard_seconds: 0.2
+  minimum_pet: 2.0
+  v39_provisional_profile_tracking_horizon_seconds: 2.0
+  v39_provisional_cumulative_replan_delay_seconds: 30.0
+  v39_stopped_hdv_handoff_maximum_icv_distance_m: 6.0
+  # ICV ownership remains with the learned controller. A repeatedly replanned
+  # but valid near-term slot must not be abandoned to SUMO just before opening.
+  v39_starvation_native_handoff_enabled: false
+  v39_starvation_native_handoff_minimum_wait_seconds: 6.0
+  v39_starvation_native_handoff_minimum_rollback_count: 3
+  v39_starvation_native_handoff_maximum_speed_mps: 0.5
+  v39_starvation_native_handoff_maximum_distance_m: 6.5
+  # A rolling HDV forecast is advisory outside the near-term commitment
+  # boundary.  When revalidation removes an ICV slot, transfer ownership back
+  # to SUMO if the natural arrival is still conflict-free instead of creating
+  # an artificial stop-line phase.
+  v39_native_no_regret_on_rolling_hdv_rollback: false
+  # At the staging boundary, a future slot is advisory rather than a command
+  # to stop.  SUMO keeps its native right-of-way arbitration when no hard
+  # reservation is actually threatened.
+  v39_native_advisory_slot_handoff_enabled: false
+  v39_native_advisory_slot_handoff_distance_m: 2.0
+  # If a provisional slot is invalidated only by SUMO-owned ICVs, transfer
+  # the whole local encounter to SUMO instead of inserting a replan stop.
+  v39_native_replan_on_native_icv_conflict: true
+  # SUMO-owned ICV approaches are hard blockers only when their predicted
+  # entry is imminent. Farther upstream they remain observations, so a dense
+  # ICV stream does not become an accidental all-red reservation phase.
+  v39_native_no_regret_hard_horizon_seconds: 1.5
+  joint_conflict_profile_minimum_leading_hdv_pet_seconds: 1.5
+  # Rolling HDV forecasts stay soft outside this boundary. Pair-local temporal
+  # ordering releases a physically safe gap; only near commitments are hard.
+  v39_statutory_priority_commitment_distance_m: 30.0
+  v39_statutory_priority_commitment_horizon_seconds: 2.0
+  v39_native_merge_headway_seconds: 0.8
+  v39_native_temporal_gap_pet_seconds: 1.5
+  # Keep the incoming lane used by the ST-Graph stable through the control
+  # zone; 512 retains SUMO collision avoidance while disabling voluntary
+  # strategic/cooperative lane changes. 1621 is SUMO's native default mode.
+  v39_icv_lane_change_mode: 512
+  v39_icv_lane_change_restore_mode: 1621
+episode:
+  junction_id: "82"
+  run_type: v39_stage_5_flow1400_p020
+  simulation_step: 0.2
+  warmup_seconds: 60
+  simulation_seconds: 600
+  cooldown_seconds: 180
+  traffic_level: v39_flow1400
+  target_vehicles_per_hour: 1400
+  weibull_shape: 1.6
+  icv_penetration: 0.20
+  seed: 7
+  traffic: {penetration_assignment: exact}
+  route_generation:
+    extend_routes_upstream: true
+    spawn_distance_to_stop_line: 200.0
+    depart_speed_by_type: {ICV: max, HDV: max}
+  sumo: {backend: libsumo, allow_subprocess_fallback: false}
+  surrogate_safety:
+    enabled: true
+    measures: [TTC, DRAC, PET]
+    thresholds: [3.0, 3.0, 2.0]
+    range_m: 100.0
+    extra_time_seconds: 5.0
+  metrics:
+    queue_speed_threshold_mps: 0.1
+    stuck_speed_threshold_mps: 0.1
+    stuck_duration_threshold_seconds: 30
+  paths: {}
+  movement_probabilities:
+    E_L: 0.08333333333333333
+    E_S: 0.08333333333333333
+    E_R: 0.08333333333333333
+    S_L: 0.08333333333333333
+    S_S: 0.08333333333333333
+    S_R: 0.08333333333333333
+    W_L: 0.08333333333333333
+    W_S: 0.08333333333333333
+    W_R: 0.08333333333333333
+    N_L: 0.08333333333333333
+    N_S: 0.08333333333333333
+    N_R: 0.08333333333333337
+  vehicle_types:
+    ICV: {vClass: passenger, length: 5.0, minGap: 2.5, accel: 2.6, decel: 4.5, sigma: 0.0, maxSpeed: 13.89}
+    HDV: {vClass: passenger, length: 5.0, minGap: 2.5, accel: 2.4, decel: 4.2, sigma: 0.6, maxSpeed: 13.89}

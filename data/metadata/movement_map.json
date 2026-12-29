@@ -1,0 +1,1089 @@
+{
+  "all_connected": true,
+  "connected_count": 12,
+  "movements": [
+    {
+      "approach": "E",
+      "approach_name": "east",
+      "connection_lanes": [
+        {
+          "dir": "l",
+          "from_lane": "-66_3",
+          "internal_lanes": [
+            ":82_3_0",
+            ":82_16_0"
+          ],
+          "link_index": 3,
+          "path_edges": [
+            "-66",
+            ":82_3",
+            ":82_16",
+            "54"
+          ],
+          "state": "m",
+          "to_lane": "54_1",
+          "via": ":82_3_0"
+        }
+      ],
+      "connection_path_edges": [
+        "-66",
+        ":82_3",
+        ":82_16",
+        "54"
+      ],
+      "connectivity_verified": true,
+      "incoming_edge": "-66",
+      "incoming_lanes": [
+        "-66_0",
+        "-66_1",
+        "-66_2",
+        "-66_3"
+      ],
+      "internal_lanes": [
+        ":82_3_0",
+        ":82_16_0"
+      ],
+      "movement": "E_L",
+      "outgoing_edge": "54",
+      "outgoing_lanes": [
+        "54_0",
+        "54_1"
+      ],
+      "route_edges": [
+        "-66",
+        "54"
+      ],
+      "turn": "L",
+      "turn_name": "left"
+    },
+    {
+      "approach": "E",
+      "approach_name": "east",
+      "connection_lanes": [
+        {
+          "dir": "s",
+          "from_lane": "-66_1",
+          "internal_lanes": [
+            ":82_1_0"
+          ],
+          "link_index": 1,
+          "path_edges": [
+            "-66",
+            ":82_1",
+            "23"
+          ],
+          "state": "M",
+          "to_lane": "23_0",
+          "via": ":82_1_0"
+        },
+        {
+          "dir": "s",
+          "from_lane": "-66_2",
+          "internal_lanes": [
+            ":82_1_1"
+          ],
+          "link_index": 2,
+          "path_edges": [
+            "-66",
+            ":82_1",
+            "23"
+          ],
+          "state": "M",
+          "to_lane": "23_1",
+          "via": ":82_1_1"
+        }
+      ],
+      "connection_path_edges": [
+        "-66",
+        ":82_1",
+        "23"
+      ],
+      "connectivity_verified": true,
+      "incoming_edge": "-66",
+      "incoming_lanes": [
+        "-66_0",
+        "-66_1",
+        "-66_2",
+        "-66_3"
+      ],
+      "internal_lanes": [
+        ":82_1_0",
+        ":82_1_1"
+      ],
+      "movement": "E_S",
+      "outgoing_edge": "23",
+      "outgoing_lanes": [
+        "23_0",
+        "23_1"
+      ],
+      "route_edges": [
+        "-66",
+        "23"
+      ],
+      "turn": "S",
+      "turn_name": "straight"
+    },
+    {
+      "approach": "E",
+      "approach_name": "east",
+      "connection_lanes": [
+        {
+          "dir": "r",
+          "from_lane": "-66_0",
+          "internal_lanes": [
+            ":82_0_0"
+          ],
+          "link_index": 0,
+          "path_edges": [
+            "-66",
+            ":82_0",
+            "30"
+          ],
+          "state": "M",
+          "to_lane": "30_0",
+          "via": ":82_0_0"
+        }
+      ],
+      "connection_path_edges": [
+        "-66",
+        ":82_0",
+        "30"
+      ],
+      "connectivity_verified": true,
+      "incoming_edge": "-66",
+      "incoming_lanes": [
+        "-66_0",
+        "-66_1",
+        "-66_2",
+        "-66_3"
+      ],
+      "internal_lanes": [
+        ":82_0_0"
+      ],
+      "movement": "E_R",
+      "outgoing_edge": "30",
+      "outgoing_lanes": [
+        "30_0",
+        "30_1"
+      ],
+      "route_edges": [
+        "-66",
+        "30"
+      ],
+      "turn": "R",
+      "turn_name": "right"
+    },
+    {
+      "approach": "S",
+      "approach_name": "south",
+      "connection_lanes": [
+        {
+          "dir": "l",
+          "from_lane": "-54_3",
+          "internal_lanes": [
+            ":82_7_0"
+          ],
+          "link_index": 7,
+          "path_edges": [
+            "-54",
+            ":82_7",
+            "23"
+          ],
+          "state": "m",
+          "to_lane": "23_1",
+          "via": ":82_7_0"
+        }
+      ],
+      "connection_path_edges": [
+        "-54",
+        ":82_7",
+        "23"
+      ],
+      "connectivity_verified": true,
+      "incoming_edge": "-54",
+      "incoming_lanes": [
+        "-54_0",
+        "-54_1",
+        "-54_2",
+        "-54_3"
+      ],
+      "internal_lanes": [
+        ":82_7_0"
+      ],
+      "movement": "S_L",
+      "outgoing_edge": "23",
+      "outgoing_lanes": [
+        "23_0",
+        "23_1"
+      ],
+      "route_edges": [
+        "-54",
+        "23"
+      ],
+      "turn": "L",
+      "turn_name": "left"
+    },
+    {
+      "approach": "S",
+      "approach_name": "south",
+      "connection_lanes": [
+        {
+          "dir": "s",
+          "from_lane": "-54_1",
+          "internal_lanes": [
+            ":82_5_0"
+          ],
+          "link_index": 5,
+          "path_edges": [
+            "-54",
+            ":82_5",
+            "30"
+          ],
+          "state": "m",
+          "to_lane": "30_0",
+          "via": ":82_5_0"
+        },
+        {
+          "dir": "s",
+          "from_lane": "-54_2",
+          "internal_lanes": [
+            ":82_5_1"
+          ],
+          "link_index": 6,
+          "path_edges": [
+            "-54",
+            ":82_5",
+            "30"
+          ],
+          "state": "m",
+          "to_lane": "30_1",
+          "via": ":82_5_1"
+        }
+      ],
+      "connection_path_edges": [
+        "-54",
+        ":82_5",
+        "30"
+      ],
+      "connectivity_verified": true,
+      "incoming_edge": "-54",
+      "incoming_lanes": [
+        "-54_0",
+        "-54_1",
+        "-54_2",
+        "-54_3"
+      ],
+      "internal_lanes": [
+        ":82_5_0",
+        ":82_5_1"
+      ],
+      "movement": "S_S",
+      "outgoing_edge": "30",
+      "outgoing_lanes": [
+        "30_0",
+        "30_1"
+      ],
+      "route_edges": [
+        "-54",
+        "30"
+      ],
+      "turn": "S",
+      "turn_name": "straight"
+    },
+    {
+      "approach": "S",
+      "approach_name": "south",
+      "connection_lanes": [
+        {
+          "dir": "r",
+          "from_lane": "-54_0",
+          "internal_lanes": [
+            ":82_4_0"
+          ],
+          "link_index": 4,
+          "path_edges": [
+            "-54",
+            ":82_4",
+            "66"
+          ],
+          "state": "m",
+          "to_lane": "66_0",
+          "via": ":82_4_0"
+        }
+      ],
+      "connection_path_edges": [
+        "-54",
+        ":82_4",
+        "66"
+      ],
+      "connectivity_verified": true,
+      "incoming_edge": "-54",
+      "incoming_lanes": [
+        "-54_0",
+        "-54_1",
+        "-54_2",
+        "-54_3"
+      ],
+      "internal_lanes": [
+        ":82_4_0"
+      ],
+      "movement": "S_R",
+      "outgoing_edge": "66",
+      "outgoing_lanes": [
+        "66_0",
+        "66_1"
+      ],
+      "route_edges": [
+        "-54",
+        "66"
+      ],
+      "turn": "R",
+      "turn_name": "right"
+    },
+    {
+      "approach": "W",
+      "approach_name": "west",
+      "connection_lanes": [
+        {
+          "dir": "l",
+          "from_lane": "-23_3",
+          "internal_lanes": [
+            ":82_11_0",
+            ":82_17_0"
+          ],
+          "link_index": 11,
+          "path_edges": [
+            "-23",
+            ":82_11",
+            ":82_17",
+            "30"
+          ],
+          "state": "m",
+          "to_lane": "30_1",
+          "via": ":82_11_0"
+        }
+      ],
+      "connection_path_edges": [
+        "-23",
+        ":82_11",
+        ":82_17",
+        "30"
+      ],
+      "connectivity_verified": true,
+      "incoming_edge": "-23",
+      "incoming_lanes": [
+        "-23_0",
+        "-23_1",
+        "-23_2",
+        "-23_3"
+      ],
+      "internal_lanes": [
+        ":82_11_0",
+        ":82_17_0"
+      ],
+      "movement": "W_L",
+      "outgoing_edge": "30",
+      "outgoing_lanes": [
+        "30_0",
+        "30_1"
+      ],
+      "route_edges": [
+        "-23",
+        "30"
+      ],
+      "turn": "L",
+      "turn_name": "left"
+    },
+    {
+      "approach": "W",
+      "approach_name": "west",
+      "connection_lanes": [
+        {
+          "dir": "s",
+          "from_lane": "-23_1",
+          "internal_lanes": [
+            ":82_9_0"
+          ],
+          "link_index": 9,
+          "path_edges": [
+            "-23",
+            ":82_9",
+            "66"
+          ],
+          "state": "M",
+          "to_lane": "66_0",
+          "via": ":82_9_0"
+        },
+        {
+          "dir": "s",
+          "from_lane": "-23_2",
+          "internal_lanes": [
+            ":82_9_1"
+          ],
+          "link_index": 10,
+          "path_edges": [
+            "-23",
+            ":82_9",
+            "66"
+          ],
+          "state": "M",
+          "to_lane": "66_1",
+          "via": ":82_9_1"
+        }
+      ],
+      "connection_path_edges": [
+        "-23",
+        ":82_9",
+        "66"
+      ],
+      "connectivity_verified": true,
+      "incoming_edge": "-23",
+      "incoming_lanes": [
+        "-23_0",
+        "-23_1",
+        "-23_2",
+        "-23_3"
+      ],
+      "internal_lanes": [
+        ":82_9_0",
+        ":82_9_1"
+      ],
+      "movement": "W_S",
+      "outgoing_edge": "66",
+      "outgoing_lanes": [
+        "66_0",
+        "66_1"
+      ],
+      "route_edges": [
+        "-23",
+        "66"
+      ],
+      "turn": "S",
+      "turn_name": "straight"
+    },
+    {
+      "approach": "W",
+      "approach_name": "west",
+      "connection_lanes": [
+        {
+          "dir": "r",
+          "from_lane": "-23_0",
+          "internal_lanes": [
+            ":82_8_0"
+          ],
+          "link_index": 8,
+          "path_edges": [
+            "-23",
+            ":82_8",
+            "54"
+          ],
+          "state": "M",
+          "to_lane": "54_0",
+          "via": ":82_8_0"
+        }
+      ],
+      "connection_path_edges": [
+        "-23",
+        ":82_8",
+        "54"
+      ],
+      "connectivity_verified": true,
+      "incoming_edge": "-23",
+      "incoming_lanes": [
+        "-23_0",
+        "-23_1",
+        "-23_2",
+        "-23_3"
+      ],
+      "internal_lanes": [
+        ":82_8_0"
+      ],
+      "movement": "W_R",
+      "outgoing_edge": "54",
+      "outgoing_lanes": [
+        "54_0",
+        "54_1"
+      ],
+      "route_edges": [
+        "-23",
+        "54"
+      ],
+      "turn": "R",
+      "turn_name": "right"
+    },
+    {
+      "approach": "N",
+      "approach_name": "north",
+      "connection_lanes": [
+        {
+          "dir": "l",
+          "from_lane": "-30_3",
+          "internal_lanes": [
+            ":82_15_0"
+          ],
+          "link_index": 15,
+          "path_edges": [
+            "-30",
+            ":82_15",
+            "66"
+          ],
+          "state": "m",
+          "to_lane": "66_1",
+          "via": ":82_15_0"
+        }
+      ],
+      "connection_path_edges": [
+        "-30",
+        ":82_15",
+        "66"
+      ],
+      "connectivity_verified": true,
+      "incoming_edge": "-30",
+      "incoming_lanes": [
+        "-30_0",
+        "-30_1",
+        "-30_2",
+        "-30_3"
+      ],
+      "internal_lanes": [
+        ":82_15_0"
+      ],
+      "movement": "N_L",
+      "outgoing_edge": "66",
+      "outgoing_lanes": [
+        "66_0",
+        "66_1"
+      ],
+      "route_edges": [
+        "-30",
+        "66"
+      ],
+      "turn": "L",
+      "turn_name": "left"
+    },
+    {
+      "approach": "N",
+      "approach_name": "north",
+      "connection_lanes": [
+        {
+          "dir": "s",
+          "from_lane": "-30_1",
+          "internal_lanes": [
+            ":82_13_0"
+          ],
+          "link_index": 13,
+          "path_edges": [
+            "-30",
+            ":82_13",
+            "54"
+          ],
+          "state": "m",
+          "to_lane": "54_0",
+          "via": ":82_13_0"
+        },
+        {
+          "dir": "s",
+          "from_lane": "-30_2",
+          "internal_lanes": [
+            ":82_13_1"
+          ],
+          "link_index": 14,
+          "path_edges": [
+            "-30",
+            ":82_13",
+            "54"
+          ],
+          "state": "m",
+          "to_lane": "54_1",
+          "via": ":82_13_1"
+        }
+      ],
+      "connection_path_edges": [
+        "-30",
+        ":82_13",
+        "54"
+      ],
+      "connectivity_verified": true,
+      "incoming_edge": "-30",
+      "incoming_lanes": [
+        "-30_0",
+        "-30_1",
+        "-30_2",
+        "-30_3"
+      ],
+      "internal_lanes": [
+        ":82_13_0",
+        ":82_13_1"
+      ],
+      "movement": "N_S",
+      "outgoing_edge": "54",
+      "outgoing_lanes": [
+        "54_0",
+        "54_1"
+      ],
+      "route_edges": [
+        "-30",
+        "54"
+      ],
+      "turn": "S",
+      "turn_name": "straight"
+    },
+    {
+      "approach": "N",
+      "approach_name": "north",
+      "connection_lanes": [
+        {
+          "dir": "r",
+          "from_lane": "-30_0",
+          "internal_lanes": [
+            ":82_12_0"
+          ],
+          "link_index": 12,
+          "path_edges": [
+            "-30",
+            ":82_12",
+            "23"
+          ],
+          "state": "m",
+          "to_lane": "23_0",
+          "via": ":82_12_0"
+        }
+      ],
+      "connection_path_edges": [
+        "-30",
+        ":82_12",
+        "23"
+      ],
+      "connectivity_verified": true,
+      "incoming_edge": "-30",
+      "incoming_lanes": [
+        "-30_0",
+        "-30_1",
+        "-30_2",
+        "-30_3"
+      ],
+      "internal_lanes": [
+        ":82_12_0"
+      ],
+      "movement": "N_R",
+      "outgoing_edge": "23",
+      "outgoing_lanes": [
+        "23_0",
+        "23_1"
+      ],
+      "route_edges": [
+        "-30",
+        "23"
+      ],
+      "turn": "R",
+      "turn_name": "right"
+    }
+  ],
+  "source": "/home/pc/ii/data/sumo/chongqing_full.net.xml",
+  "source_type": "sumo_net_xml_actual_connections",
+  "sumo_junction_id": "82",
+  "sumo_priority_contract": {
+    "junction_id": "82",
+    "movement_link_indices": {
+      "E_L": [
+        3
+      ],
+      "E_R": [
+        0
+      ],
+      "E_S": [
+        1,
+        2
+      ],
+      "N_L": [
+        15
+      ],
+      "N_R": [
+        12
+      ],
+      "N_S": [
+        13,
+        14
+      ],
+      "S_L": [
+        7
+      ],
+      "S_R": [
+        4
+      ],
+      "S_S": [
+        5,
+        6
+      ],
+      "W_L": [
+        11
+      ],
+      "W_R": [
+        8
+      ],
+      "W_S": [
+        9,
+        10
+      ]
+    },
+    "priority_relations": [
+      {
+        "foe_link_pairs": [
+          [
+            3,
+            7
+          ]
+        ],
+        "priority_movement": "E_L",
+        "yielding_movement": "S_L"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "priority_movement": "E_L",
+        "yielding_movement": "S_S"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ]
+        ],
+        "priority_movement": "W_S",
+        "yielding_movement": "E_L"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            3,
+            15
+          ]
+        ],
+        "priority_movement": "E_L",
+        "yielding_movement": "N_L"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            3,
+            13
+          ],
+          [
+            3,
+            14
+          ]
+        ],
+        "priority_movement": "E_L",
+        "yielding_movement": "N_S"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        "priority_movement": "E_S",
+        "yielding_movement": "S_L"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "priority_movement": "E_S",
+        "yielding_movement": "S_S"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            1,
+            11
+          ],
+          [
+            2,
+            11
+          ]
+        ],
+        "priority_movement": "E_S",
+        "yielding_movement": "W_L"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            15
+          ]
+        ],
+        "priority_movement": "E_S",
+        "yielding_movement": "N_L"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            1,
+            13
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            2,
+            14
+          ]
+        ],
+        "priority_movement": "E_S",
+        "yielding_movement": "N_S"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            12
+          ]
+        ],
+        "priority_movement": "E_S",
+        "yielding_movement": "N_R"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "priority_movement": "E_R",
+        "yielding_movement": "S_S"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            7,
+            11
+          ]
+        ],
+        "priority_movement": "W_L",
+        "yielding_movement": "S_L"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            10
+          ]
+        ],
+        "priority_movement": "W_S",
+        "yielding_movement": "S_L"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            7,
+            13
+          ],
+          [
+            7,
+            14
+          ]
+        ],
+        "priority_movement": "N_S",
+        "yielding_movement": "S_L"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "priority_movement": "W_L",
+        "yielding_movement": "S_S"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            6,
+            10
+          ]
+        ],
+        "priority_movement": "W_S",
+        "yielding_movement": "S_S"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            5,
+            15
+          ],
+          [
+            6,
+            15
+          ]
+        ],
+        "priority_movement": "S_S",
+        "yielding_movement": "N_L"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "priority_movement": "W_S",
+        "yielding_movement": "S_R"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            11,
+            15
+          ]
+        ],
+        "priority_movement": "W_L",
+        "yielding_movement": "N_L"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            14
+          ]
+        ],
+        "priority_movement": "W_L",
+        "yielding_movement": "N_S"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            9,
+            15
+          ],
+          [
+            10,
+            15
+          ]
+        ],
+        "priority_movement": "W_S",
+        "yielding_movement": "N_L"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            9,
+            13
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            10,
+            14
+          ]
+        ],
+        "priority_movement": "W_S",
+        "yielding_movement": "N_S"
+      },
+      {
+        "foe_link_pairs": [
+          [
+            8,
+            13
+          ],
+          [
+            8,
+            14
+          ]
+        ],
+        "priority_movement": "W_R",
+        "yielding_movement": "N_S"
+      }
+    ],
+    "schema_version": "sumo_movement_priority_contract_v1",
+    "source": "sumo_junction_request_response_matrix",
+    "unresolved_foe_relations": []
+  },
+  "target_opendrive_junction_id": "82",
+  "total_count": 12
+}

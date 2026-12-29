@@ -1,0 +1,11 @@
+# WM r2 candidate + action-conditioned gap-acceptance head (predicted intrusion precedence, p >= 0.8).
+courtesy_enabled: true
+plan_log: true
+merge_entry_from_observed_entry: true
+hdv_interval_log: true
+occupancy_model_path: training_assets/occupancy_wm/occ_wm_r2.npz
+occupancy_enter_quantile: 0.005
+occupancy_max_raise_s: 1.0
+occupancy_plan_max_raise_s: 1000.0
+yield_model_path: training_assets/occupancy_wm/yield_wm_r1.npz
+yield_intrusion_threshold: 0.8

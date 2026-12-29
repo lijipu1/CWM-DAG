@@ -1,0 +1,11 @@
+{
+  "source": "/home/pc/ii/data/sumo/chongqing_full.net.xml",
+  "target": "/home/pc/ii/data/sumo/chongqing_full_wait_v2.net.xml",
+  "source_sha256": "0b7537c08da942796995c40f7cb0700550c384687f13d988b257c7c57d5f3e21",
+  "target_sha256": "59e2e6db530c05e12f7913b8dd37a9bf8a26eb47fb0f2f2ceda71bdfa8db0a2a",
+  "waiting_retreat_m": 2.0,
+  "unchanged_connections_and_priority": true,
+  "unchanged_turn_centerline_and_total_length": true,
+  "evidence": "outputs/v353_internal_wait_geometry_20260915/audit.json",
+  "scope": "Simulation geometry repair; not field-calibrated road validation"
+}

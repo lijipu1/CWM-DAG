@@ -1,0 +1,5 @@
+# Candidate v3 = frozen v2 + merge-entry window measured from the foe's
+# observed junction entry (bug fix found by tracing a dev-seed tail).
+courtesy_enabled: true
+plan_log: true
+merge_entry_from_observed_entry: true

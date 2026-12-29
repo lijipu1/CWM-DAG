@@ -1,0 +1,11 @@
+{
+  "configuration": {
+    "wm_seconds_weight": 0.1,
+    "wm_candidate_margin": 0.0,
+    "wm_net_benefit_relax_s": 0.0
+  },
+  "selected_index": 0,
+  "search_results_path": "stage12_evidence/wm_rankonly_search_results.json",
+  "search_results_sha256": "d7f543de085b51085c8a8b5ae27ab9132bd34dbfc9de8b90eb0d8087c2ab023b",
+  "role": "Nonzero world-model ranking weight within strictly improving analytical candidates; applies identically to Full CWM-DAG and NoOcc."
+}

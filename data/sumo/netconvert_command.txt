@@ -1,0 +1,1 @@
+netconvert --opendrive-files /home/pc/ii/data/raw/chongqing_inter.xodr --output-file /home/pc/ii/data/sumo/chongqing_full.net.xml --tls.discard-loaded true --no-turnarounds true

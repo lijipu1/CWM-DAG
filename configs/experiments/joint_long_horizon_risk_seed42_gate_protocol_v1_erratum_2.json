@@ -1,0 +1,48 @@
+{
+  "schema_version": "joint_long_horizon_risk_frozen_seed42_protocol_erratum_v2",
+  "parent_protocol_path": "configs/experiments/joint_long_horizon_risk_seed42_gate_protocol_v1.json",
+  "parent_protocol_sha256": "1ff523e73c9d7683e3a0eb9226571ac40500fd5bb4dedad09e075ceab6ac0c1e",
+  "supersedes_erratum_path": "configs/experiments/joint_long_horizon_risk_seed42_gate_protocol_v1_erratum_1.json",
+  "supersedes_erratum_sha256": "721e4222567ac30156d0c0450b3c7ec8c94d9fcc9f716cac2f8a2bc0787d7a32",
+  "reason": "the_first_generator_fix_serialized_the_full_junction_by_adding_traversal_plus_pet_before_the_lane_resolved_hard_projector_and_sampled_vehicle_pairs_without_a_rolling_arrival_window",
+  "evidence": {
+    "lead_7_5_probed_branch_point_count": 6,
+    "lead_7_5_preflight_candidate_pair_count": 6,
+    "lead_7_5_accepted_strict_pet_group_count": 0,
+    "lead_9_0_probed_branch_point_count": 37,
+    "lead_9_0_preflight_candidate_pair_count": 38,
+    "lead_9_0_eligible_projected_strategy_count": 75,
+    "lead_9_0_accepted_strict_pet_group_count": 0,
+    "diagnostic_conclusion": "candidate_intents_were_projected_after_at_least_one_target_vehicle_had_no_executable_no_stop_arrival_window"
+  },
+  "generator_fix": {
+    "scope": "offline_counterfactual_label_generation_only",
+    "semantics": "apply_only_the_preregistered_0_0.75_1.5_second_arrival_buffers_and_delegate_lane_resolved_conflict_point_pet_to_the_unchanged_hard_projector;_sample_only_pairs_where_each_vehicle_has_at_least_one_control_interval_of_no_stop_arrival_flexibility",
+    "online_controller_changed": false,
+    "source_path": "src/baselines/joint_counterfactual_branch_runner.py",
+    "source_sha256": "d484a53764e99313628537ed16a74cb922cb6186e6c9140a2e3d868a82595d7d",
+    "test_path": "tests/training/test_joint_counterfactual_branch_runner.py",
+    "test_sha256": "4369ce07703bce9444aca16a97dc70271ed30658b56f48cd01c0a873b9175fbe",
+    "test_count": 11,
+    "all_tests_passed": true
+  },
+  "frozen_candidate_unchanged": {
+    "checkpoint_sha256": "7c489df3708e436f831506e1bf316f360521b23eb886e1734cee2f73ae9e167d",
+    "probability_calibrator_sha256": "a7a3064ae36fed9dde042c42be01f8dbb5667269724bd3b2f1bf4f9093f042f8",
+    "decision_threshold_sha256": "c5e91675614d4d59f0a15843c0249fca3da32505f7682ab6547cc13f7bd0932b",
+    "gradient_update_count_after_seed42_access": 0,
+    "hyperparameter_change_count_after_seed42_access": 0,
+    "threshold_change_count_after_seed42_access": 0
+  },
+  "permitted_rerun": {
+    "seed": 42,
+    "preferred_teacher_pet_lead_seconds": 9.0,
+    "teacher_pet_lead_tolerance_seconds": 0.6,
+    "all_other_collection_parameters": "identical_to_parent_protocol"
+  },
+  "authority": {
+    "approved_for_risk_scoring": false,
+    "approved_for_collision_risk_decision": false,
+    "approved_for_control": false
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "diagnoses": [
+    {
+      "actual_connected_outgoing_edges": [
+        {
+          "auto_turn": "Left",
+          "connection_count": 1,
+          "from_lanes": [
+            "34_2"
+          ],
+          "heading_difference": 71.626,
+          "incoming_edge": "34",
+          "incoming_heading": 354.857,
+          "outgoing_edge": "-58",
+          "outgoing_heading": 66.484,
+          "sumo_directions": [
+            "l"
+          ],
+          "to_lanes": [
+            "-58_2"
+          ],
+          "via_internal_lanes": [
+            ":114_17_0"
+          ]
+        },
+        {
+          "auto_turn": "Straight",
+          "connection_count": 3,
+          "from_lanes": [
+            "34_0",
+            "34_1",
+            "34_2"
+          ],
+          "heading_difference": 3.849,
+          "incoming_edge": "34",
+          "incoming_heading": 354.721,
+          "outgoing_edge": "36",
+          "outgoing_heading": 358.57,
+          "sumo_directions": [
+            "s"
+          ],
+          "to_lanes": [
+            "36_0",
+            "36_1",
+            "36_2"
+          ],
+          "via_internal_lanes": [
+            ":114_14_0",
+            ":114_14_1",
+            ":114_14_2"
+          ]
+        }
+      ],
+      "all_outgoing_geometry": [
+        {
+          "auto_turn": "Left",
+          "connected": true,
+          "connection_count": 1,
+          "from_lanes": [
+            "34_2"
+          ],
+          "heading_difference": 71.8,
+          "incoming_edge": "34",
+          "incoming_heading": 354.679,
+          "outgoing_edge": "-58",
+          "outgoing_heading": 66.479,
+          "to_lanes": [
+            "-58_2"
+          ],
+          "via_internal_lanes": [
+            ":114_17_0"
+          ]
+        },
+        {
+          "auto_turn": "Straight",
+          "connected": true,
+          "connection_count": 3,
+          "from_lanes": [
+            "34_0",
+            "34_1",
+            "34_2"
+          ],
+          "heading_difference": 3.889,
+          "incoming_edge": "34",
+          "incoming_heading": 354.679,
+          "outgoing_edge": "36",
+          "outgoing_heading": 358.568,
+          "to_lanes": [
+            "36_0",
+            "36_1",
+            "36_2"
+          ],
+          "via_internal_lanes": [
+            ":114_14_0",
+            ":114_14_1",
+            ":114_14_2"
+          ]
+        },
+        {
+          "auto_turn": "Right",
+          "connected": false,
+          "connection_count": 0,
+          "from_lanes": [],
+          "heading_difference": -102.982,
+          "incoming_edge": "34",
+          "incoming_heading": 354.679,
+          "outgoing_edge": "15",
+          "outgoing_heading": 251.697,
+          "to_lanes": [],
+          "via_internal_lanes": []
+        },
+        {
+          "auto_turn": "UTurn",
+          "connected": false,
+          "connection_count": 0,
+          "from_lanes": [],
+          "heading_difference": -179.953,
+          "incoming_edge": "34",
+          "incoming_heading": 354.679,
+          "outgoing_edge": "-34",
+          "outgoing_heading": 174.726,
+          "to_lanes": [],
+          "via_internal_lanes": []
+        }
+      ],
+      "cause": "sumo_network_missing_connection",
+      "cause_code": "B",
+      "connectivity_verified": false,
+      "geometry_right_connection_count": 0,
+      "geometry_right_outgoing_edge": "15",
+      "incoming_edge": "34",
+      "mapped_connection_count": 0,
+      "mapped_outgoing_edge": "15",
+      "movement": "W_R",
+      "opendrive_evidence": {
+        "connection_count": 1,
+        "connections": [
+          {
+            "connecting_road": "134",
+            "contact_point": "end",
+            "id": "19",
+            "incoming_road": "34",
+            "lane_links": [
+              {
+                "from": "3",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "15"
+          }
+        ],
+        "incoming_road": "34",
+        "junction_id": "114",
+        "lane_link_count": 1,
+        "outgoing_road": "15"
+      },
+      "recommendation": "OpenDRIVE laneLink exists, but SUMO net.xml has no corresponding lane-to-lane connection; inspect netconvert conversion before using this movement."
+    },
+    {
+      "actual_connected_outgoing_edges": [
+        {
+          "auto_turn": "Left",
+          "connection_count": 1,
+          "from_lanes": [
+            "58_2"
+          ],
+          "heading_difference": 112.078,
+          "incoming_edge": "58",
+          "incoming_heading": 246.49,
+          "outgoing_edge": "36",
+          "outgoing_heading": 358.568,
+          "sumo_directions": [
+            "l"
+          ],
+          "to_lanes": [
+            "36_2"
+          ],
+          "via_internal_lanes": [
+            ":114_3_0"
+          ]
+        },
+        {
+          "auto_turn": "Straight",
+          "connection_count": 3,
+          "from_lanes": [
+            "58_0",
+            "58_1",
+            "58_2"
+          ],
+          "heading_difference": 5.334,
+          "incoming_edge": "58",
+          "incoming_heading": 246.491,
+          "outgoing_edge": "15",
+          "outgoing_heading": 251.825,
+          "sumo_directions": [
+            "s"
+          ],
+          "to_lanes": [
+            "15_0",
+            "15_1",
+            "15_2"
+          ],
+          "via_internal_lanes": [
+            ":114_0_0",
+            ":114_0_1",
+            ":114_0_2"
+          ]
+        }
+      ],
+      "all_outgoing_geometry": [
+        {
+          "auto_turn": "Left",
+          "connected": true,
+          "connection_count": 1,
+          "from_lanes": [
+            "58_2"
+          ],
+          "heading_difference": 112.078,
+          "incoming_edge": "58",
+          "incoming_heading": 246.49,
+          "outgoing_edge": "36",
+          "outgoing_heading": 358.568,
+          "to_lanes": [
+            "36_2"
+          ],
+          "via_internal_lanes": [
+            ":114_3_0"
+          ]
+        },
+        {
+          "auto_turn": "Straight",
+          "connected": true,
+          "connection_count": 3,
+          "from_lanes": [
+            "58_0",
+            "58_1",
+            "58_2"
+          ],
+          "heading_difference": 5.208,
+          "incoming_edge": "58",
+          "incoming_heading": 246.49,
+          "outgoing_edge": "15",
+          "outgoing_heading": 251.697,
+          "to_lanes": [
+            "15_0",
+            "15_1",
+            "15_2"
+          ],
+          "via_internal_lanes": [
+            ":114_0_0",
+            ":114_0_1",
+            ":114_0_2"
+          ]
+        },
+        {
+          "auto_turn": "Right",
+          "connected": false,
+          "connection_count": 0,
+          "from_lanes": [],
+          "heading_difference": -71.763,
+          "incoming_edge": "58",
+          "incoming_heading": 246.49,
+          "outgoing_edge": "-34",
+          "outgoing_heading": 174.726,
+          "to_lanes": [],
+          "via_internal_lanes": []
+        },
+        {
+          "auto_turn": "UTurn",
+          "connected": false,
+          "connection_count": 0,
+          "from_lanes": [],
+          "heading_difference": 179.989,
+          "incoming_edge": "58",
+          "incoming_heading": 246.49,
+          "outgoing_edge": "-58",
+          "outgoing_heading": 66.479,
+          "to_lanes": [],
+          "via_internal_lanes": []
+        }
+      ],
+      "cause": "sumo_network_missing_connection",
+      "cause_code": "B",
+      "connectivity_verified": false,
+      "geometry_right_connection_count": 0,
+      "geometry_right_outgoing_edge": "-34",
+      "incoming_edge": "58",
+      "mapped_connection_count": 0,
+      "mapped_outgoing_edge": "-34",
+      "movement": "N_R",
+      "opendrive_evidence": {
+        "connection_count": 1,
+        "connections": [
+          {
+            "connecting_road": "125",
+            "contact_point": "end",
+            "id": "10",
+            "incoming_road": "58",
+            "lane_links": [
+              {
+                "from": "3",
+                "to": "-1"
+              }
+            ],
+            "outgoing_road": "34"
+          }
+        ],
+        "incoming_road": "58",
+        "junction_id": "114",
+        "lane_link_count": 1,
+        "outgoing_road": "34"
+      },
+      "recommendation": "OpenDRIVE laneLink exists, but SUMO net.xml has no corresponding lane-to-lane connection; inspect netconvert conversion before using this movement."
+    }
+  ],
+  "opendrive_junction_id": "114",
+  "sumo_junction_id": "114"
+}

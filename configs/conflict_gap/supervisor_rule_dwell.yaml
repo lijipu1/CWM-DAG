@@ -1,0 +1,5 @@
+# Rule reference supervisor with a 120 s minimum profile dwell (ablation).
+backend: rule
+period_s: 30
+latency_s: 10
+min_dwell_s: 120

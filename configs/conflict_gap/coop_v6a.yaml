@@ -1,0 +1,6 @@
+courtesy_enabled: true
+pet_icv_s: 2.2
+pet_hdv_s: 2.6
+certificate_extra_margin_s: 0.2
+staging_enabled: true
+plan_log: true

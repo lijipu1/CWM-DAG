@@ -1,0 +1,20 @@
+junction_id: "82"
+run_type: curriculum_stage_7_fixed_80
+simulation_step: 0.2
+warmup_seconds: 60
+simulation_seconds: 600
+cooldown_seconds: 180
+traffic_level: low
+target_vehicles_per_hour: 1400
+weibull_shape: 1.6
+icv_penetration: 0.8
+seed: 7
+traffic: {penetration_assignment: exact}
+route_generation: {extend_routes_upstream: true, spawn_distance_to_stop_line: 65.0, depart_speed_by_type: {ICV: max, HDV: max}}
+sumo: {backend: libsumo, allow_subprocess_fallback: false}
+surrogate_safety: {enabled: true, measures: [TTC, DRAC, PET], thresholds: [3.0, 3.0, 2.0], range_m: 50.0, extra_time_seconds: 5.0}
+metrics: {queue_speed_threshold_mps: 0.1, stuck_speed_threshold_mps: 0.1, stuck_duration_threshold_seconds: 60}
+paths: {net_file: data/sumo/chongqing_full.net.xml, movement_map: data/metadata/movement_map.json, route_file: outputs/curriculum_v3/stage_7/traffic.rou.xml, generation_summary: outputs/curriculum_v3/stage_7/traffic_generation_summary.json, output_dir: outputs/curriculum_v3/stage_7/episode}
+movement_probabilities: {E_L: 0.08333333333333333, E_S: 0.08333333333333333, E_R: 0.08333333333333333, S_L: 0.08333333333333333, S_S: 0.08333333333333333, S_R: 0.08333333333333333, W_L: 0.08333333333333333, W_S: 0.08333333333333333, W_R: 0.08333333333333333, N_L: 0.08333333333333333, N_S: 0.08333333333333333, N_R: 0.08333333333333337}
+vehicle_types: {ICV: {vClass: passenger, length: 5.0, minGap: 2.5, accel: 2.6, decel: 4.5, sigma: 0.0, maxSpeed: 13.89}, HDV: {vClass: passenger, length: 5.0, minGap: 2.5, accel: 2.4, decel: 4.2, sigma: 0.6, maxSpeed: 13.89}}
+rule_baseline: {config_file: configs/rule_baseline_reservation.yaml}

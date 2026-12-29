@@ -1,0 +1,56 @@
+junction_id: "82"
+timing:
+  simulation_step: 0.2
+  vehicle_decision_interval: 0.2
+  roadside_decision_interval: 0.2
+  minimum_phase_hold: 6.0
+  clearance_duration: 1.0
+  grant_validity_duration: 20.0
+request:
+  control_zone_distance: 50.0
+phase_scoring_weights:
+  served_vehicle_count: 100.0
+  total_waiting_time: 2.0
+  maximum_direction_wait: 2.0
+  hdv_disturbance: 25.0
+  phase_switch_cost: 15.0
+  downstream_space: 1000.0
+  safety_feasibility: 1000000.0
+safety:
+  minimum_leader_gap: 6.0
+  minimum_ttc: 2.5
+  minimum_pet: 1.5
+  downstream_min_space: 8.0
+  stop_line_buffer: 2.0
+  wait_stop_duration: 2.0
+  maximum_acceleration: 3.0
+  maximum_deceleration: -6.0
+grant:
+  max_vehicles_per_movement_per_cycle: 6
+  grant_validity_duration: 20.0
+  maximum_wait_before_priority_boost: 20.0
+  maximum_consecutive_service: 6
+deadlock:
+  no_arrival_duration_threshold: 60.0
+  minimum_waiting_vehicle_count: 2
+  queue_non_decrease_window: 30.0
+metrics:
+  stopped_speed_threshold: 0.1
+  following_gap_threshold: 12.0
+  decelerating_acceleration_threshold: -0.5
+integration:
+  hdv_execution_mode: sumo_native
+  hdv_immediate_conflict_distance: 12.0
+  hdv_priority_detection_distance: 50.0
+  hdv_stop_application_distance: 0.0
+  block_hdv_immediate_conflicts_in_candidates: false
+  block_hdv_inside_conflicts_in_candidates: false
+  sumo_native_priority_authority: true
+  sumo_native_longitudinal_safety: true
+  predictive_conflict_zone_release: true
+  icv_wait_control_mode: kinematic_stop
+parameter_status:
+  phase_scoring_weights: curriculum_v2_initial_values
+  safety_thresholds: hard_authority
+  grant_parameters: multi_lane_batch_service
+  sensitivity_analysis_required: true

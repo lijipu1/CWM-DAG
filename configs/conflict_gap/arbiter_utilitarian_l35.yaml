@@ -1,0 +1,8 @@
+# Deterministic reference arbiter, 3.5 s simulated latency (>= measured Qwen3-14B max).
+# Same menu, latency and re-validation as the LLM arbiter (ablation, not an LLM).
+backend: utilitarian
+latency_s: 3.5
+trigger_delay_s: 4.0
+cooldown_s: 4.0
+min_benefit_s: 2.0
+regret_cap_s: 1.9

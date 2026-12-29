@@ -1,0 +1,30 @@
+{
+  "expressions": {
+    "vehicle_interference_weight": "1.238522 + 0.613667 * features[\"icv_followers\"] + 1.725119 * features[\"hdv_followers\"]",
+    "pair_split_preference": "0.609338",
+    "cooperative_priority_bonus": "-0.005088",
+    "net_benefit_threshold_s": "0.694010"
+  },
+  "bounds": {
+    "vehicle_interference_weight": [
+      0.1,
+      20.0
+    ],
+    "pair_split_preference": [
+      0.0,
+      1.0
+    ],
+    "cooperative_priority_bonus": [
+      -1.0,
+      1.0
+    ],
+    "net_benefit_threshold_s": [
+      0.1,
+      1.5
+    ]
+  },
+  "evaluated": false,
+  "selected": false,
+  "origin": "Matched-budget random operator",
+  "feedback": "Round one changed several functions together and showed small low-flow regressions. This round isolates one physical effect per candidate. No official evaluation outcomes used."
+}

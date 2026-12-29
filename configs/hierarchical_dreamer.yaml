@@ -1,0 +1,188 @@
+stage: hierarchical_dreamer_architecture_preflight
+status: reservation_dreamer_online_v15_stage4_v20_passed_curriculum_acceptance_pending
+control_contract:
+  observation_schema: hierarchical_control_observation_v3_stopline_distance_50m
+  control_zone_distance_m: 50.0
+  spawn_distance_to_stop_line_m: 65.0
+  hdv_execution_mode: sumo_native
+  fixed_penetration_curriculum: [0.10, 0.30, 0.50, 0.80]
+  requires_retraining_after_contract_change: false
+  incompatible_checkpoint_reason: old checkpoints were trained with the former 80 m/lane-position distance semantics
+framework:
+  primary: jax
+  official_source: third_party/dreamerv3
+  pytorch_runtime_added: false
+artifacts:
+  vehicle_world_model: outputs/vehicle_dreamer/world_model_full_offline/best_checkpoint
+  vehicle_actor_critic: outputs/vehicle_dreamer/roadside_conditioned_d6_d7_gate_20260810/overall_gate.json
+  vehicle_roadside_joint_latents: outputs/hierarchical_dreamer/vehicle_roadside_joint_latents_v1_20260810/manifest.json
+  roadside_replay: outputs/hierarchical_dreamer/roadside_replay_v2/manifest.json
+  roadside_world_model: outputs/hierarchical_dreamer/roadside_world_model_v2_approved_20260810/manifest.json
+  roadside_posterior_latents: outputs/hierarchical_dreamer/roadside_source_posterior_latents_v2_20260810/manifest.json
+  candidate_phase_counterfactual_data: outputs/hierarchical_dreamer/candidate_phase_counterfactual_v1/manifest.json
+  roadside_diffusion_dataset: outputs/hierarchical_dreamer/roadside_diffusion_counterfactual_v2_causal_20260810/manifest.json
+  roadside_diffusion: outputs/hierarchical_dreamer/roadside_diffusion_v2_causal_final_approved_20260810/manifest.json
+  roadside_actor_critic: outputs/hierarchical_dreamer/roadside_actor_v2_causal_final_approved_20260810/manifest.json
+  reservation_diffusion: outputs/hierarchical_dreamer/reservation_diffusion_v4_agent_windows23_critical4m_approved_20260811/manifest.json
+  reservation_actor_critic: outputs/hierarchical_dreamer/reservation_actor_counterfactual_v3_approved_20260811/manifest.json
+  reservation_shadow_gate: outputs/hierarchical_dreamer/reservation_actor_shadow_formal_v3_100ep_20260811/reservation_shadow_gate.json
+  reservation_online_canary_gate: outputs/hierarchical_dreamer/reservation_online_paired_canary_v15_continuous_slot_tracking_20ep_20260811/reservation_online_canary_gate.json
+  stage4_vlm_gate: outputs/hierarchical_dreamer/stage4_longtail_reservation_v20_curriculum80_qwen3b_20260811/stage4_gate.json
+map:
+  junction_id: "82"
+  net_file: data/sumo/chongqing_full.net.xml
+  movement_map: data/metadata/movement_map.json
+  conflict_matrix: data/metadata/junction_82_conflict_matrix.json
+  phase_library: data/metadata/junction_82_phase_library.json
+data_boundary:
+  train_seeds: [7, 13, 21]
+  validation_seed: 42
+  heldout_seed: 100
+  heldout_access_during_development: false
+timing:
+  simulation_step_seconds: 0.2
+  vehicle_system1_hz: 5.0
+  roadside_risk_hz: 5.0
+  vlm_system2_hz: 0.5
+  minimum_phase_hold_seconds: 10.0
+safety:
+  authoritative_gate: src.control.safety_gate.SafetyGate
+  legal_policy: src.rules.hdv_law_policy.HDVLawPolicy
+  minimum_ttc_seconds: 2.5
+  minimum_pet_seconds: 1.5
+  maximum_diffusion_collision_probability: 0.30
+  fail_closed_when_risk_missing: true
+vlm:
+  enabled: false
+  provider: baseline
+  endpoint_env: VLM_ENDPOINT
+  api_key_env: OPENAI_API_KEY
+  model: ""
+  model_env: VLM_MODEL
+  timeout_seconds: 30.0
+  maximum_tokens: 512
+  output_schema: vehicle_vlm_guidance_v1
+  applies_at_episode_boundary_only: true
+  free_form_chain_of_thought_used: false
+  bounds:
+    minimum_ttc_delta: [0.0, 1.5]
+    minimum_pet_delta: [0.0, 1.0]
+    collision_threshold_multiplier: [0.5, 1.0]
+    reward_multiplier: [0.8, 1.2]
+diffusion:
+  enabled: true
+  role: candidate_phase_conditional_risk_predictor
+  replaces_vehicle_rssm: false
+  horizon: 25
+  samples: 32
+  diffusion_steps: 20
+  maximum_agents: 32
+  trajectory_dimensions: 4
+  phase_embedding_dimension: 64
+  hidden_dimensions: [256, 256, 256]
+  time_embedding_dimension: 32
+  beta_start: 0.0001
+  beta_end: 0.02
+  learning_rate: 0.0001
+  gradient_clip: 100.0
+  checkpoint_required_for_control: true
+world_model:
+  implementation: official_jax_dreamerv3_with_vehicle_adapter
+  checkpoint: outputs/vehicle_dreamer/world_model_full_offline/best_checkpoint
+  frozen_during_actor_critic: true
+  latent_dimension: 1536
+roadside_world_model:
+  implementation: official_jax_dreamerv3_with_roadside_adapter
+  replay_schema: roadside_replay_v2
+  observation_dimension: 328
+  action_dimension: 112
+  sequence_length: 32
+  deterministic_state_dimension: 512
+  stochastic_state_dimension: 32
+  stochastic_classes: 32
+  latent_dimension: 1536
+  hidden_dimension: 512
+  encoder_layers: 3
+  decoder_layers: 3
+  formal_checkpoint_required_for_downstream: true
+roadside_agent:
+  enabled_for_online_control: true
+  candidate_generator: src.phase.candidate_generator.CandidateGenerator
+  grant_manager: src.phase.grant_manager.GrantManager
+  phase_actor_checkpoint_required: true
+  actor_hidden_dimensions: [256, 256]
+  value_hidden_dimensions: [256, 256]
+  action_dimension: 112
+  vlm_guidance_dimension: 8
+  value_support_requires_train_only_audit: true
+vehicle_agent:
+  enabled_for_online_control: true
+  tactical_actions: [WAIT, ENTER]
+  motion_actions: [ACCELERATE, KEEP, DECELERATE, STOP]
+  wait_uses_native_sumo: true
+  ungranted_uses_native_sumo: true
+  safety_denial_uses_native_sumo: true
+  value_support:
+    schema: vehicle_value_support_v2
+    symlog_min: -3.250616
+    symlog_max: 3.250616
+    bins: 255
+    raw_min: -24.8062
+    raw_max: 24.8062
+  current_gate: D6_D7_passed_with_roadside_latent_FiLM_conditioning
+rewards:
+  runtime_vlm_mutation_allowed: false
+  bounded_episode_boundary_vlm_guidance_allowed: true
+  changes_require_new_experiment_config: true
+  roadside:
+    throughput: 1.0
+    delay: 1.0
+    safety: 1.0
+    smooth_phase: 1.0
+  vehicle_source: src.rewards.vehicle_reward.VehicleRewardCalculator
+monitoring:
+  deadlock_speed_threshold_mps: 0.1
+  deadlock_consecutive_steps: 120
+  checkpoint_selection_requires_safety: true
+  runtime_code_mutation_allowed: false
+  rollback_registered_checkpoint_only: true
+training:
+  diffusion:
+    updates: 2000
+    batch_size: 16
+    evaluation_interval: 50
+    validation_batches: 8
+    early_stop_patience: 8
+    minimum_relative_improvement: 0.005
+  roadside_actor:
+    updates: 2000
+    batch_size: 64
+    evaluation_interval: 50
+    validation_batches: 8
+    early_stop_patience: 10
+    discount: 0.997
+curriculum:
+  maximum_episodes_per_stage: 1000
+  evaluation_interval: 25
+  auto_tune_after_episodes: 500
+  state_path: outputs/hierarchical_dreamer/curriculum/curriculum_state.json
+auto_tuning:
+  applies_at_episode_boundary_only: true
+  presets:
+    nominal:
+      safety_weight_multiplier: 1.0
+      collision_threshold_multiplier: 1.0
+      wait_penalty_threshold_multiplier: 1.0
+    safety_emphasis:
+      safety_weight_multiplier: 1.2
+      collision_threshold_multiplier: 0.8
+      wait_penalty_threshold_multiplier: 1.0
+    mobility_recovery:
+      safety_weight_multiplier: 1.0
+      collision_threshold_multiplier: 1.0
+      wait_penalty_threshold_multiplier: 0.8
+activation:
+  preflight_only: true
+  sumo_online_control: false
+  sumo_shadow_control: false
+  formal_training: true

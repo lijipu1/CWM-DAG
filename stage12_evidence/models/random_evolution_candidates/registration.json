@@ -1,0 +1,61 @@
+{
+  "candidates": [
+    {
+      "path": "stage12_evidence/models/random_evolution_candidates/candidate_0.json",
+      "sha256": "9bf62e4e30ee29e024b9ea0a3e407c9c8506d08f22368834f14b3d249544428b"
+    },
+    {
+      "path": "stage12_evidence/models/random_evolution_candidates/candidate_1.json",
+      "sha256": "9a690e1fc6e97fc4f001343ded8b2ba2a834878ba30ad5bc4e968b241baf3e15"
+    },
+    {
+      "path": "stage12_evidence/models/random_evolution_candidates/candidate_2.json",
+      "sha256": "765c669816a8f1f89e9d66bcfdd802c8ba1d8f44ffdd227095876cdae643e51d"
+    },
+    {
+      "path": "stage12_evidence/models/random_evolution_candidates/candidate_3.json",
+      "sha256": "2ab087359d6416e21dfdd98e3f2793611eeaa37507a93ee109f1e447d6e29c13"
+    },
+    {
+      "path": "stage12_evidence/models/random_evolution_candidates/candidate_4.json",
+      "sha256": "5eab860b23888689ebe8f57b6333bfda8d340a35a9325118699e867e14239303"
+    },
+    {
+      "path": "stage12_evidence/models/random_evolution_candidates/candidate_5.json",
+      "sha256": "65bca112e695ea14a0b77e9e8bb2e4bd86c70380eb731fb8202255cabeb791e6"
+    }
+  ],
+  "development_seeds": [
+    2201,
+    2202,
+    2203,
+    2204,
+    2205,
+    2206,
+    2207,
+    2208,
+    2209,
+    2210,
+    2211,
+    2212
+  ],
+  "official_evaluation_seeds_excluded": [
+    42,
+    73
+  ],
+  "audit_seeds_excluded": [
+    3101,
+    3102,
+    3103,
+    3104,
+    3105,
+    3106,
+    3107,
+    3108,
+    3109,
+    3110,
+    3111,
+    3112
+  ],
+  "round": 2
+}

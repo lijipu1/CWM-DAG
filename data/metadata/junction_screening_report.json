@@ -1,0 +1,3268 @@
+{
+  "candidate_opendrive_junction_ids": [
+    "67",
+    "82",
+    "99",
+    "114"
+  ],
+  "has_12_of_12_candidate": true,
+  "recommended": {
+    "connectivity_ratio": "12/12",
+    "opendrive_junction_id": "82",
+    "reason": "No traffic lights, four approaches, 12/12 verified movements, clear geometry, and no target-affecting netconvert warnings.",
+    "suitable_for_main_experiment": true,
+    "sumo_junction_id": "82"
+  },
+  "screened_junctions": [
+    {
+      "all_connected": false,
+      "connectivity_ratio": "10/12",
+      "coord": {
+        "x": 994.38,
+        "y": 314.27
+      },
+      "four_in_four_out": true,
+      "geometry_clear": true,
+      "has_traffic_light": false,
+      "incoming_edge_count": 4,
+      "incoming_lane_balance_delta": 0,
+      "incoming_lane_count": 8,
+      "incoming_lane_counts_by_edge": {
+        "-38": 2,
+        "-6#1": 2,
+        "10": 2,
+        "4": 2
+      },
+      "internal_lane_count": 14,
+      "junction_type": "priority",
+      "lane_connection_count": 12,
+      "lane_to_lane_complete": false,
+      "left_connected_count": 4,
+      "mapped": true,
+      "movement_map": {
+        "all_connected": false,
+        "connected_count": 10,
+        "movements": [
+          {
+            "approach": "E",
+            "approach_name": "east",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "10_1",
+                "path_edges": [
+                  "10",
+                  ":67_4",
+                  "6#1"
+                ],
+                "state": "m",
+                "to_lane": "6#1_0",
+                "via": ":67_4_0"
+              }
+            ],
+            "connection_path_edges": [
+              "10",
+              ":67_4",
+              "6#1"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "10",
+            "incoming_lanes": [
+              "10_0",
+              "10_1"
+            ],
+            "movement": "E_L",
+            "outgoing_edge": "6#1",
+            "outgoing_lanes": [
+              "6#1_0"
+            ],
+            "route_edges": [
+              "10",
+              "6#1"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "E",
+            "approach_name": "east",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "10_0",
+                "path_edges": [
+                  "10",
+                  ":67_2",
+                  "38"
+                ],
+                "state": "m",
+                "to_lane": "38_0",
+                "via": ":67_2_0"
+              },
+              {
+                "dir": "s",
+                "from_lane": "10_1",
+                "path_edges": [
+                  "10",
+                  ":67_2",
+                  "38"
+                ],
+                "state": "m",
+                "to_lane": "38_1",
+                "via": ":67_2_1"
+              }
+            ],
+            "connection_path_edges": [
+              "10",
+              ":67_2",
+              "38"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "10",
+            "incoming_lanes": [
+              "10_0",
+              "10_1"
+            ],
+            "movement": "E_S",
+            "outgoing_edge": "38",
+            "outgoing_lanes": [
+              "38_0",
+              "38_1"
+            ],
+            "route_edges": [
+              "10",
+              "38"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "E",
+            "approach_name": "east",
+            "connection_lanes": [],
+            "connection_path_edges": [],
+            "connectivity_verified": false,
+            "incoming_edge": "10",
+            "incoming_lanes": [
+              "10_0",
+              "10_1"
+            ],
+            "movement": "E_R",
+            "outgoing_edge": "-4",
+            "outgoing_lanes": [
+              "-4_0"
+            ],
+            "route_edges": [],
+            "turn": "R",
+            "turn_name": "right"
+          },
+          {
+            "approach": "S",
+            "approach_name": "south",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "-6#1_1",
+                "path_edges": [
+                  "-6#1",
+                  ":67_7",
+                  ":67_13",
+                  "38"
+                ],
+                "state": "m",
+                "to_lane": "38_1",
+                "via": ":67_7_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-6#1",
+              ":67_7",
+              ":67_13",
+              "38"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-6#1",
+            "incoming_lanes": [
+              "-6#1_0",
+              "-6#1_1"
+            ],
+            "movement": "S_L",
+            "outgoing_edge": "38",
+            "outgoing_lanes": [
+              "38_0",
+              "38_1"
+            ],
+            "route_edges": [
+              "-6#1",
+              "38"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "S",
+            "approach_name": "south",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "-6#1_0",
+                "path_edges": [
+                  "-6#1",
+                  ":67_6",
+                  "-4"
+                ],
+                "state": "M",
+                "to_lane": "-4_0",
+                "via": ":67_6_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-6#1",
+              ":67_6",
+              "-4"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-6#1",
+            "incoming_lanes": [
+              "-6#1_0",
+              "-6#1_1"
+            ],
+            "movement": "S_S",
+            "outgoing_edge": "-4",
+            "outgoing_lanes": [
+              "-4_0"
+            ],
+            "route_edges": [
+              "-6#1",
+              "-4"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "S",
+            "approach_name": "south",
+            "connection_lanes": [
+              {
+                "dir": "r",
+                "from_lane": "-6#1_0",
+                "path_edges": [
+                  "-6#1",
+                  ":67_5",
+                  "-10"
+                ],
+                "state": "M",
+                "to_lane": "-10_0",
+                "via": ":67_5_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-6#1",
+              ":67_5",
+              "-10"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-6#1",
+            "incoming_lanes": [
+              "-6#1_0",
+              "-6#1_1"
+            ],
+            "movement": "S_R",
+            "outgoing_edge": "-10",
+            "outgoing_lanes": [
+              "-10_0",
+              "-10_1"
+            ],
+            "route_edges": [
+              "-6#1",
+              "-10"
+            ],
+            "turn": "R",
+            "turn_name": "right"
+          },
+          {
+            "approach": "W",
+            "approach_name": "west",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "-38_1",
+                "path_edges": [
+                  "-38",
+                  ":67_11",
+                  "-4"
+                ],
+                "state": "m",
+                "to_lane": "-4_0",
+                "via": ":67_11_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-38",
+              ":67_11",
+              "-4"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-38",
+            "incoming_lanes": [
+              "-38_0",
+              "-38_1"
+            ],
+            "movement": "W_L",
+            "outgoing_edge": "-4",
+            "outgoing_lanes": [
+              "-4_0"
+            ],
+            "route_edges": [
+              "-38",
+              "-4"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "W",
+            "approach_name": "west",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "-38_0",
+                "path_edges": [
+                  "-38",
+                  ":67_9",
+                  "-10"
+                ],
+                "state": "m",
+                "to_lane": "-10_0",
+                "via": ":67_9_0"
+              },
+              {
+                "dir": "s",
+                "from_lane": "-38_1",
+                "path_edges": [
+                  "-38",
+                  ":67_9",
+                  "-10"
+                ],
+                "state": "m",
+                "to_lane": "-10_1",
+                "via": ":67_9_1"
+              }
+            ],
+            "connection_path_edges": [
+              "-38",
+              ":67_9",
+              "-10"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-38",
+            "incoming_lanes": [
+              "-38_0",
+              "-38_1"
+            ],
+            "movement": "W_S",
+            "outgoing_edge": "-10",
+            "outgoing_lanes": [
+              "-10_0",
+              "-10_1"
+            ],
+            "route_edges": [
+              "-38",
+              "-10"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "W",
+            "approach_name": "west",
+            "connection_lanes": [
+              {
+                "dir": "r",
+                "from_lane": "-38_0",
+                "path_edges": [
+                  "-38",
+                  ":67_8",
+                  "6#1"
+                ],
+                "state": "m",
+                "to_lane": "6#1_0",
+                "via": ":67_8_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-38",
+              ":67_8",
+              "6#1"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-38",
+            "incoming_lanes": [
+              "-38_0",
+              "-38_1"
+            ],
+            "movement": "W_R",
+            "outgoing_edge": "6#1",
+            "outgoing_lanes": [
+              "6#1_0"
+            ],
+            "route_edges": [
+              "-38",
+              "6#1"
+            ],
+            "turn": "R",
+            "turn_name": "right"
+          },
+          {
+            "approach": "N",
+            "approach_name": "north",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "4_1",
+                "path_edges": [
+                  "4",
+                  ":67_1",
+                  ":67_12",
+                  "-10"
+                ],
+                "state": "m",
+                "to_lane": "-10_1",
+                "via": ":67_1_0"
+              }
+            ],
+            "connection_path_edges": [
+              "4",
+              ":67_1",
+              ":67_12",
+              "-10"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "4",
+            "incoming_lanes": [
+              "4_0",
+              "4_1"
+            ],
+            "movement": "N_L",
+            "outgoing_edge": "-10",
+            "outgoing_lanes": [
+              "-10_0",
+              "-10_1"
+            ],
+            "route_edges": [
+              "4",
+              "-10"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "N",
+            "approach_name": "north",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "4_0",
+                "path_edges": [
+                  "4",
+                  ":67_0",
+                  "6#1"
+                ],
+                "state": "M",
+                "to_lane": "6#1_0",
+                "via": ":67_0_0"
+              }
+            ],
+            "connection_path_edges": [
+              "4",
+              ":67_0",
+              "6#1"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "4",
+            "incoming_lanes": [
+              "4_0",
+              "4_1"
+            ],
+            "movement": "N_S",
+            "outgoing_edge": "6#1",
+            "outgoing_lanes": [
+              "6#1_0"
+            ],
+            "route_edges": [
+              "4",
+              "6#1"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "N",
+            "approach_name": "north",
+            "connection_lanes": [],
+            "connection_path_edges": [],
+            "connectivity_verified": false,
+            "incoming_edge": "4",
+            "incoming_lanes": [
+              "4_0",
+              "4_1"
+            ],
+            "movement": "N_R",
+            "outgoing_edge": "38",
+            "outgoing_lanes": [
+              "38_0",
+              "38_1"
+            ],
+            "route_edges": [],
+            "turn": "R",
+            "turn_name": "right"
+          }
+        ],
+        "source": "/home/pc/ii/data/sumo/chongqing_full.net.xml",
+        "source_type": "sumo_net_xml_actual_connections",
+        "sumo_junction_id": "67",
+        "total_count": 12
+      },
+      "netconvert_warning_count": 11,
+      "netconvert_warnings_affect_target": true,
+      "opendrive_junction_id": "67",
+      "outgoing_edge_count": 4,
+      "outgoing_lane_count": 6,
+      "recommendation_rank_key": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        -10,
+        "67"
+      ],
+      "right_connected_count": 2,
+      "straight_connected_count": 4,
+      "suitable_for_main_experiment": false,
+      "sumo_junction_id": "67",
+      "target_affecting_warning_count": 1,
+      "total_connected_count": 10,
+      "total_movement_count": 12,
+      "warning_audit": {
+        "all_warnings": [
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the end of edge '-50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the end of edge '-50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the start of edge '50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the start of edge '50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-46#3",
+            "impact_scope": "peripheral_network",
+            "junction": "46#3",
+            "lane": "-46#3_0",
+            "message": "Warning: Lane '-46#3_0' is not connected from any incoming edge at junction '46#3'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_0",
+            "message": "Warning: Lane '-50#2_0' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_1",
+            "message": "Warning: Lane '-50#2_1' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-55#2",
+            "impact_scope": "peripheral_network",
+            "junction": "55#2",
+            "lane": "-55#2_0",
+            "message": "Warning: Lane '-55#2_0' is not connected from any incoming edge at junction '55#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": true,
+            "edge": "-6#0",
+            "impact_scope": "upstream_downstream_route",
+            "junction": "6.18",
+            "lane": "-6#0_0",
+            "message": "Warning: Lane '-6#0_0' is not connected from any incoming edge at junction '6.18'.",
+            "recommendation": "Inspect the upstream OpenDRIVE laneLink and SUMO connection for the listed lane before adding any route.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "from_lane": "-50#1_0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Speed of straight connection '-50#1_0->-50#2_2' reduced by 6.00 due to turning radius of 25.65 (length=7.31, angle=31.90).",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "to_lane": "-50#2_2",
+            "type": "speed_reduced_turn_radius"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "impact_scope": "peripheral_network",
+            "message": "Warning: 10 total messages of type: Lane '%' is not connected from any incoming edge at junction '%'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "warning_summary"
+          }
+        ],
+        "peripheral_warnings": [
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the end of edge '-50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the end of edge '-50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the start of edge '50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the start of edge '50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-46#3",
+            "impact_scope": "peripheral_network",
+            "junction": "46#3",
+            "lane": "-46#3_0",
+            "message": "Warning: Lane '-46#3_0' is not connected from any incoming edge at junction '46#3'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_0",
+            "message": "Warning: Lane '-50#2_0' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_1",
+            "message": "Warning: Lane '-50#2_1' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-55#2",
+            "impact_scope": "peripheral_network",
+            "junction": "55#2",
+            "lane": "-55#2_0",
+            "message": "Warning: Lane '-55#2_0' is not connected from any incoming edge at junction '55#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "from_lane": "-50#1_0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Speed of straight connection '-50#1_0->-50#2_2' reduced by 6.00 due to turning radius of 25.65 (length=7.31, angle=31.90).",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "to_lane": "-50#2_2",
+            "type": "speed_reduced_turn_radius"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "impact_scope": "peripheral_network",
+            "message": "Warning: 10 total messages of type: Lane '%' is not connected from any incoming edge at junction '%'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "warning_summary"
+          }
+        ],
+        "stderr_path": "/home/pc/ii/data/sumo/netconvert.stderr.txt",
+        "target_affecting_warnings": [
+          {
+            "affected_movements": [],
+            "affects_target": true,
+            "edge": "-6#0",
+            "impact_scope": "upstream_downstream_route",
+            "junction": "6.18",
+            "lane": "-6#0_0",
+            "message": "Warning: Lane '-6#0_0' is not connected from any incoming edge at junction '6.18'.",
+            "recommendation": "Inspect the upstream OpenDRIVE laneLink and SUMO connection for the listed lane before adding any route.",
+            "type": "lane_not_connected"
+          }
+        ],
+        "warning_count": 11,
+        "warnings_affect_target": true
+      }
+    },
+    {
+      "all_connected": true,
+      "connectivity_ratio": "12/12",
+      "coord": {
+        "x": 607.16,
+        "y": 313.89
+      },
+      "four_in_four_out": true,
+      "geometry_clear": true,
+      "has_traffic_light": false,
+      "incoming_edge_count": 4,
+      "incoming_lane_balance_delta": 0,
+      "incoming_lane_count": 16,
+      "incoming_lane_counts_by_edge": {
+        "-23": 4,
+        "-30": 4,
+        "-54": 4,
+        "-66": 4
+      },
+      "internal_lane_count": 18,
+      "junction_type": "priority",
+      "lane_connection_count": 16,
+      "lane_to_lane_complete": true,
+      "left_connected_count": 4,
+      "mapped": true,
+      "movement_map": {
+        "all_connected": true,
+        "connected_count": 12,
+        "movements": [
+          {
+            "approach": "E",
+            "approach_name": "east",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "-66_3",
+                "path_edges": [
+                  "-66",
+                  ":82_3",
+                  ":82_16",
+                  "54"
+                ],
+                "state": "m",
+                "to_lane": "54_1",
+                "via": ":82_3_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-66",
+              ":82_3",
+              ":82_16",
+              "54"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-66",
+            "incoming_lanes": [
+              "-66_0",
+              "-66_1",
+              "-66_2",
+              "-66_3"
+            ],
+            "movement": "E_L",
+            "outgoing_edge": "54",
+            "outgoing_lanes": [
+              "54_0",
+              "54_1"
+            ],
+            "route_edges": [
+              "-66",
+              "54"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "E",
+            "approach_name": "east",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "-66_1",
+                "path_edges": [
+                  "-66",
+                  ":82_1",
+                  "23"
+                ],
+                "state": "M",
+                "to_lane": "23_0",
+                "via": ":82_1_0"
+              },
+              {
+                "dir": "s",
+                "from_lane": "-66_2",
+                "path_edges": [
+                  "-66",
+                  ":82_1",
+                  "23"
+                ],
+                "state": "M",
+                "to_lane": "23_1",
+                "via": ":82_1_1"
+              }
+            ],
+            "connection_path_edges": [
+              "-66",
+              ":82_1",
+              "23"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-66",
+            "incoming_lanes": [
+              "-66_0",
+              "-66_1",
+              "-66_2",
+              "-66_3"
+            ],
+            "movement": "E_S",
+            "outgoing_edge": "23",
+            "outgoing_lanes": [
+              "23_0",
+              "23_1"
+            ],
+            "route_edges": [
+              "-66",
+              "23"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "E",
+            "approach_name": "east",
+            "connection_lanes": [
+              {
+                "dir": "r",
+                "from_lane": "-66_0",
+                "path_edges": [
+                  "-66",
+                  ":82_0",
+                  "30"
+                ],
+                "state": "M",
+                "to_lane": "30_0",
+                "via": ":82_0_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-66",
+              ":82_0",
+              "30"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-66",
+            "incoming_lanes": [
+              "-66_0",
+              "-66_1",
+              "-66_2",
+              "-66_3"
+            ],
+            "movement": "E_R",
+            "outgoing_edge": "30",
+            "outgoing_lanes": [
+              "30_0",
+              "30_1"
+            ],
+            "route_edges": [
+              "-66",
+              "30"
+            ],
+            "turn": "R",
+            "turn_name": "right"
+          },
+          {
+            "approach": "S",
+            "approach_name": "south",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "-54_3",
+                "path_edges": [
+                  "-54",
+                  ":82_7",
+                  "23"
+                ],
+                "state": "m",
+                "to_lane": "23_1",
+                "via": ":82_7_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-54",
+              ":82_7",
+              "23"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-54",
+            "incoming_lanes": [
+              "-54_0",
+              "-54_1",
+              "-54_2",
+              "-54_3"
+            ],
+            "movement": "S_L",
+            "outgoing_edge": "23",
+            "outgoing_lanes": [
+              "23_0",
+              "23_1"
+            ],
+            "route_edges": [
+              "-54",
+              "23"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "S",
+            "approach_name": "south",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "-54_1",
+                "path_edges": [
+                  "-54",
+                  ":82_5",
+                  "30"
+                ],
+                "state": "m",
+                "to_lane": "30_0",
+                "via": ":82_5_0"
+              },
+              {
+                "dir": "s",
+                "from_lane": "-54_2",
+                "path_edges": [
+                  "-54",
+                  ":82_5",
+                  "30"
+                ],
+                "state": "m",
+                "to_lane": "30_1",
+                "via": ":82_5_1"
+              }
+            ],
+            "connection_path_edges": [
+              "-54",
+              ":82_5",
+              "30"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-54",
+            "incoming_lanes": [
+              "-54_0",
+              "-54_1",
+              "-54_2",
+              "-54_3"
+            ],
+            "movement": "S_S",
+            "outgoing_edge": "30",
+            "outgoing_lanes": [
+              "30_0",
+              "30_1"
+            ],
+            "route_edges": [
+              "-54",
+              "30"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "S",
+            "approach_name": "south",
+            "connection_lanes": [
+              {
+                "dir": "r",
+                "from_lane": "-54_0",
+                "path_edges": [
+                  "-54",
+                  ":82_4",
+                  "66"
+                ],
+                "state": "m",
+                "to_lane": "66_0",
+                "via": ":82_4_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-54",
+              ":82_4",
+              "66"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-54",
+            "incoming_lanes": [
+              "-54_0",
+              "-54_1",
+              "-54_2",
+              "-54_3"
+            ],
+            "movement": "S_R",
+            "outgoing_edge": "66",
+            "outgoing_lanes": [
+              "66_0",
+              "66_1"
+            ],
+            "route_edges": [
+              "-54",
+              "66"
+            ],
+            "turn": "R",
+            "turn_name": "right"
+          },
+          {
+            "approach": "W",
+            "approach_name": "west",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "-23_3",
+                "path_edges": [
+                  "-23",
+                  ":82_11",
+                  ":82_17",
+                  "30"
+                ],
+                "state": "m",
+                "to_lane": "30_1",
+                "via": ":82_11_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-23",
+              ":82_11",
+              ":82_17",
+              "30"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-23",
+            "incoming_lanes": [
+              "-23_0",
+              "-23_1",
+              "-23_2",
+              "-23_3"
+            ],
+            "movement": "W_L",
+            "outgoing_edge": "30",
+            "outgoing_lanes": [
+              "30_0",
+              "30_1"
+            ],
+            "route_edges": [
+              "-23",
+              "30"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "W",
+            "approach_name": "west",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "-23_1",
+                "path_edges": [
+                  "-23",
+                  ":82_9",
+                  "66"
+                ],
+                "state": "M",
+                "to_lane": "66_0",
+                "via": ":82_9_0"
+              },
+              {
+                "dir": "s",
+                "from_lane": "-23_2",
+                "path_edges": [
+                  "-23",
+                  ":82_9",
+                  "66"
+                ],
+                "state": "M",
+                "to_lane": "66_1",
+                "via": ":82_9_1"
+              }
+            ],
+            "connection_path_edges": [
+              "-23",
+              ":82_9",
+              "66"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-23",
+            "incoming_lanes": [
+              "-23_0",
+              "-23_1",
+              "-23_2",
+              "-23_3"
+            ],
+            "movement": "W_S",
+            "outgoing_edge": "66",
+            "outgoing_lanes": [
+              "66_0",
+              "66_1"
+            ],
+            "route_edges": [
+              "-23",
+              "66"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "W",
+            "approach_name": "west",
+            "connection_lanes": [
+              {
+                "dir": "r",
+                "from_lane": "-23_0",
+                "path_edges": [
+                  "-23",
+                  ":82_8",
+                  "54"
+                ],
+                "state": "M",
+                "to_lane": "54_0",
+                "via": ":82_8_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-23",
+              ":82_8",
+              "54"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-23",
+            "incoming_lanes": [
+              "-23_0",
+              "-23_1",
+              "-23_2",
+              "-23_3"
+            ],
+            "movement": "W_R",
+            "outgoing_edge": "54",
+            "outgoing_lanes": [
+              "54_0",
+              "54_1"
+            ],
+            "route_edges": [
+              "-23",
+              "54"
+            ],
+            "turn": "R",
+            "turn_name": "right"
+          },
+          {
+            "approach": "N",
+            "approach_name": "north",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "-30_3",
+                "path_edges": [
+                  "-30",
+                  ":82_15",
+                  "66"
+                ],
+                "state": "m",
+                "to_lane": "66_1",
+                "via": ":82_15_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-30",
+              ":82_15",
+              "66"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-30",
+            "incoming_lanes": [
+              "-30_0",
+              "-30_1",
+              "-30_2",
+              "-30_3"
+            ],
+            "movement": "N_L",
+            "outgoing_edge": "66",
+            "outgoing_lanes": [
+              "66_0",
+              "66_1"
+            ],
+            "route_edges": [
+              "-30",
+              "66"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "N",
+            "approach_name": "north",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "-30_1",
+                "path_edges": [
+                  "-30",
+                  ":82_13",
+                  "54"
+                ],
+                "state": "m",
+                "to_lane": "54_0",
+                "via": ":82_13_0"
+              },
+              {
+                "dir": "s",
+                "from_lane": "-30_2",
+                "path_edges": [
+                  "-30",
+                  ":82_13",
+                  "54"
+                ],
+                "state": "m",
+                "to_lane": "54_1",
+                "via": ":82_13_1"
+              }
+            ],
+            "connection_path_edges": [
+              "-30",
+              ":82_13",
+              "54"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-30",
+            "incoming_lanes": [
+              "-30_0",
+              "-30_1",
+              "-30_2",
+              "-30_3"
+            ],
+            "movement": "N_S",
+            "outgoing_edge": "54",
+            "outgoing_lanes": [
+              "54_0",
+              "54_1"
+            ],
+            "route_edges": [
+              "-30",
+              "54"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "N",
+            "approach_name": "north",
+            "connection_lanes": [
+              {
+                "dir": "r",
+                "from_lane": "-30_0",
+                "path_edges": [
+                  "-30",
+                  ":82_12",
+                  "23"
+                ],
+                "state": "m",
+                "to_lane": "23_0",
+                "via": ":82_12_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-30",
+              ":82_12",
+              "23"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-30",
+            "incoming_lanes": [
+              "-30_0",
+              "-30_1",
+              "-30_2",
+              "-30_3"
+            ],
+            "movement": "N_R",
+            "outgoing_edge": "23",
+            "outgoing_lanes": [
+              "23_0",
+              "23_1"
+            ],
+            "route_edges": [
+              "-30",
+              "23"
+            ],
+            "turn": "R",
+            "turn_name": "right"
+          }
+        ],
+        "source": "/home/pc/ii/data/sumo/chongqing_full.net.xml",
+        "source_type": "sumo_net_xml_actual_connections",
+        "sumo_junction_id": "82",
+        "total_count": 12
+      },
+      "netconvert_warning_count": 11,
+      "netconvert_warnings_affect_target": false,
+      "opendrive_junction_id": "82",
+      "outgoing_edge_count": 4,
+      "outgoing_lane_count": 8,
+      "recommendation_rank_key": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -12,
+        "82"
+      ],
+      "right_connected_count": 4,
+      "straight_connected_count": 4,
+      "suitable_for_main_experiment": true,
+      "sumo_junction_id": "82",
+      "target_affecting_warning_count": 0,
+      "total_connected_count": 12,
+      "total_movement_count": 12,
+      "warning_audit": {
+        "all_warnings": [
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the end of edge '-50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the end of edge '-50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the start of edge '50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the start of edge '50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-46#3",
+            "impact_scope": "peripheral_network",
+            "junction": "46#3",
+            "lane": "-46#3_0",
+            "message": "Warning: Lane '-46#3_0' is not connected from any incoming edge at junction '46#3'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_0",
+            "message": "Warning: Lane '-50#2_0' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_1",
+            "message": "Warning: Lane '-50#2_1' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-55#2",
+            "impact_scope": "peripheral_network",
+            "junction": "55#2",
+            "lane": "-55#2_0",
+            "message": "Warning: Lane '-55#2_0' is not connected from any incoming edge at junction '55#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-6#0",
+            "impact_scope": "peripheral_network",
+            "junction": "6.18",
+            "lane": "-6#0_0",
+            "message": "Warning: Lane '-6#0_0' is not connected from any incoming edge at junction '6.18'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "from_lane": "-50#1_0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Speed of straight connection '-50#1_0->-50#2_2' reduced by 6.00 due to turning radius of 25.65 (length=7.31, angle=31.90).",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "to_lane": "-50#2_2",
+            "type": "speed_reduced_turn_radius"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "impact_scope": "peripheral_network",
+            "message": "Warning: 10 total messages of type: Lane '%' is not connected from any incoming edge at junction '%'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "warning_summary"
+          }
+        ],
+        "peripheral_warnings": [
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the end of edge '-50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the end of edge '-50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the start of edge '50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the start of edge '50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-46#3",
+            "impact_scope": "peripheral_network",
+            "junction": "46#3",
+            "lane": "-46#3_0",
+            "message": "Warning: Lane '-46#3_0' is not connected from any incoming edge at junction '46#3'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_0",
+            "message": "Warning: Lane '-50#2_0' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_1",
+            "message": "Warning: Lane '-50#2_1' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-55#2",
+            "impact_scope": "peripheral_network",
+            "junction": "55#2",
+            "lane": "-55#2_0",
+            "message": "Warning: Lane '-55#2_0' is not connected from any incoming edge at junction '55#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-6#0",
+            "impact_scope": "peripheral_network",
+            "junction": "6.18",
+            "lane": "-6#0_0",
+            "message": "Warning: Lane '-6#0_0' is not connected from any incoming edge at junction '6.18'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "from_lane": "-50#1_0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Speed of straight connection '-50#1_0->-50#2_2' reduced by 6.00 due to turning radius of 25.65 (length=7.31, angle=31.90).",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "to_lane": "-50#2_2",
+            "type": "speed_reduced_turn_radius"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "impact_scope": "peripheral_network",
+            "message": "Warning: 10 total messages of type: Lane '%' is not connected from any incoming edge at junction '%'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "warning_summary"
+          }
+        ],
+        "stderr_path": "/home/pc/ii/data/sumo/netconvert.stderr.txt",
+        "target_affecting_warnings": [],
+        "warning_count": 11,
+        "warnings_affect_target": false
+      }
+    },
+    {
+      "all_connected": false,
+      "connectivity_ratio": "10/12",
+      "coord": {
+        "x": 996.17,
+        "y": 71.94
+      },
+      "four_in_four_out": true,
+      "geometry_clear": true,
+      "has_traffic_light": false,
+      "incoming_edge_count": 4,
+      "incoming_lane_balance_delta": 0,
+      "incoming_lane_count": 8,
+      "incoming_lane_counts_by_edge": {
+        "-59": 2,
+        "-62": 2,
+        "0": 2,
+        "1": 2
+      },
+      "internal_lane_count": 14,
+      "junction_type": "priority",
+      "lane_connection_count": 12,
+      "lane_to_lane_complete": false,
+      "left_connected_count": 4,
+      "mapped": true,
+      "movement_map": {
+        "all_connected": false,
+        "connected_count": 10,
+        "movements": [
+          {
+            "approach": "E",
+            "approach_name": "east",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "-62_1",
+                "path_edges": [
+                  "-62",
+                  ":99_3",
+                  ":99_12",
+                  "59"
+                ],
+                "state": "m",
+                "to_lane": "59_0",
+                "via": ":99_3_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-62",
+              ":99_3",
+              ":99_12",
+              "59"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-62",
+            "incoming_lanes": [
+              "-62_0",
+              "-62_1"
+            ],
+            "movement": "E_L",
+            "outgoing_edge": "59",
+            "outgoing_lanes": [
+              "59_0"
+            ],
+            "route_edges": [
+              "-62",
+              "59"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "E",
+            "approach_name": "east",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "-62_0",
+                "path_edges": [
+                  "-62",
+                  ":99_1",
+                  "-0"
+                ],
+                "state": "M",
+                "to_lane": "-0_0",
+                "via": ":99_1_0"
+              },
+              {
+                "dir": "s",
+                "from_lane": "-62_1",
+                "path_edges": [
+                  "-62",
+                  ":99_1",
+                  "-0"
+                ],
+                "state": "M",
+                "to_lane": "-0_1",
+                "via": ":99_1_1"
+              }
+            ],
+            "connection_path_edges": [
+              "-62",
+              ":99_1",
+              "-0"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-62",
+            "incoming_lanes": [
+              "-62_0",
+              "-62_1"
+            ],
+            "movement": "E_S",
+            "outgoing_edge": "-0",
+            "outgoing_lanes": [
+              "-0_0",
+              "-0_1"
+            ],
+            "route_edges": [
+              "-62",
+              "-0"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "E",
+            "approach_name": "east",
+            "connection_lanes": [
+              {
+                "dir": "r",
+                "from_lane": "-62_0",
+                "path_edges": [
+                  "-62",
+                  ":99_0",
+                  "-1"
+                ],
+                "state": "M",
+                "to_lane": "-1_0",
+                "via": ":99_0_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-62",
+              ":99_0",
+              "-1"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-62",
+            "incoming_lanes": [
+              "-62_0",
+              "-62_1"
+            ],
+            "movement": "E_R",
+            "outgoing_edge": "-1",
+            "outgoing_lanes": [
+              "-1_0"
+            ],
+            "route_edges": [
+              "-62",
+              "-1"
+            ],
+            "turn": "R",
+            "turn_name": "right"
+          },
+          {
+            "approach": "S",
+            "approach_name": "south",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "-59_1",
+                "path_edges": [
+                  "-59",
+                  ":99_6",
+                  "-0"
+                ],
+                "state": "m",
+                "to_lane": "-0_1",
+                "via": ":99_6_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-59",
+              ":99_6",
+              "-0"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-59",
+            "incoming_lanes": [
+              "-59_0",
+              "-59_1"
+            ],
+            "movement": "S_L",
+            "outgoing_edge": "-0",
+            "outgoing_lanes": [
+              "-0_0",
+              "-0_1"
+            ],
+            "route_edges": [
+              "-59",
+              "-0"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "S",
+            "approach_name": "south",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "-59_0",
+                "path_edges": [
+                  "-59",
+                  ":99_5",
+                  "-1"
+                ],
+                "state": "m",
+                "to_lane": "-1_0",
+                "via": ":99_5_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-59",
+              ":99_5",
+              "-1"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-59",
+            "incoming_lanes": [
+              "-59_0",
+              "-59_1"
+            ],
+            "movement": "S_S",
+            "outgoing_edge": "-1",
+            "outgoing_lanes": [
+              "-1_0"
+            ],
+            "route_edges": [
+              "-59",
+              "-1"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "S",
+            "approach_name": "south",
+            "connection_lanes": [
+              {
+                "dir": "r",
+                "from_lane": "-59_0",
+                "path_edges": [
+                  "-59",
+                  ":99_4",
+                  "62"
+                ],
+                "state": "m",
+                "to_lane": "62_0",
+                "via": ":99_4_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-59",
+              ":99_4",
+              "62"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-59",
+            "incoming_lanes": [
+              "-59_0",
+              "-59_1"
+            ],
+            "movement": "S_R",
+            "outgoing_edge": "62",
+            "outgoing_lanes": [
+              "62_0",
+              "62_1"
+            ],
+            "route_edges": [
+              "-59",
+              "62"
+            ],
+            "turn": "R",
+            "turn_name": "right"
+          },
+          {
+            "approach": "W",
+            "approach_name": "west",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "0_1",
+                "path_edges": [
+                  "0",
+                  ":99_9",
+                  ":99_13",
+                  "-1"
+                ],
+                "state": "m",
+                "to_lane": "-1_0",
+                "via": ":99_9_0"
+              }
+            ],
+            "connection_path_edges": [
+              "0",
+              ":99_9",
+              ":99_13",
+              "-1"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "0",
+            "incoming_lanes": [
+              "0_0",
+              "0_1"
+            ],
+            "movement": "W_L",
+            "outgoing_edge": "-1",
+            "outgoing_lanes": [
+              "-1_0"
+            ],
+            "route_edges": [
+              "0",
+              "-1"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "W",
+            "approach_name": "west",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "0_0",
+                "path_edges": [
+                  "0",
+                  ":99_7",
+                  "62"
+                ],
+                "state": "M",
+                "to_lane": "62_0",
+                "via": ":99_7_0"
+              },
+              {
+                "dir": "s",
+                "from_lane": "0_1",
+                "path_edges": [
+                  "0",
+                  ":99_7",
+                  "62"
+                ],
+                "state": "M",
+                "to_lane": "62_1",
+                "via": ":99_7_1"
+              }
+            ],
+            "connection_path_edges": [
+              "0",
+              ":99_7",
+              "62"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "0",
+            "incoming_lanes": [
+              "0_0",
+              "0_1"
+            ],
+            "movement": "W_S",
+            "outgoing_edge": "62",
+            "outgoing_lanes": [
+              "62_0",
+              "62_1"
+            ],
+            "route_edges": [
+              "0",
+              "62"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "W",
+            "approach_name": "west",
+            "connection_lanes": [],
+            "connection_path_edges": [],
+            "connectivity_verified": false,
+            "incoming_edge": "0",
+            "incoming_lanes": [
+              "0_0",
+              "0_1"
+            ],
+            "movement": "W_R",
+            "outgoing_edge": "59",
+            "outgoing_lanes": [
+              "59_0"
+            ],
+            "route_edges": [],
+            "turn": "R",
+            "turn_name": "right"
+          },
+          {
+            "approach": "N",
+            "approach_name": "north",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "1_1",
+                "path_edges": [
+                  "1",
+                  ":99_11",
+                  "62"
+                ],
+                "state": "m",
+                "to_lane": "62_1",
+                "via": ":99_11_0"
+              }
+            ],
+            "connection_path_edges": [
+              "1",
+              ":99_11",
+              "62"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "1",
+            "incoming_lanes": [
+              "1_0",
+              "1_1"
+            ],
+            "movement": "N_L",
+            "outgoing_edge": "62",
+            "outgoing_lanes": [
+              "62_0",
+              "62_1"
+            ],
+            "route_edges": [
+              "1",
+              "62"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "N",
+            "approach_name": "north",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "1_0",
+                "path_edges": [
+                  "1",
+                  ":99_10",
+                  "59"
+                ],
+                "state": "m",
+                "to_lane": "59_0",
+                "via": ":99_10_0"
+              }
+            ],
+            "connection_path_edges": [
+              "1",
+              ":99_10",
+              "59"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "1",
+            "incoming_lanes": [
+              "1_0",
+              "1_1"
+            ],
+            "movement": "N_S",
+            "outgoing_edge": "59",
+            "outgoing_lanes": [
+              "59_0"
+            ],
+            "route_edges": [
+              "1",
+              "59"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "N",
+            "approach_name": "north",
+            "connection_lanes": [],
+            "connection_path_edges": [],
+            "connectivity_verified": false,
+            "incoming_edge": "1",
+            "incoming_lanes": [
+              "1_0",
+              "1_1"
+            ],
+            "movement": "N_R",
+            "outgoing_edge": "-0",
+            "outgoing_lanes": [
+              "-0_0",
+              "-0_1"
+            ],
+            "route_edges": [],
+            "turn": "R",
+            "turn_name": "right"
+          }
+        ],
+        "source": "/home/pc/ii/data/sumo/chongqing_full.net.xml",
+        "source_type": "sumo_net_xml_actual_connections",
+        "sumo_junction_id": "99",
+        "total_count": 12
+      },
+      "netconvert_warning_count": 11,
+      "netconvert_warnings_affect_target": false,
+      "opendrive_junction_id": "99",
+      "outgoing_edge_count": 4,
+      "outgoing_lane_count": 6,
+      "recommendation_rank_key": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        -10,
+        "99"
+      ],
+      "right_connected_count": 2,
+      "straight_connected_count": 4,
+      "suitable_for_main_experiment": false,
+      "sumo_junction_id": "99",
+      "target_affecting_warning_count": 0,
+      "total_connected_count": 10,
+      "total_movement_count": 12,
+      "warning_audit": {
+        "all_warnings": [
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the end of edge '-50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the end of edge '-50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the start of edge '50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the start of edge '50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-46#3",
+            "impact_scope": "peripheral_network",
+            "junction": "46#3",
+            "lane": "-46#3_0",
+            "message": "Warning: Lane '-46#3_0' is not connected from any incoming edge at junction '46#3'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_0",
+            "message": "Warning: Lane '-50#2_0' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_1",
+            "message": "Warning: Lane '-50#2_1' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-55#2",
+            "impact_scope": "peripheral_network",
+            "junction": "55#2",
+            "lane": "-55#2_0",
+            "message": "Warning: Lane '-55#2_0' is not connected from any incoming edge at junction '55#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-6#0",
+            "impact_scope": "peripheral_network",
+            "junction": "6.18",
+            "lane": "-6#0_0",
+            "message": "Warning: Lane '-6#0_0' is not connected from any incoming edge at junction '6.18'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "from_lane": "-50#1_0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Speed of straight connection '-50#1_0->-50#2_2' reduced by 6.00 due to turning radius of 25.65 (length=7.31, angle=31.90).",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "to_lane": "-50#2_2",
+            "type": "speed_reduced_turn_radius"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "impact_scope": "peripheral_network",
+            "message": "Warning: 10 total messages of type: Lane '%' is not connected from any incoming edge at junction '%'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "warning_summary"
+          }
+        ],
+        "peripheral_warnings": [
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the end of edge '-50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the end of edge '-50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the start of edge '50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the start of edge '50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-46#3",
+            "impact_scope": "peripheral_network",
+            "junction": "46#3",
+            "lane": "-46#3_0",
+            "message": "Warning: Lane '-46#3_0' is not connected from any incoming edge at junction '46#3'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_0",
+            "message": "Warning: Lane '-50#2_0' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_1",
+            "message": "Warning: Lane '-50#2_1' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-55#2",
+            "impact_scope": "peripheral_network",
+            "junction": "55#2",
+            "lane": "-55#2_0",
+            "message": "Warning: Lane '-55#2_0' is not connected from any incoming edge at junction '55#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-6#0",
+            "impact_scope": "peripheral_network",
+            "junction": "6.18",
+            "lane": "-6#0_0",
+            "message": "Warning: Lane '-6#0_0' is not connected from any incoming edge at junction '6.18'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "from_lane": "-50#1_0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Speed of straight connection '-50#1_0->-50#2_2' reduced by 6.00 due to turning radius of 25.65 (length=7.31, angle=31.90).",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "to_lane": "-50#2_2",
+            "type": "speed_reduced_turn_radius"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "impact_scope": "peripheral_network",
+            "message": "Warning: 10 total messages of type: Lane '%' is not connected from any incoming edge at junction '%'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "warning_summary"
+          }
+        ],
+        "stderr_path": "/home/pc/ii/data/sumo/netconvert.stderr.txt",
+        "target_affecting_warnings": [],
+        "warning_count": 11,
+        "warnings_affect_target": false
+      }
+    },
+    {
+      "all_connected": false,
+      "connectivity_ratio": "10/12",
+      "coord": {
+        "x": 203.83,
+        "y": 315.09
+      },
+      "four_in_four_out": true,
+      "geometry_clear": true,
+      "has_traffic_light": false,
+      "incoming_edge_count": 4,
+      "incoming_lane_balance_delta": 0,
+      "incoming_lane_count": 12,
+      "incoming_lane_counts_by_edge": {
+        "-15": 3,
+        "-36": 3,
+        "34": 3,
+        "58": 3
+      },
+      "internal_lane_count": 20,
+      "junction_type": "priority",
+      "lane_connection_count": 18,
+      "lane_to_lane_complete": false,
+      "left_connected_count": 4,
+      "mapped": true,
+      "movement_map": {
+        "all_connected": false,
+        "connected_count": 10,
+        "movements": [
+          {
+            "approach": "E",
+            "approach_name": "east",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "-36_2",
+                "path_edges": [
+                  "-36",
+                  ":114_8",
+                  ":114_18",
+                  "15"
+                ],
+                "state": "m",
+                "to_lane": "15_2",
+                "via": ":114_8_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-36",
+              ":114_8",
+              ":114_18",
+              "15"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-36",
+            "incoming_lanes": [
+              "-36_0",
+              "-36_1",
+              "-36_2"
+            ],
+            "movement": "E_L",
+            "outgoing_edge": "15",
+            "outgoing_lanes": [
+              "15_0",
+              "15_1",
+              "15_2"
+            ],
+            "route_edges": [
+              "-36",
+              "15"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "E",
+            "approach_name": "east",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "-36_0",
+                "path_edges": [
+                  "-36",
+                  ":114_5",
+                  "-34"
+                ],
+                "state": "M",
+                "to_lane": "-34_0",
+                "via": ":114_5_0"
+              },
+              {
+                "dir": "s",
+                "from_lane": "-36_1",
+                "path_edges": [
+                  "-36",
+                  ":114_5",
+                  "-34"
+                ],
+                "state": "M",
+                "to_lane": "-34_1",
+                "via": ":114_5_1"
+              },
+              {
+                "dir": "s",
+                "from_lane": "-36_2",
+                "path_edges": [
+                  "-36",
+                  ":114_5",
+                  "-34"
+                ],
+                "state": "M",
+                "to_lane": "-34_2",
+                "via": ":114_5_2"
+              }
+            ],
+            "connection_path_edges": [
+              "-36",
+              ":114_5",
+              "-34"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-36",
+            "incoming_lanes": [
+              "-36_0",
+              "-36_1",
+              "-36_2"
+            ],
+            "movement": "E_S",
+            "outgoing_edge": "-34",
+            "outgoing_lanes": [
+              "-34_0",
+              "-34_1",
+              "-34_2"
+            ],
+            "route_edges": [
+              "-36",
+              "-34"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "E",
+            "approach_name": "east",
+            "connection_lanes": [
+              {
+                "dir": "r",
+                "from_lane": "-36_0",
+                "path_edges": [
+                  "-36",
+                  ":114_4",
+                  "-58"
+                ],
+                "state": "M",
+                "to_lane": "-58_0",
+                "via": ":114_4_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-36",
+              ":114_4",
+              "-58"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-36",
+            "incoming_lanes": [
+              "-36_0",
+              "-36_1",
+              "-36_2"
+            ],
+            "movement": "E_R",
+            "outgoing_edge": "-58",
+            "outgoing_lanes": [
+              "-58_0",
+              "-58_1",
+              "-58_2"
+            ],
+            "route_edges": [
+              "-36",
+              "-58"
+            ],
+            "turn": "R",
+            "turn_name": "right"
+          },
+          {
+            "approach": "S",
+            "approach_name": "south",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "-15_2",
+                "path_edges": [
+                  "-15",
+                  ":114_13",
+                  "-34"
+                ],
+                "state": "m",
+                "to_lane": "-34_2",
+                "via": ":114_13_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-15",
+              ":114_13",
+              "-34"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-15",
+            "incoming_lanes": [
+              "-15_0",
+              "-15_1",
+              "-15_2"
+            ],
+            "movement": "S_L",
+            "outgoing_edge": "-34",
+            "outgoing_lanes": [
+              "-34_0",
+              "-34_1",
+              "-34_2"
+            ],
+            "route_edges": [
+              "-15",
+              "-34"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "S",
+            "approach_name": "south",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "-15_0",
+                "path_edges": [
+                  "-15",
+                  ":114_10",
+                  "-58"
+                ],
+                "state": "m",
+                "to_lane": "-58_0",
+                "via": ":114_10_0"
+              },
+              {
+                "dir": "s",
+                "from_lane": "-15_1",
+                "path_edges": [
+                  "-15",
+                  ":114_10",
+                  "-58"
+                ],
+                "state": "m",
+                "to_lane": "-58_1",
+                "via": ":114_10_1"
+              },
+              {
+                "dir": "s",
+                "from_lane": "-15_2",
+                "path_edges": [
+                  "-15",
+                  ":114_10",
+                  "-58"
+                ],
+                "state": "m",
+                "to_lane": "-58_2",
+                "via": ":114_10_2"
+              }
+            ],
+            "connection_path_edges": [
+              "-15",
+              ":114_10",
+              "-58"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-15",
+            "incoming_lanes": [
+              "-15_0",
+              "-15_1",
+              "-15_2"
+            ],
+            "movement": "S_S",
+            "outgoing_edge": "-58",
+            "outgoing_lanes": [
+              "-58_0",
+              "-58_1",
+              "-58_2"
+            ],
+            "route_edges": [
+              "-15",
+              "-58"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "S",
+            "approach_name": "south",
+            "connection_lanes": [
+              {
+                "dir": "r",
+                "from_lane": "-15_0",
+                "path_edges": [
+                  "-15",
+                  ":114_9",
+                  "36"
+                ],
+                "state": "m",
+                "to_lane": "36_0",
+                "via": ":114_9_0"
+              }
+            ],
+            "connection_path_edges": [
+              "-15",
+              ":114_9",
+              "36"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "-15",
+            "incoming_lanes": [
+              "-15_0",
+              "-15_1",
+              "-15_2"
+            ],
+            "movement": "S_R",
+            "outgoing_edge": "36",
+            "outgoing_lanes": [
+              "36_0",
+              "36_1",
+              "36_2"
+            ],
+            "route_edges": [
+              "-15",
+              "36"
+            ],
+            "turn": "R",
+            "turn_name": "right"
+          },
+          {
+            "approach": "W",
+            "approach_name": "west",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "34_2",
+                "path_edges": [
+                  "34",
+                  ":114_17",
+                  ":114_19",
+                  "-58"
+                ],
+                "state": "m",
+                "to_lane": "-58_2",
+                "via": ":114_17_0"
+              }
+            ],
+            "connection_path_edges": [
+              "34",
+              ":114_17",
+              ":114_19",
+              "-58"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "34",
+            "incoming_lanes": [
+              "34_0",
+              "34_1",
+              "34_2"
+            ],
+            "movement": "W_L",
+            "outgoing_edge": "-58",
+            "outgoing_lanes": [
+              "-58_0",
+              "-58_1",
+              "-58_2"
+            ],
+            "route_edges": [
+              "34",
+              "-58"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "W",
+            "approach_name": "west",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "34_0",
+                "path_edges": [
+                  "34",
+                  ":114_14",
+                  "36"
+                ],
+                "state": "M",
+                "to_lane": "36_0",
+                "via": ":114_14_0"
+              },
+              {
+                "dir": "s",
+                "from_lane": "34_1",
+                "path_edges": [
+                  "34",
+                  ":114_14",
+                  "36"
+                ],
+                "state": "M",
+                "to_lane": "36_1",
+                "via": ":114_14_1"
+              },
+              {
+                "dir": "s",
+                "from_lane": "34_2",
+                "path_edges": [
+                  "34",
+                  ":114_14",
+                  "36"
+                ],
+                "state": "M",
+                "to_lane": "36_2",
+                "via": ":114_14_2"
+              }
+            ],
+            "connection_path_edges": [
+              "34",
+              ":114_14",
+              "36"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "34",
+            "incoming_lanes": [
+              "34_0",
+              "34_1",
+              "34_2"
+            ],
+            "movement": "W_S",
+            "outgoing_edge": "36",
+            "outgoing_lanes": [
+              "36_0",
+              "36_1",
+              "36_2"
+            ],
+            "route_edges": [
+              "34",
+              "36"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "W",
+            "approach_name": "west",
+            "connection_lanes": [],
+            "connection_path_edges": [],
+            "connectivity_verified": false,
+            "incoming_edge": "34",
+            "incoming_lanes": [
+              "34_0",
+              "34_1",
+              "34_2"
+            ],
+            "movement": "W_R",
+            "outgoing_edge": "15",
+            "outgoing_lanes": [
+              "15_0",
+              "15_1",
+              "15_2"
+            ],
+            "route_edges": [],
+            "turn": "R",
+            "turn_name": "right"
+          },
+          {
+            "approach": "N",
+            "approach_name": "north",
+            "connection_lanes": [
+              {
+                "dir": "l",
+                "from_lane": "58_2",
+                "path_edges": [
+                  "58",
+                  ":114_3",
+                  "36"
+                ],
+                "state": "m",
+                "to_lane": "36_2",
+                "via": ":114_3_0"
+              }
+            ],
+            "connection_path_edges": [
+              "58",
+              ":114_3",
+              "36"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "58",
+            "incoming_lanes": [
+              "58_0",
+              "58_1",
+              "58_2"
+            ],
+            "movement": "N_L",
+            "outgoing_edge": "36",
+            "outgoing_lanes": [
+              "36_0",
+              "36_1",
+              "36_2"
+            ],
+            "route_edges": [
+              "58",
+              "36"
+            ],
+            "turn": "L",
+            "turn_name": "left"
+          },
+          {
+            "approach": "N",
+            "approach_name": "north",
+            "connection_lanes": [
+              {
+                "dir": "s",
+                "from_lane": "58_0",
+                "path_edges": [
+                  "58",
+                  ":114_0",
+                  "15"
+                ],
+                "state": "m",
+                "to_lane": "15_0",
+                "via": ":114_0_0"
+              },
+              {
+                "dir": "s",
+                "from_lane": "58_1",
+                "path_edges": [
+                  "58",
+                  ":114_0",
+                  "15"
+                ],
+                "state": "m",
+                "to_lane": "15_1",
+                "via": ":114_0_1"
+              },
+              {
+                "dir": "s",
+                "from_lane": "58_2",
+                "path_edges": [
+                  "58",
+                  ":114_0",
+                  "15"
+                ],
+                "state": "m",
+                "to_lane": "15_2",
+                "via": ":114_0_2"
+              }
+            ],
+            "connection_path_edges": [
+              "58",
+              ":114_0",
+              "15"
+            ],
+            "connectivity_verified": true,
+            "incoming_edge": "58",
+            "incoming_lanes": [
+              "58_0",
+              "58_1",
+              "58_2"
+            ],
+            "movement": "N_S",
+            "outgoing_edge": "15",
+            "outgoing_lanes": [
+              "15_0",
+              "15_1",
+              "15_2"
+            ],
+            "route_edges": [
+              "58",
+              "15"
+            ],
+            "turn": "S",
+            "turn_name": "straight"
+          },
+          {
+            "approach": "N",
+            "approach_name": "north",
+            "connection_lanes": [],
+            "connection_path_edges": [],
+            "connectivity_verified": false,
+            "incoming_edge": "58",
+            "incoming_lanes": [
+              "58_0",
+              "58_1",
+              "58_2"
+            ],
+            "movement": "N_R",
+            "outgoing_edge": "-34",
+            "outgoing_lanes": [
+              "-34_0",
+              "-34_1",
+              "-34_2"
+            ],
+            "route_edges": [],
+            "turn": "R",
+            "turn_name": "right"
+          }
+        ],
+        "source": "/home/pc/ii/data/sumo/chongqing_full.net.xml",
+        "source_type": "sumo_net_xml_actual_connections",
+        "sumo_junction_id": "114",
+        "total_count": 12
+      },
+      "netconvert_warning_count": 11,
+      "netconvert_warnings_affect_target": false,
+      "opendrive_junction_id": "114",
+      "outgoing_edge_count": 4,
+      "outgoing_lane_count": 12,
+      "recommendation_rank_key": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        -10,
+        "114"
+      ],
+      "right_connected_count": 2,
+      "straight_connected_count": 4,
+      "suitable_for_main_experiment": false,
+      "sumo_junction_id": "114",
+      "target_affecting_warning_count": 0,
+      "total_connected_count": 10,
+      "total_movement_count": 12,
+      "warning_audit": {
+        "all_warnings": [
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the end of edge '-50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the end of edge '-50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the start of edge '50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the start of edge '50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-46#3",
+            "impact_scope": "peripheral_network",
+            "junction": "46#3",
+            "lane": "-46#3_0",
+            "message": "Warning: Lane '-46#3_0' is not connected from any incoming edge at junction '46#3'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_0",
+            "message": "Warning: Lane '-50#2_0' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_1",
+            "message": "Warning: Lane '-50#2_1' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-55#2",
+            "impact_scope": "peripheral_network",
+            "junction": "55#2",
+            "lane": "-55#2_0",
+            "message": "Warning: Lane '-55#2_0' is not connected from any incoming edge at junction '55#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-6#0",
+            "impact_scope": "peripheral_network",
+            "junction": "6.18",
+            "lane": "-6#0_0",
+            "message": "Warning: Lane '-6#0_0' is not connected from any incoming edge at junction '6.18'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "from_lane": "-50#1_0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Speed of straight connection '-50#1_0->-50#2_2' reduced by 6.00 due to turning radius of 25.65 (length=7.31, angle=31.90).",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "to_lane": "-50#2_2",
+            "type": "speed_reduced_turn_radius"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "impact_scope": "peripheral_network",
+            "message": "Warning: 10 total messages of type: Lane '%' is not connected from any incoming edge at junction '%'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "warning_summary"
+          }
+        ],
+        "peripheral_warnings": [
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the end of edge '-50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the end of edge '-50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 5.80 at the start of edge '50#0'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "50#1",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Found sharp turn with radius 2.78 at the start of edge '50#1'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "sharp_turn"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-46#3",
+            "impact_scope": "peripheral_network",
+            "junction": "46#3",
+            "lane": "-46#3_0",
+            "message": "Warning: Lane '-46#3_0' is not connected from any incoming edge at junction '46#3'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_0",
+            "message": "Warning: Lane '-50#2_0' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#2",
+            "impact_scope": "peripheral_network",
+            "junction": "50#2",
+            "lane": "-50#2_1",
+            "message": "Warning: Lane '-50#2_1' is not connected from any incoming edge at junction '50#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-55#2",
+            "impact_scope": "peripheral_network",
+            "junction": "55#2",
+            "lane": "-55#2_0",
+            "message": "Warning: Lane '-55#2_0' is not connected from any incoming edge at junction '55#2'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-6#0",
+            "impact_scope": "peripheral_network",
+            "junction": "6.18",
+            "lane": "-6#0_0",
+            "message": "Warning: Lane '-6#0_0' is not connected from any incoming edge at junction '6.18'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "lane_not_connected"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "edge": "-50#1",
+            "from_lane": "-50#1_0",
+            "impact_scope": "peripheral_network",
+            "message": "Warning: Speed of straight connection '-50#1_0->-50#2_2' reduced by 6.00 due to turning radius of 25.65 (length=7.31, angle=31.90).",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "to_lane": "-50#2_2",
+            "type": "speed_reduced_turn_radius"
+          },
+          {
+            "affected_movements": [],
+            "affects_target": false,
+            "impact_scope": "peripheral_network",
+            "message": "Warning: 10 total messages of type: Lane '%' is not connected from any incoming edge at junction '%'.",
+            "recommendation": "Peripheral network warning; no target junction movement uses this edge or lane.",
+            "type": "warning_summary"
+          }
+        ],
+        "stderr_path": "/home/pc/ii/data/sumo/netconvert.stderr.txt",
+        "target_affecting_warnings": [],
+        "warning_count": 11,
+        "warnings_affect_target": false
+      }
+    }
+  ],
+  "source": "/home/pc/ii/data/sumo/chongqing_full.net.xml"
+}

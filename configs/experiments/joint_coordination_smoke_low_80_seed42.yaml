@@ -1,0 +1,67 @@
+junction_id: "82"
+run_type: joint_multi_icv_spatiotemporal_teacher_smoke_v1
+simulation_step: 0.2
+warmup_seconds: 20
+simulation_seconds: 120
+cooldown_seconds: 30
+traffic_level: low
+target_vehicles_per_hour: 1400
+weibull_shape: 1.6
+icv_penetration: 0.8
+seed: 42
+traffic:
+  penetration_assignment: exact
+route_generation:
+  extend_routes_upstream: true
+  spawn_distance_to_stop_line: 65.0
+  depart_speed_by_type:
+    ICV: max
+    HDV: max
+sumo:
+  backend: libsumo
+  allow_subprocess_fallback: false
+surrogate_safety:
+  enabled: true
+  measures: [TTC, DRAC, PET]
+  thresholds: [3.0, 3.0, 2.0]
+  range_m: 50.0
+  extra_time_seconds: 5.0
+metrics:
+  queue_speed_threshold_mps: 0.1
+  stuck_speed_threshold_mps: 0.1
+  stuck_duration_threshold_seconds: 60
+paths:
+  net_file: data/sumo/chongqing_full.net.xml
+  movement_map: data/metadata/movement_map.json
+  route_file: outputs/joint_coordination_v1/smoke_low_80_seed42_v4/traffic.rou.xml
+  generation_summary: outputs/joint_coordination_v1/smoke_low_80_seed42_v4/traffic_generation_summary.json
+  output_dir: outputs/joint_coordination_v1/smoke_low_80_seed42_v9_no_regret
+movement_probabilities:
+  E_L: 0.08333333333333333
+  E_S: 0.08333333333333333
+  E_R: 0.08333333333333333
+  S_L: 0.08333333333333333
+  S_S: 0.08333333333333333
+  S_R: 0.08333333333333333
+  W_L: 0.08333333333333333
+  W_S: 0.08333333333333333
+  W_R: 0.08333333333333333
+  N_L: 0.08333333333333333
+  N_S: 0.08333333333333333
+  N_R: 0.08333333333333337
+vehicle_types:
+  ICV: {vClass: passenger, length: 5.0, minGap: 2.5, accel: 2.6, decel: 4.5, sigma: 0.0, maxSpeed: 13.89}
+  HDV: {vClass: passenger, length: 5.0, minGap: 2.5, accel: 2.4, decel: 4.2, sigma: 0.6, maxSpeed: 13.89}
+rule_baseline:
+  config_file: configs/rule_baseline_reservation.yaml
+  overrides:
+    coordination:
+      joint_maximum_controlled_icvs: 32
+      joint_internal_hdv_yield_batch_size: 1
+      joint_internal_hdv_yield_batch_distance_m: 12.0
+      joint_no_regret_maximum_target_delay_seconds: 0.6
+      joint_no_regret_maximum_delay_retimes: 2
+      native_hdv_service_protection: false
+      no_regret_late_binding: false
+    integration:
+      ungranted_icv_sumo_native: true

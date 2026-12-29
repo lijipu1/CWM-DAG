@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+  <input>
+    <net-file value="chongqing_full.net.xml" />
+    <route-files value="routes/junction_82_smoke.rou.xml" />
+  </input>
+  <time>
+    <begin value="0" />
+    <end value="300" />
+    <step-length value="1" />
+  </time>
+</configuration>

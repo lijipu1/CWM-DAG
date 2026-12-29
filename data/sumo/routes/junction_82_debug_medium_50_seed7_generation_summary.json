@@ -1,0 +1,486 @@
+{
+  "actual_icv_penetration": 0.45,
+  "demand_seconds": 200.0,
+  "end_seconds": 280.0,
+  "hdv_count": 22,
+  "icv_count": 18,
+  "icv_penetration_target": 0.5,
+  "junction_id": "82",
+  "movement_counts": {
+    "E_L": 1,
+    "E_R": 4,
+    "E_S": 6,
+    "N_L": 1,
+    "N_R": 4,
+    "N_S": 4,
+    "S_L": 2,
+    "S_R": 1,
+    "S_S": 4,
+    "W_L": 4,
+    "W_R": 3,
+    "W_S": 6
+  },
+  "movement_probabilities": {
+    "E_L": 0.08333333333333333,
+    "E_R": 0.08333333333333333,
+    "E_S": 0.08333333333333333,
+    "N_L": 0.08333333333333333,
+    "N_R": 0.08333333333333337,
+    "N_S": 0.08333333333333333,
+    "S_L": 0.08333333333333333,
+    "S_R": 0.08333333333333333,
+    "S_S": 0.08333333333333333,
+    "W_L": 0.08333333333333333,
+    "W_R": 0.08333333333333333,
+    "W_S": 0.08333333333333333
+  },
+  "route_file": "/home/pc/ii/data/sumo/routes/junction_82_debug_medium_50_seed7.rou.xml",
+  "seed": 7,
+  "sumo_junction_id": "82",
+  "target_vehicles_per_hour": 720.0,
+  "traffic_level": "medium",
+  "vehicle_count": 40,
+  "vehicles": [
+    {
+      "depart": 4.492,
+      "depart_lane": "1",
+      "movement_id": "W_S",
+      "route_edges": [
+        "-23",
+        "66"
+      ],
+      "vehicle_id": "veh_00000_W_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 10.157,
+      "depart_lane": "0",
+      "movement_id": "W_R",
+      "route_edges": [
+        "-23",
+        "54"
+      ],
+      "vehicle_id": "veh_00001_W_R",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 14.075,
+      "depart_lane": "1",
+      "movement_id": "E_S",
+      "route_edges": [
+        "-66",
+        "23"
+      ],
+      "vehicle_id": "veh_00002_E_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 19.279,
+      "depart_lane": "3",
+      "movement_id": "W_L",
+      "route_edges": [
+        "-23",
+        "30"
+      ],
+      "vehicle_id": "veh_00003_W_L",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 21.36,
+      "depart_lane": "3",
+      "movement_id": "W_L",
+      "route_edges": [
+        "-23",
+        "30"
+      ],
+      "vehicle_id": "veh_00004_W_L",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 33.306,
+      "depart_lane": "1",
+      "movement_id": "N_S",
+      "route_edges": [
+        "-30",
+        "54"
+      ],
+      "vehicle_id": "veh_00005_N_S",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 33.615,
+      "depart_lane": "1",
+      "movement_id": "S_S",
+      "route_edges": [
+        "-54",
+        "30"
+      ],
+      "vehicle_id": "veh_00006_S_S",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 44.25,
+      "depart_lane": "1",
+      "movement_id": "W_S",
+      "route_edges": [
+        "-23",
+        "66"
+      ],
+      "vehicle_id": "veh_00007_W_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 48.198,
+      "depart_lane": "3",
+      "movement_id": "E_L",
+      "route_edges": [
+        "-66",
+        "54"
+      ],
+      "vehicle_id": "veh_00008_E_L",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 50.829,
+      "depart_lane": "1",
+      "movement_id": "S_S",
+      "route_edges": [
+        "-54",
+        "30"
+      ],
+      "vehicle_id": "veh_00009_S_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 54.628,
+      "depart_lane": "3",
+      "movement_id": "S_L",
+      "route_edges": [
+        "-54",
+        "23"
+      ],
+      "vehicle_id": "veh_00010_S_L",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 57.322,
+      "depart_lane": "1",
+      "movement_id": "E_S",
+      "route_edges": [
+        "-66",
+        "23"
+      ],
+      "vehicle_id": "veh_00011_E_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 62.542,
+      "depart_lane": "3",
+      "movement_id": "N_L",
+      "route_edges": [
+        "-30",
+        "66"
+      ],
+      "vehicle_id": "veh_00012_N_L",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 68.372,
+      "depart_lane": "1",
+      "movement_id": "S_S",
+      "route_edges": [
+        "-54",
+        "30"
+      ],
+      "vehicle_id": "veh_00013_S_S",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 76.658,
+      "depart_lane": "0",
+      "movement_id": "N_R",
+      "route_edges": [
+        "-30",
+        "23"
+      ],
+      "vehicle_id": "veh_00014_N_R",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 78.836,
+      "depart_lane": "1",
+      "movement_id": "W_S",
+      "route_edges": [
+        "-23",
+        "66"
+      ],
+      "vehicle_id": "veh_00015_W_S",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 90.248,
+      "depart_lane": "1",
+      "movement_id": "W_S",
+      "route_edges": [
+        "-23",
+        "66"
+      ],
+      "vehicle_id": "veh_00016_W_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 94.852,
+      "depart_lane": "1",
+      "movement_id": "W_S",
+      "route_edges": [
+        "-23",
+        "66"
+      ],
+      "vehicle_id": "veh_00017_W_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 97.737,
+      "depart_lane": "0",
+      "movement_id": "W_R",
+      "route_edges": [
+        "-23",
+        "54"
+      ],
+      "vehicle_id": "veh_00018_W_R",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 102.899,
+      "depart_lane": "1",
+      "movement_id": "E_S",
+      "route_edges": [
+        "-66",
+        "23"
+      ],
+      "vehicle_id": "veh_00019_E_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 104.004,
+      "depart_lane": "0",
+      "movement_id": "S_R",
+      "route_edges": [
+        "-54",
+        "66"
+      ],
+      "vehicle_id": "veh_00020_S_R",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 104.965,
+      "depart_lane": "0",
+      "movement_id": "E_R",
+      "route_edges": [
+        "-66",
+        "30"
+      ],
+      "vehicle_id": "veh_00021_E_R",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 111.292,
+      "depart_lane": "1",
+      "movement_id": "S_S",
+      "route_edges": [
+        "-54",
+        "30"
+      ],
+      "vehicle_id": "veh_00022_S_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 116.039,
+      "depart_lane": "1",
+      "movement_id": "E_S",
+      "route_edges": [
+        "-66",
+        "23"
+      ],
+      "vehicle_id": "veh_00023_E_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 125.157,
+      "depart_lane": "0",
+      "movement_id": "N_R",
+      "route_edges": [
+        "-30",
+        "23"
+      ],
+      "vehicle_id": "veh_00024_N_R",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 128.66,
+      "depart_lane": "0",
+      "movement_id": "E_R",
+      "route_edges": [
+        "-66",
+        "30"
+      ],
+      "vehicle_id": "veh_00025_E_R",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 132.372,
+      "depart_lane": "0",
+      "movement_id": "W_R",
+      "route_edges": [
+        "-23",
+        "54"
+      ],
+      "vehicle_id": "veh_00026_W_R",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 138.559,
+      "depart_lane": "3",
+      "movement_id": "S_L",
+      "route_edges": [
+        "-54",
+        "23"
+      ],
+      "vehicle_id": "veh_00027_S_L",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 142.294,
+      "depart_lane": "1",
+      "movement_id": "N_S",
+      "route_edges": [
+        "-30",
+        "54"
+      ],
+      "vehicle_id": "veh_00028_N_S",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 142.809,
+      "depart_lane": "1",
+      "movement_id": "W_S",
+      "route_edges": [
+        "-23",
+        "66"
+      ],
+      "vehicle_id": "veh_00029_W_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 145.4,
+      "depart_lane": "1",
+      "movement_id": "E_S",
+      "route_edges": [
+        "-66",
+        "23"
+      ],
+      "vehicle_id": "veh_00030_E_S",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 151.027,
+      "depart_lane": "1",
+      "movement_id": "N_S",
+      "route_edges": [
+        "-30",
+        "54"
+      ],
+      "vehicle_id": "veh_00031_N_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 155.224,
+      "depart_lane": "0",
+      "movement_id": "N_R",
+      "route_edges": [
+        "-30",
+        "23"
+      ],
+      "vehicle_id": "veh_00032_N_R",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 162.096,
+      "depart_lane": "1",
+      "movement_id": "N_S",
+      "route_edges": [
+        "-30",
+        "54"
+      ],
+      "vehicle_id": "veh_00033_N_S",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 162.375,
+      "depart_lane": "3",
+      "movement_id": "W_L",
+      "route_edges": [
+        "-23",
+        "30"
+      ],
+      "vehicle_id": "veh_00034_W_L",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 167.61,
+      "depart_lane": "1",
+      "movement_id": "E_S",
+      "route_edges": [
+        "-66",
+        "23"
+      ],
+      "vehicle_id": "veh_00035_E_S",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 169.957,
+      "depart_lane": "0",
+      "movement_id": "E_R",
+      "route_edges": [
+        "-66",
+        "30"
+      ],
+      "vehicle_id": "veh_00036_E_R",
+      "vehicle_type": "ICV"
+    },
+    {
+      "depart": 172.879,
+      "depart_lane": "0",
+      "movement_id": "N_R",
+      "route_edges": [
+        "-30",
+        "23"
+      ],
+      "vehicle_id": "veh_00037_N_R",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 184.132,
+      "depart_lane": "3",
+      "movement_id": "W_L",
+      "route_edges": [
+        "-23",
+        "30"
+      ],
+      "vehicle_id": "veh_00038_W_L",
+      "vehicle_type": "HDV"
+    },
+    {
+      "depart": 191.028,
+      "depart_lane": "0",
+      "movement_id": "E_R",
+      "route_edges": [
+        "-66",
+        "30"
+      ],
+      "vehicle_id": "veh_00039_E_R",
+      "vehicle_type": "HDV"
+    }
+  ],
+  "weibull_shape": 1.6
+}

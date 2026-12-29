@@ -1,0 +1,30 @@
+{
+  "expressions": {
+    "vehicle_interference_weight": "1.648467 + 0.657613 * features[\"icv_followers\"] + 1.246661 * features[\"hdv_followers\"]",
+    "pair_split_preference": "0.408061",
+    "cooperative_priority_bonus": "0.033959",
+    "net_benefit_threshold_s": "0.770873"
+  },
+  "bounds": {
+    "vehicle_interference_weight": [
+      0.1,
+      20.0
+    ],
+    "pair_split_preference": [
+      0.0,
+      1.0
+    ],
+    "cooperative_priority_bonus": [
+      -1.0,
+      1.0
+    ],
+    "net_benefit_threshold_s": [
+      0.1,
+      1.5
+    ]
+  },
+  "evaluated": false,
+  "selected": false,
+  "origin": "Matched-budget random operator",
+  "feedback": "First-round candidates with positive cooperation bonuses improved most demand tiers but regressed at 1200. Pressure gating preserves the default preference when no sustained queue is present. Official evaluation and audit outcomes were not used."
+}

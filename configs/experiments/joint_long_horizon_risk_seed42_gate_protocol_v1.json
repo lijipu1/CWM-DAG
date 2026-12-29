@@ -1,0 +1,71 @@
+{
+  "schema_version": "joint_long_horizon_risk_frozen_seed42_protocol_v1",
+  "frozen_at_local_date": "2026-08-13",
+  "candidate": {
+    "checkpoint_path": "outputs/joint_coordination_v2/models/joint_long_horizon_risk_design_linear_v4/best_checkpoint",
+    "checkpoint_sha256": "7c489df3708e436f831506e1bf316f360521b23eb886e1734cee2f73ae9e167d",
+    "probability_calibrator_path": "outputs/joint_coordination_v2/models/joint_long_horizon_risk_design_linear_v4/probability_calibrator.json",
+    "probability_calibrator_sha256": "a7a3064ae36fed9dde042c42be01f8dbb5667269724bd3b2f1bf4f9093f042f8",
+    "decision_threshold_path": "outputs/joint_coordination_v2/models/joint_long_horizon_risk_design_linear_v4/decision_threshold.json",
+    "decision_threshold_sha256": "c5e91675614d4d59f0a15843c0249fca3da32505f7682ab6547cc13f7bd0932b",
+    "run_manifest_path": "outputs/joint_coordination_v2/models/joint_long_horizon_risk_design_linear_v4/run_manifest.json",
+    "run_manifest_sha256": "e18d2745761b2775434cfceb254cfb688c307addd7ce9258488121c32a3ed39f"
+  },
+  "classification_gate_dataset": {
+    "path": "outputs/joint_coordination_v2/datasets/joint_diffusion_counterfactual_p080_10s_stride2_v1",
+    "content_sha256": "e54c7f847703d79f493722c5c3fa5c880010ef7fe33f5f07f90301f8702d90a9",
+    "sample_origin": 1,
+    "seed": 42,
+    "label": "adverse_safety_outcome_label",
+    "label_semantics": "sumo_collision_or_trajectory_emergency_deceleration_event_strictly_below_minus_4_501_mps2"
+  },
+  "strict_pet_collection": {
+    "seed": 42,
+    "penetration": 0.8,
+    "traffic_level": "low",
+    "teacher_acceptance_path": "outputs/joint_coordination_v2/teacher_acceptance_p080_v5",
+    "preferred_teacher_pet_lead_seconds": [6.0, 7.5, 9.0],
+    "teacher_pet_lead_tolerance_seconds": 0.6,
+    "maximum_branch_points_per_window": 20,
+    "minimum_branch_spacing_seconds": 0.2,
+    "failed_target_pair_cooldown_seconds": 0.5,
+    "maximum_preflight_target_pairs": 12,
+    "trajectory_horizon_steps": 25,
+    "trajectory_stride_steps": 2,
+    "trajectory_step_seconds": 0.4,
+    "trajectory_horizon_seconds": 10.0,
+    "safety_outcome_horizon_steps": 100,
+    "offline_reservation_minimum_pet_seconds": 1.5,
+    "minimum_target_pair_pet_delta_seconds": 0.05,
+    "branch_strategies": [
+      "boundary_minimum_pet",
+      "boundary_intermediate_buffer",
+      "boundary_extra_buffer"
+    ],
+    "teacher_future_role": "offline_state_and_target_pair_selection_only_never_model_input_or_online_control"
+  },
+  "thresholds": {
+    "minimum_classification_roc_auc": 0.65,
+    "minimum_classification_recall": 0.8,
+    "maximum_classification_false_positive_rate": 0.35,
+    "minimum_classification_brier_skill_score": 0.0,
+    "minimum_strict_pet_group_count": 2,
+    "minimum_strict_pet_pair_count": 6,
+    "minimum_strict_pet_pair_accuracy": 0.6666666666666666,
+    "minimum_strict_pet_weighted_pair_accuracy": 0.7,
+    "minimum_strict_pet_mean_logit_margin": 0.0
+  },
+  "seed_access_contract": {
+    "gradient_seeds": [7, 13],
+    "design_calibration_threshold_seed": 21,
+    "formal_gate_seed": 42,
+    "seed42_gradient_access_count": 0,
+    "seed100_access_count": 0,
+    "on_gate_failure": "candidate_remains_shadow_only_and_may_not_be_tuned_against_seed42;_a_new_development_dataset_version_and_full_refreeze_are_required"
+  },
+  "authority": {
+    "approved_for_risk_scoring_before_gate": false,
+    "approved_for_collision_risk_decision": false,
+    "approved_for_control": false
+  }
+}

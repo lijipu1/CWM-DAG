@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <vType id="ICV" vClass="passenger" length="5.00" minGap="2.50" accel="2.60" decel="4.50" sigma="0.50" maxSpeed="13.89" />
+  <vType id="HDV" vClass="passenger" length="5.00" minGap="2.50" accel="2.40" decel="4.20" sigma="0.60" maxSpeed="13.89" />
+  <route id="route_E_L" edges="-66 54" />
+  <route id="route_E_S" edges="-66 23" />
+  <route id="route_E_R" edges="-66 30" />
+  <route id="route_S_L" edges="-54 23" />
+  <route id="route_S_S" edges="-54 30" />
+  <route id="route_S_R" edges="-54 66" />
+  <route id="route_W_L" edges="-23 30" />
+  <route id="route_W_S" edges="-23 66" />
+  <route id="route_W_R" edges="-23 54" />
+  <route id="route_N_L" edges="-30 66" />
+  <route id="route_N_S" edges="-30 54" />
+  <route id="route_N_R" edges="-30 23" />
+  <vehicle id="veh_00000_W_S" type="HDV" route="route_W_S" depart="4.492" departLane="1" departSpeed="max">
+    <param key="movement_id" value="W_S" />
+    <param key="approach" value="W" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00001_W_R" type="HDV" route="route_W_R" depart="10.157" departLane="0" departSpeed="max">
+    <param key="movement_id" value="W_R" />
+    <param key="approach" value="W" />
+    <param key="turn" value="R" />
+  </vehicle>
+  <vehicle id="veh_00002_E_S" type="HDV" route="route_E_S" depart="14.075" departLane="1" departSpeed="max">
+    <param key="movement_id" value="E_S" />
+    <param key="approach" value="E" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00003_W_L" type="ICV" route="route_W_L" depart="19.279" departLane="3" departSpeed="max">
+    <param key="movement_id" value="W_L" />
+    <param key="approach" value="W" />
+    <param key="turn" value="L" />
+  </vehicle>
+  <vehicle id="veh_00004_W_L" type="ICV" route="route_W_L" depart="21.360" departLane="3" departSpeed="max">
+    <param key="movement_id" value="W_L" />
+    <param key="approach" value="W" />
+    <param key="turn" value="L" />
+  </vehicle>
+  <vehicle id="veh_00005_N_S" type="ICV" route="route_N_S" depart="33.306" departLane="1" departSpeed="max">
+    <param key="movement_id" value="N_S" />
+    <param key="approach" value="N" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00006_S_S" type="ICV" route="route_S_S" depart="33.615" departLane="1" departSpeed="max">
+    <param key="movement_id" value="S_S" />
+    <param key="approach" value="S" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00007_W_S" type="HDV" route="route_W_S" depart="44.250" departLane="1" departSpeed="max">
+    <param key="movement_id" value="W_S" />
+    <param key="approach" value="W" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00008_E_L" type="ICV" route="route_E_L" depart="48.198" departLane="3" departSpeed="max">
+    <param key="movement_id" value="E_L" />
+    <param key="approach" value="E" />
+    <param key="turn" value="L" />
+  </vehicle>
+  <vehicle id="veh_00009_S_S" type="HDV" route="route_S_S" depart="50.829" departLane="1" departSpeed="max">
+    <param key="movement_id" value="S_S" />
+    <param key="approach" value="S" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00010_S_L" type="ICV" route="route_S_L" depart="54.628" departLane="3" departSpeed="max">
+    <param key="movement_id" value="S_L" />
+    <param key="approach" value="S" />
+    <param key="turn" value="L" />
+  </vehicle>
+  <vehicle id="veh_00011_E_S" type="HDV" route="route_E_S" depart="57.322" departLane="1" departSpeed="max">
+    <param key="movement_id" value="E_S" />
+    <param key="approach" value="E" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00012_N_L" type="ICV" route="route_N_L" depart="62.542" departLane="3" departSpeed="max">
+    <param key="movement_id" value="N_L" />
+    <param key="approach" value="N" />
+    <param key="turn" value="L" />
+  </vehicle>
+  <vehicle id="veh_00013_S_S" type="ICV" route="route_S_S" depart="68.372" departLane="1" departSpeed="max">
+    <param key="movement_id" value="S_S" />
+    <param key="approach" value="S" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00014_N_R" type="ICV" route="route_N_R" depart="76.658" departLane="0" departSpeed="max">
+    <param key="movement_id" value="N_R" />
+    <param key="approach" value="N" />
+    <param key="turn" value="R" />
+  </vehicle>
+  <vehicle id="veh_00015_W_S" type="ICV" route="route_W_S" depart="78.836" departLane="1" departSpeed="max">
+    <param key="movement_id" value="W_S" />
+    <param key="approach" value="W" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00016_W_S" type="HDV" route="route_W_S" depart="90.248" departLane="1" departSpeed="max">
+    <param key="movement_id" value="W_S" />
+    <param key="approach" value="W" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00017_W_S" type="HDV" route="route_W_S" depart="94.852" departLane="1" departSpeed="max">
+    <param key="movement_id" value="W_S" />
+    <param key="approach" value="W" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00018_W_R" type="ICV" route="route_W_R" depart="97.737" departLane="0" departSpeed="max">
+    <param key="movement_id" value="W_R" />
+    <param key="approach" value="W" />
+    <param key="turn" value="R" />
+  </vehicle>
+  <vehicle id="veh_00019_E_S" type="HDV" route="route_E_S" depart="102.899" departLane="1" departSpeed="max">
+    <param key="movement_id" value="E_S" />
+    <param key="approach" value="E" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00020_S_R" type="HDV" route="route_S_R" depart="104.004" departLane="0" departSpeed="max">
+    <param key="movement_id" value="S_R" />
+    <param key="approach" value="S" />
+    <param key="turn" value="R" />
+  </vehicle>
+  <vehicle id="veh_00021_E_R" type="ICV" route="route_E_R" depart="104.965" departLane="0" departSpeed="max">
+    <param key="movement_id" value="E_R" />
+    <param key="approach" value="E" />
+    <param key="turn" value="R" />
+  </vehicle>
+  <vehicle id="veh_00022_S_S" type="HDV" route="route_S_S" depart="111.292" departLane="1" departSpeed="max">
+    <param key="movement_id" value="S_S" />
+    <param key="approach" value="S" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00023_E_S" type="HDV" route="route_E_S" depart="116.039" departLane="1" departSpeed="max">
+    <param key="movement_id" value="E_S" />
+    <param key="approach" value="E" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00024_N_R" type="ICV" route="route_N_R" depart="125.157" departLane="0" departSpeed="max">
+    <param key="movement_id" value="N_R" />
+    <param key="approach" value="N" />
+    <param key="turn" value="R" />
+  </vehicle>
+  <vehicle id="veh_00025_E_R" type="HDV" route="route_E_R" depart="128.660" departLane="0" departSpeed="max">
+    <param key="movement_id" value="E_R" />
+    <param key="approach" value="E" />
+    <param key="turn" value="R" />
+  </vehicle>
+  <vehicle id="veh_00026_W_R" type="HDV" route="route_W_R" depart="132.372" departLane="0" departSpeed="max">
+    <param key="movement_id" value="W_R" />
+    <param key="approach" value="W" />
+    <param key="turn" value="R" />
+  </vehicle>
+  <vehicle id="veh_00027_S_L" type="HDV" route="route_S_L" depart="138.559" departLane="3" departSpeed="max">
+    <param key="movement_id" value="S_L" />
+    <param key="approach" value="S" />
+    <param key="turn" value="L" />
+  </vehicle>
+  <vehicle id="veh_00028_N_S" type="ICV" route="route_N_S" depart="142.294" departLane="1" departSpeed="max">
+    <param key="movement_id" value="N_S" />
+    <param key="approach" value="N" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00029_W_S" type="HDV" route="route_W_S" depart="142.809" departLane="1" departSpeed="max">
+    <param key="movement_id" value="W_S" />
+    <param key="approach" value="W" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00030_E_S" type="ICV" route="route_E_S" depart="145.400" departLane="1" departSpeed="max">
+    <param key="movement_id" value="E_S" />
+    <param key="approach" value="E" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00031_N_S" type="HDV" route="route_N_S" depart="151.027" departLane="1" departSpeed="max">
+    <param key="movement_id" value="N_S" />
+    <param key="approach" value="N" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00032_N_R" type="HDV" route="route_N_R" depart="155.224" departLane="0" departSpeed="max">
+    <param key="movement_id" value="N_R" />
+    <param key="approach" value="N" />
+    <param key="turn" value="R" />
+  </vehicle>
+  <vehicle id="veh_00033_N_S" type="ICV" route="route_N_S" depart="162.096" departLane="1" departSpeed="max">
+    <param key="movement_id" value="N_S" />
+    <param key="approach" value="N" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00034_W_L" type="ICV" route="route_W_L" depart="162.375" departLane="3" departSpeed="max">
+    <param key="movement_id" value="W_L" />
+    <param key="approach" value="W" />
+    <param key="turn" value="L" />
+  </vehicle>
+  <vehicle id="veh_00035_E_S" type="HDV" route="route_E_S" depart="167.610" departLane="1" departSpeed="max">
+    <param key="movement_id" value="E_S" />
+    <param key="approach" value="E" />
+    <param key="turn" value="S" />
+  </vehicle>
+  <vehicle id="veh_00036_E_R" type="ICV" route="route_E_R" depart="169.957" departLane="0" departSpeed="max">
+    <param key="movement_id" value="E_R" />
+    <param key="approach" value="E" />
+    <param key="turn" value="R" />
+  </vehicle>
+  <vehicle id="veh_00037_N_R" type="HDV" route="route_N_R" depart="172.879" departLane="0" departSpeed="max">
+    <param key="movement_id" value="N_R" />
+    <param key="approach" value="N" />
+    <param key="turn" value="R" />
+  </vehicle>
+  <vehicle id="veh_00038_W_L" type="HDV" route="route_W_L" depart="184.132" departLane="3" departSpeed="max">
+    <param key="movement_id" value="W_L" />
+    <param key="approach" value="W" />
+    <param key="turn" value="L" />
+  </vehicle>
+  <vehicle id="veh_00039_E_R" type="HDV" route="route_E_R" depart="191.028" departLane="0" departSpeed="max">
+    <param key="movement_id" value="E_R" />
+    <param key="approach" value="E" />
+    <param key="turn" value="R" />
+  </vehicle>
+</routes>

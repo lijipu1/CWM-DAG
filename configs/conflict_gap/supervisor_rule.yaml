@@ -1,0 +1,3 @@
+backend: rule
+period_s: 30
+latency_s: 10

@@ -1,0 +1,16 @@
+# Event-triggered order arbiter backed by the local Qwen3-14B (GPTQ-Int4, vLLM
+# on one V100). Measured single-stream latency 1.5-3.2 s, so the simulated
+# latency is 3.5 s; menu and re-validation are identical to arbiter_utilitarian_l35.yaml.
+backend: openai_compatible
+endpoint: http://127.0.0.1:8848/v1/chat/completions
+model: qwen3-14b-gptq
+latency_s: 3.5
+trigger_delay_s: 4.0
+cooldown_s: 4.0
+min_benefit_s: 2.0
+regret_cap_s: 1.9
+max_tokens: 200
+timeout_s: 300
+extra_body:
+  chat_template_kwargs:
+    enable_thinking: false

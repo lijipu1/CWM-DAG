@@ -1,0 +1,20 @@
+{
+  "occupancy_model_path": {
+    "path": "stage12_evidence/models/occ_wm_s12.npz",
+    "sha256": "e80a48793f446a33f1fbe9f086c4e8dcbef850c28422e7fc0587fba1c0821cd0",
+    "metadata_sha256": "24e77621493224a2f30ab3a1cdae270f135a7e00dddc2e91d88260e25ae31479"
+  },
+  "ncf_model_path": {
+    "path": "stage12_evidence/models/ncf_s12.npz",
+    "sha256": "e227332a1a55a8b1ef77c87b7af55bfb29fc02aa4c7831ebc205de82615b78e2",
+    "metadata_sha256": "66eda91f634528470dec774db739379ee95986032bd48818738039ec9b25a566"
+  },
+  "dynamic_row_operator_path": {
+    "path": "stage12_evidence/models/L12_opt.json",
+    "sha256": "8d31e76e69244ae1211d05113538006ff27c9f6f06c2c99a642eec57c754769a"
+  },
+  "random_row_operator_path": {
+    "path": "stage12_evidence/models/R12_pressure_opt.json",
+    "sha256": "66dc1fa883bf2c39852ad9b83ef9c8b0acaee83c4af11209b507a0e788c0246c"
+  }
+}

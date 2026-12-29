@@ -1,0 +1,18 @@
+{
+  "command": [
+    "netconvert",
+    "--opendrive-files",
+    "/home/pc/ii/data/raw/chongqing_inter.xodr",
+    "--output-file",
+    "/home/pc/ii/data/sumo/chongqing_full.net.xml",
+    "--tls.discard-loaded",
+    "true",
+    "--no-turnarounds",
+    "true"
+  ],
+  "error": "",
+  "returncode": 0,
+  "stderr_path": "/home/pc/ii/data/sumo/netconvert.stderr.txt",
+  "stdout_path": "/home/pc/ii/data/sumo/netconvert.stdout.txt",
+  "success": true
+}

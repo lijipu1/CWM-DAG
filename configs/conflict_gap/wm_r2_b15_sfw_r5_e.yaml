@@ -1,0 +1,16 @@
+# WM r2 + behind 1.5 s + narrow foe window + hand a starved stopped ICV to SUMO after 5 s. Entered ICV binds committed planners.
+# WM r2 candidate + separation behind committed HDV 1.2 s.
+courtesy_enabled: true
+plan_log: true
+merge_entry_from_observed_entry: true
+hdv_interval_log: true
+occupancy_model_path: training_assets/occupancy_wm/occ_wm_r2.npz
+occupancy_enter_quantile: 0.005
+occupancy_max_raise_s: 1.0
+occupancy_plan_max_raise_s: 1000.0
+pet_behind_committed_hdv_s: 1.5
+internal_foe_entry_window: true
+internal_foe_slow_speed_mps: 3.0
+internal_foe_near_m: 15.0
+stopped_release_after_s: 5.0
+entered_icv_binds_committed: true

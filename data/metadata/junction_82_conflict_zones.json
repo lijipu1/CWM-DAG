@@ -1,0 +1,1682 @@
+{
+  "junction_id": "82",
+  "zone_count": 24,
+  "zones": [
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 32.963,
+            "distance_from_stop_line_b_m": 12.11,
+            "incoming_lanes_a": [
+              "-66_3"
+            ],
+            "incoming_lanes_b": [
+              "-54_3"
+            ],
+            "lane_a": ":82_16_0",
+            "lane_b": ":82_7_0",
+            "x": 605.66,
+            "y": 299.729
+          }
+        ],
+        "incoming_lanes_a": [
+          "-66_3"
+        ],
+        "incoming_lanes_b": [
+          "-54_3"
+        ],
+        "internal_lanes_a": [
+          ":82_3_0",
+          ":82_16_0"
+        ],
+        "internal_lanes_b": [
+          ":82_7_0"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "54",
+          "23"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_16_0",
+        ":82_3_0",
+        ":82_7_0"
+      ],
+      "movements": [
+        "E_L",
+        "S_L"
+      ],
+      "zone_id": "cz_000"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 19.848,
+            "distance_from_stop_line_b_m": 21.494,
+            "incoming_lanes_a": [
+              "-66_3"
+            ],
+            "incoming_lanes_b": [
+              "-54_1"
+            ],
+            "lane_a": ":82_16_0",
+            "lane_b": ":82_5_0",
+            "x": 614.305,
+            "y": 309.172
+          },
+          {
+            "distance_from_stop_line_a_m": 24.033,
+            "distance_from_stop_line_b_m": 19.418,
+            "incoming_lanes_a": [
+              "-66_3"
+            ],
+            "incoming_lanes_b": [
+              "-54_2"
+            ],
+            "lane_a": ":82_16_0",
+            "lane_b": ":82_5_1",
+            "x": 610.71,
+            "y": 307.097
+          }
+        ],
+        "incoming_lanes_a": [
+          "-66_3"
+        ],
+        "incoming_lanes_b": [
+          "-54_1",
+          "-54_2"
+        ],
+        "internal_lanes_a": [
+          ":82_3_0",
+          ":82_16_0"
+        ],
+        "internal_lanes_b": [
+          ":82_5_0",
+          ":82_5_1"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "54",
+          "30"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_16_0",
+        ":82_3_0",
+        ":82_5_0",
+        ":82_5_1"
+      ],
+      "movements": [
+        "E_L",
+        "S_S"
+      ],
+      "zone_id": "cz_001"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 24.274,
+            "distance_from_stop_line_b_m": 29.547,
+            "incoming_lanes_a": [
+              "-66_3"
+            ],
+            "incoming_lanes_b": [
+              "-23_1"
+            ],
+            "lane_a": ":82_16_0",
+            "lane_b": ":82_9_0",
+            "x": 610.573,
+            "y": 306.897
+          },
+          {
+            "distance_from_stop_line_a_m": 17.023,
+            "distance_from_stop_line_b_m": 35.788,
+            "incoming_lanes_a": [
+              "-66_3"
+            ],
+            "incoming_lanes_b": [
+              "-23_2"
+            ],
+            "lane_a": ":82_16_0",
+            "lane_b": ":82_9_1",
+            "x": 616.801,
+            "y": 310.496
+          }
+        ],
+        "incoming_lanes_a": [
+          "-66_3"
+        ],
+        "incoming_lanes_b": [
+          "-23_1",
+          "-23_2"
+        ],
+        "internal_lanes_a": [
+          ":82_3_0",
+          ":82_16_0"
+        ],
+        "internal_lanes_b": [
+          ":82_9_0",
+          ":82_9_1"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "54",
+          "66"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_16_0",
+        ":82_3_0",
+        ":82_9_0",
+        ":82_9_1"
+      ],
+      "movements": [
+        "E_L",
+        "W_S"
+      ],
+      "zone_id": "cz_002"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 11.681,
+            "distance_from_stop_line_b_m": 33.042,
+            "incoming_lanes_a": [
+              "-66_3"
+            ],
+            "incoming_lanes_b": [
+              "-30_3"
+            ],
+            "lane_a": ":82_16_0",
+            "lane_b": ":82_15_0",
+            "x": 621.68,
+            "y": 312.501
+          }
+        ],
+        "incoming_lanes_a": [
+          "-66_3"
+        ],
+        "incoming_lanes_b": [
+          "-30_3"
+        ],
+        "internal_lanes_a": [
+          ":82_3_0",
+          ":82_16_0"
+        ],
+        "internal_lanes_b": [
+          ":82_15_0"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "54",
+          "66"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_15_0",
+        ":82_16_0",
+        ":82_3_0"
+      ],
+      "movements": [
+        "E_L",
+        "N_L"
+      ],
+      "zone_id": "cz_003"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing",
+        "merge"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 45.25,
+            "distance_from_stop_line_b_m": 52.31,
+            "incoming_lanes_a": [
+              "-66_3"
+            ],
+            "incoming_lanes_b": [
+              "-30_2"
+            ],
+            "lane_a": ":82_16_0",
+            "lane_b": ":82_13_1",
+            "x": 603.36,
+            "y": 287.72
+          }
+        ],
+        "incoming_lanes_a": [
+          "-66_3"
+        ],
+        "incoming_lanes_b": [
+          "-30_1",
+          "-30_2"
+        ],
+        "internal_lanes_a": [
+          ":82_3_0",
+          ":82_16_0"
+        ],
+        "internal_lanes_b": [
+          ":82_13_0",
+          ":82_13_1"
+        ],
+        "merge_points": [
+          {
+            "distance_from_stop_line_a_m": 45.25,
+            "distance_from_stop_line_b_m": 52.31,
+            "incoming_lanes_a": [
+              "-66_3"
+            ],
+            "incoming_lanes_b": [
+              "-30_2"
+            ],
+            "outgoing_lane": "54_1"
+          }
+        ],
+        "outgoing_edges": [
+          "54",
+          "54"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_13_0",
+        ":82_13_1",
+        ":82_16_0",
+        ":82_3_0"
+      ],
+      "movements": [
+        "E_L",
+        "N_S"
+      ],
+      "zone_id": "cz_004"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing",
+        "merge"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 52.21,
+            "distance_from_stop_line_b_m": 45.63,
+            "incoming_lanes_a": [
+              "-66_2"
+            ],
+            "incoming_lanes_b": [
+              "-54_3"
+            ],
+            "lane_a": ":82_1_1",
+            "lane_b": ":82_7_0",
+            "x": 581.02,
+            "y": 318.1
+          }
+        ],
+        "incoming_lanes_a": [
+          "-66_1",
+          "-66_2"
+        ],
+        "incoming_lanes_b": [
+          "-54_3"
+        ],
+        "internal_lanes_a": [
+          ":82_1_0",
+          ":82_1_1"
+        ],
+        "internal_lanes_b": [
+          ":82_7_0"
+        ],
+        "merge_points": [
+          {
+            "distance_from_stop_line_a_m": 52.21,
+            "distance_from_stop_line_b_m": 45.63,
+            "incoming_lanes_a": [
+              "-66_2"
+            ],
+            "incoming_lanes_b": [
+              "-54_3"
+            ],
+            "outgoing_lane": "23_1"
+          }
+        ],
+        "outgoing_edges": [
+          "23",
+          "23"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_1_0",
+        ":82_1_1",
+        ":82_7_0"
+      ],
+      "movements": [
+        "E_S",
+        "S_L"
+      ],
+      "zone_id": "cz_005"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 18.789,
+            "distance_from_stop_line_b_m": 33.808,
+            "incoming_lanes_a": [
+              "-66_1"
+            ],
+            "incoming_lanes_b": [
+              "-54_1"
+            ],
+            "lane_a": ":82_1_0",
+            "lane_b": ":82_5_0",
+            "x": 614.434,
+            "y": 321.491
+          },
+          {
+            "distance_from_stop_line_a_m": 22.419,
+            "distance_from_stop_line_b_m": 33.832,
+            "incoming_lanes_a": [
+              "-66_1"
+            ],
+            "incoming_lanes_b": [
+              "-54_2"
+            ],
+            "lane_a": ":82_1_0",
+            "lane_b": ":82_5_1",
+            "x": 610.806,
+            "y": 321.503
+          },
+          {
+            "distance_from_stop_line_a_m": 18.84,
+            "distance_from_stop_line_b_m": 30.163,
+            "incoming_lanes_a": [
+              "-66_2"
+            ],
+            "incoming_lanes_b": [
+              "-54_1"
+            ],
+            "lane_a": ":82_1_1",
+            "lane_b": ":82_5_0",
+            "x": 614.396,
+            "y": 317.844
+          },
+          {
+            "distance_from_stop_line_a_m": 22.454,
+            "distance_from_stop_line_b_m": 30.199,
+            "incoming_lanes_a": [
+              "-66_2"
+            ],
+            "incoming_lanes_b": [
+              "-54_2"
+            ],
+            "lane_a": ":82_1_1",
+            "lane_b": ":82_5_1",
+            "x": 610.781,
+            "y": 317.872
+          }
+        ],
+        "incoming_lanes_a": [
+          "-66_1",
+          "-66_2"
+        ],
+        "incoming_lanes_b": [
+          "-54_1",
+          "-54_2"
+        ],
+        "internal_lanes_a": [
+          ":82_1_0",
+          ":82_1_1"
+        ],
+        "internal_lanes_b": [
+          ":82_5_0",
+          ":82_5_1"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "23",
+          "30"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_1_0",
+        ":82_1_1",
+        ":82_5_0",
+        ":82_5_1"
+      ],
+      "movements": [
+        "E_S",
+        "S_S"
+      ],
+      "zone_id": "cz_006"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 29.118,
+            "distance_from_stop_line_b_m": 24.766,
+            "incoming_lanes_a": [
+              "-66_1"
+            ],
+            "incoming_lanes_b": [
+              "-23_3"
+            ],
+            "lane_a": ":82_1_0",
+            "lane_b": ":82_17_0",
+            "x": 604.108,
+            "y": 321.525
+          },
+          {
+            "distance_from_stop_line_a_m": 35.063,
+            "distance_from_stop_line_b_m": 17.749,
+            "incoming_lanes_a": [
+              "-66_2"
+            ],
+            "incoming_lanes_b": [
+              "-23_3"
+            ],
+            "lane_a": ":82_1_1",
+            "lane_b": ":82_17_0",
+            "x": 598.17,
+            "y": 317.969
+          }
+        ],
+        "incoming_lanes_a": [
+          "-66_1",
+          "-66_2"
+        ],
+        "incoming_lanes_b": [
+          "-23_3"
+        ],
+        "internal_lanes_a": [
+          ":82_1_0",
+          ":82_1_1"
+        ],
+        "internal_lanes_b": [
+          ":82_11_0",
+          ":82_17_0"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "23",
+          "30"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_11_0",
+        ":82_17_0",
+        ":82_1_0",
+        ":82_1_1"
+      ],
+      "movements": [
+        "E_S",
+        "W_L"
+      ],
+      "zone_id": "cz_007"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 21.297,
+            "distance_from_stop_line_b_m": 19.435,
+            "incoming_lanes_a": [
+              "-66_1"
+            ],
+            "incoming_lanes_b": [
+              "-30_3"
+            ],
+            "lane_a": ":82_1_0",
+            "lane_b": ":82_15_0",
+            "x": 611.927,
+            "y": 321.499
+          },
+          {
+            "distance_from_stop_line_a_m": 19.371,
+            "distance_from_stop_line_b_m": 23.568,
+            "incoming_lanes_a": [
+              "-66_2"
+            ],
+            "incoming_lanes_b": [
+              "-30_3"
+            ],
+            "lane_a": ":82_1_1",
+            "lane_b": ":82_15_0",
+            "x": 613.865,
+            "y": 317.848
+          }
+        ],
+        "incoming_lanes_a": [
+          "-66_1",
+          "-66_2"
+        ],
+        "incoming_lanes_b": [
+          "-30_3"
+        ],
+        "internal_lanes_a": [
+          ":82_1_0",
+          ":82_1_1"
+        ],
+        "internal_lanes_b": [
+          ":82_15_0"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "23",
+          "66"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_15_0",
+        ":82_1_0",
+        ":82_1_1"
+      ],
+      "movements": [
+        "E_S",
+        "N_L"
+      ],
+      "zone_id": "cz_008"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 33.208,
+            "distance_from_stop_line_b_m": 18.492,
+            "incoming_lanes_a": [
+              "-66_1"
+            ],
+            "incoming_lanes_b": [
+              "-30_1"
+            ],
+            "lane_a": ":82_1_0",
+            "lane_b": ":82_13_0",
+            "x": 600.018,
+            "y": 321.538
+          },
+          {
+            "distance_from_stop_line_a_m": 29.627,
+            "distance_from_stop_line_b_m": 18.516,
+            "incoming_lanes_a": [
+              "-66_1"
+            ],
+            "incoming_lanes_b": [
+              "-30_2"
+            ],
+            "lane_a": ":82_1_0",
+            "lane_b": ":82_13_1",
+            "x": 603.599,
+            "y": 321.526
+          },
+          {
+            "distance_from_stop_line_a_m": 33.257,
+            "distance_from_stop_line_b_m": 22.078,
+            "incoming_lanes_a": [
+              "-66_2"
+            ],
+            "incoming_lanes_b": [
+              "-30_1"
+            ],
+            "lane_a": ":82_1_1",
+            "lane_b": ":82_13_0",
+            "x": 599.977,
+            "y": 317.955
+          },
+          {
+            "distance_from_stop_line_a_m": 29.661,
+            "distance_from_stop_line_b_m": 22.114,
+            "incoming_lanes_a": [
+              "-66_2"
+            ],
+            "incoming_lanes_b": [
+              "-30_2"
+            ],
+            "lane_a": ":82_1_1",
+            "lane_b": ":82_13_1",
+            "x": 603.574,
+            "y": 317.927
+          }
+        ],
+        "incoming_lanes_a": [
+          "-66_1",
+          "-66_2"
+        ],
+        "incoming_lanes_b": [
+          "-30_1",
+          "-30_2"
+        ],
+        "internal_lanes_a": [
+          ":82_1_0",
+          ":82_1_1"
+        ],
+        "internal_lanes_b": [
+          ":82_13_0",
+          ":82_13_1"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "23",
+          "54"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_13_0",
+        ":82_13_1",
+        ":82_1_0",
+        ":82_1_1"
+      ],
+      "movements": [
+        "E_S",
+        "N_S"
+      ],
+      "zone_id": "cz_009"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing",
+        "merge"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 52.21,
+            "distance_from_stop_line_b_m": 27.59,
+            "incoming_lanes_a": [
+              "-66_1"
+            ],
+            "incoming_lanes_b": [
+              "-30_0"
+            ],
+            "lane_a": ":82_1_0",
+            "lane_b": ":82_12_0",
+            "x": 581.02,
+            "y": 321.6
+          }
+        ],
+        "incoming_lanes_a": [
+          "-66_1",
+          "-66_2"
+        ],
+        "incoming_lanes_b": [
+          "-30_0"
+        ],
+        "internal_lanes_a": [
+          ":82_1_0",
+          ":82_1_1"
+        ],
+        "internal_lanes_b": [
+          ":82_12_0"
+        ],
+        "merge_points": [
+          {
+            "distance_from_stop_line_a_m": 52.21,
+            "distance_from_stop_line_b_m": 27.59,
+            "incoming_lanes_a": [
+              "-66_1"
+            ],
+            "incoming_lanes_b": [
+              "-30_0"
+            ],
+            "outgoing_lane": "23_0"
+          }
+        ],
+        "outgoing_edges": [
+          "23",
+          "23"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_12_0",
+        ":82_1_0",
+        ":82_1_1"
+      ],
+      "movements": [
+        "E_S",
+        "N_R"
+      ],
+      "zone_id": "cz_010"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing",
+        "merge"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 27.39,
+            "distance_from_stop_line_b_m": 52.46,
+            "incoming_lanes_a": [
+              "-66_0"
+            ],
+            "incoming_lanes_b": [
+              "-54_1"
+            ],
+            "lane_a": ":82_0_0",
+            "lane_b": ":82_5_0",
+            "x": 614.63,
+            "y": 340.15
+          }
+        ],
+        "incoming_lanes_a": [
+          "-66_0"
+        ],
+        "incoming_lanes_b": [
+          "-54_1",
+          "-54_2"
+        ],
+        "internal_lanes_a": [
+          ":82_0_0"
+        ],
+        "internal_lanes_b": [
+          ":82_5_0",
+          ":82_5_1"
+        ],
+        "merge_points": [
+          {
+            "distance_from_stop_line_a_m": 27.39,
+            "distance_from_stop_line_b_m": 52.46,
+            "incoming_lanes_a": [
+              "-66_0"
+            ],
+            "incoming_lanes_b": [
+              "-54_1"
+            ],
+            "outgoing_lane": "30_0"
+          }
+        ],
+        "outgoing_edges": [
+          "30",
+          "30"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_0_0",
+        ":82_5_0",
+        ":82_5_1"
+      ],
+      "movements": [
+        "E_R",
+        "S_S"
+      ],
+      "zone_id": "cz_011"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 33.287,
+            "distance_from_stop_line_b_m": 12.151,
+            "incoming_lanes_a": [
+              "-54_3"
+            ],
+            "incoming_lanes_b": [
+              "-23_3"
+            ],
+            "lane_a": ":82_7_0",
+            "lane_b": ":82_17_0",
+            "x": 593.078,
+            "y": 315.783
+          }
+        ],
+        "incoming_lanes_a": [
+          "-54_3"
+        ],
+        "incoming_lanes_b": [
+          "-23_3"
+        ],
+        "internal_lanes_a": [
+          ":82_7_0"
+        ],
+        "internal_lanes_b": [
+          ":82_11_0",
+          ":82_17_0"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "23",
+          "30"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_11_0",
+        ":82_17_0",
+        ":82_7_0"
+      ],
+      "movements": [
+        "S_L",
+        "W_L"
+      ],
+      "zone_id": "cz_012"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 20.023,
+            "distance_from_stop_line_b_m": 21.46,
+            "incoming_lanes_a": [
+              "-54_3"
+            ],
+            "incoming_lanes_b": [
+              "-23_1"
+            ],
+            "lane_a": ":82_7_0",
+            "lane_b": ":82_9_0",
+            "x": 602.484,
+            "y": 306.904
+          },
+          {
+            "distance_from_stop_line_a_m": 24.068,
+            "distance_from_stop_line_b_m": 19.62,
+            "incoming_lanes_a": [
+              "-54_3"
+            ],
+            "incoming_lanes_b": [
+              "-23_2"
+            ],
+            "lane_a": ":82_7_0",
+            "lane_b": ":82_9_1",
+            "x": 600.636,
+            "y": 310.502
+          }
+        ],
+        "incoming_lanes_a": [
+          "-54_3"
+        ],
+        "incoming_lanes_b": [
+          "-23_1",
+          "-23_2"
+        ],
+        "internal_lanes_a": [
+          ":82_7_0"
+        ],
+        "internal_lanes_b": [
+          ":82_9_0",
+          ":82_9_1"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "23",
+          "66"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_7_0",
+        ":82_9_0",
+        ":82_9_1"
+      ],
+      "movements": [
+        "S_L",
+        "W_S"
+      ],
+      "zone_id": "cz_013"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 24.97,
+            "distance_from_stop_line_b_m": 29.018,
+            "incoming_lanes_a": [
+              "-54_3"
+            ],
+            "incoming_lanes_b": [
+              "-30_1"
+            ],
+            "lane_a": ":82_7_0",
+            "lane_b": ":82_13_0",
+            "x": 599.897,
+            "y": 311.019
+          },
+          {
+            "distance_from_stop_line_a_m": 17.835,
+            "distance_from_stop_line_b_m": 35.08,
+            "incoming_lanes_a": [
+              "-54_3"
+            ],
+            "incoming_lanes_b": [
+              "-30_2"
+            ],
+            "lane_a": ":82_7_0",
+            "lane_b": ":82_13_1",
+            "x": 603.482,
+            "y": 304.956
+          }
+        ],
+        "incoming_lanes_a": [
+          "-54_3"
+        ],
+        "incoming_lanes_b": [
+          "-30_1",
+          "-30_2"
+        ],
+        "internal_lanes_a": [
+          ":82_7_0"
+        ],
+        "internal_lanes_b": [
+          ":82_13_0",
+          ":82_13_1"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "23",
+          "54"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_13_0",
+        ":82_13_1",
+        ":82_7_0"
+      ],
+      "movements": [
+        "S_L",
+        "N_S"
+      ],
+      "zone_id": "cz_014"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing",
+        "merge"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 52.46,
+            "distance_from_stop_line_b_m": 45.07,
+            "incoming_lanes_a": [
+              "-54_2"
+            ],
+            "incoming_lanes_b": [
+              "-23_3"
+            ],
+            "lane_a": ":82_5_1",
+            "lane_b": ":82_17_0",
+            "x": 610.93,
+            "y": 340.12
+          }
+        ],
+        "incoming_lanes_a": [
+          "-54_1",
+          "-54_2"
+        ],
+        "incoming_lanes_b": [
+          "-23_3"
+        ],
+        "internal_lanes_a": [
+          ":82_5_0",
+          ":82_5_1"
+        ],
+        "internal_lanes_b": [
+          ":82_11_0",
+          ":82_17_0"
+        ],
+        "merge_points": [
+          {
+            "distance_from_stop_line_a_m": 52.46,
+            "distance_from_stop_line_b_m": 45.07,
+            "incoming_lanes_a": [
+              "-54_2"
+            ],
+            "incoming_lanes_b": [
+              "-23_3"
+            ],
+            "outgoing_lane": "30_1"
+          }
+        ],
+        "outgoing_edges": [
+          "30",
+          "30"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_11_0",
+        ":82_17_0",
+        ":82_5_0",
+        ":82_5_1"
+      ],
+      "movements": [
+        "S_S",
+        "W_L"
+      ],
+      "zone_id": "cz_015"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 19.217,
+            "distance_from_stop_line_b_m": 33.255,
+            "incoming_lanes_a": [
+              "-54_1"
+            ],
+            "incoming_lanes_b": [
+              "-23_1"
+            ],
+            "lane_a": ":82_5_0",
+            "lane_b": ":82_9_0",
+            "x": 614.281,
+            "y": 306.895
+          },
+          {
+            "distance_from_stop_line_a_m": 22.819,
+            "distance_from_stop_line_b_m": 33.306,
+            "incoming_lanes_a": [
+              "-54_1"
+            ],
+            "incoming_lanes_b": [
+              "-23_2"
+            ],
+            "lane_a": ":82_5_0",
+            "lane_b": ":82_9_1",
+            "x": 614.319,
+            "y": 310.497
+          },
+          {
+            "distance_from_stop_line_a_m": 19.218,
+            "distance_from_stop_line_b_m": 29.683,
+            "incoming_lanes_a": [
+              "-54_2"
+            ],
+            "incoming_lanes_b": [
+              "-23_1"
+            ],
+            "lane_a": ":82_5_1",
+            "lane_b": ":82_9_0",
+            "x": 610.708,
+            "y": 306.897
+          },
+          {
+            "distance_from_stop_line_a_m": 22.822,
+            "distance_from_stop_line_b_m": 29.718,
+            "incoming_lanes_a": [
+              "-54_2"
+            ],
+            "incoming_lanes_b": [
+              "-23_2"
+            ],
+            "lane_a": ":82_5_1",
+            "lane_b": ":82_9_1",
+            "x": 610.732,
+            "y": 310.499
+          }
+        ],
+        "incoming_lanes_a": [
+          "-54_1",
+          "-54_2"
+        ],
+        "incoming_lanes_b": [
+          "-23_1",
+          "-23_2"
+        ],
+        "internal_lanes_a": [
+          ":82_5_0",
+          ":82_5_1"
+        ],
+        "internal_lanes_b": [
+          ":82_9_0",
+          ":82_9_1"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "30",
+          "66"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_5_0",
+        ":82_5_1",
+        ":82_9_0",
+        ":82_9_1"
+      ],
+      "movements": [
+        "S_S",
+        "W_S"
+      ],
+      "zone_id": "cz_016"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 29.789,
+            "distance_from_stop_line_b_m": 24.221,
+            "incoming_lanes_a": [
+              "-54_1"
+            ],
+            "incoming_lanes_b": [
+              "-30_3"
+            ],
+            "lane_a": ":82_5_0",
+            "lane_b": ":82_15_0",
+            "x": 614.392,
+            "y": 317.471
+          },
+          {
+            "distance_from_stop_line_a_m": 35.917,
+            "distance_from_stop_line_b_m": 17.072,
+            "incoming_lanes_a": [
+              "-54_2"
+            ],
+            "incoming_lanes_b": [
+              "-30_3"
+            ],
+            "lane_a": ":82_5_1",
+            "lane_b": ":82_15_0",
+            "x": 610.82,
+            "y": 323.586
+          }
+        ],
+        "incoming_lanes_a": [
+          "-54_1",
+          "-54_2"
+        ],
+        "incoming_lanes_b": [
+          "-30_3"
+        ],
+        "internal_lanes_a": [
+          ":82_5_0",
+          ":82_5_1"
+        ],
+        "internal_lanes_b": [
+          ":82_15_0"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "30",
+          "66"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_15_0",
+        ":82_5_0",
+        ":82_5_1"
+      ],
+      "movements": [
+        "S_S",
+        "N_L"
+      ],
+      "zone_id": "cz_017"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing",
+        "merge"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 28.18,
+            "distance_from_stop_line_b_m": 52.27,
+            "incoming_lanes_a": [
+              "-54_0"
+            ],
+            "incoming_lanes_b": [
+              "-23_1"
+            ],
+            "lane_a": ":82_4_0",
+            "lane_b": ":82_9_0",
+            "x": 633.3,
+            "y": 306.88
+          }
+        ],
+        "incoming_lanes_a": [
+          "-54_0"
+        ],
+        "incoming_lanes_b": [
+          "-23_1",
+          "-23_2"
+        ],
+        "internal_lanes_a": [
+          ":82_4_0"
+        ],
+        "internal_lanes_b": [
+          ":82_9_0",
+          ":82_9_1"
+        ],
+        "merge_points": [
+          {
+            "distance_from_stop_line_a_m": 28.18,
+            "distance_from_stop_line_b_m": 52.27,
+            "incoming_lanes_a": [
+              "-54_0"
+            ],
+            "incoming_lanes_b": [
+              "-23_1"
+            ],
+            "outgoing_lane": "66_0"
+          }
+        ],
+        "outgoing_edges": [
+          "66",
+          "66"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_4_0",
+        ":82_9_0",
+        ":82_9_1"
+      ],
+      "movements": [
+        "S_R",
+        "W_S"
+      ],
+      "zone_id": "cz_018"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 33.019,
+            "distance_from_stop_line_b_m": 11.867,
+            "incoming_lanes_a": [
+              "-23_3"
+            ],
+            "incoming_lanes_b": [
+              "-30_3"
+            ],
+            "lane_a": ":82_17_0",
+            "lane_b": ":82_15_0",
+            "x": 608.796,
+            "y": 328.318
+          }
+        ],
+        "incoming_lanes_a": [
+          "-23_3"
+        ],
+        "incoming_lanes_b": [
+          "-30_3"
+        ],
+        "internal_lanes_a": [
+          ":82_11_0",
+          ":82_17_0"
+        ],
+        "internal_lanes_b": [
+          ":82_15_0"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "30",
+          "66"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_11_0",
+        ":82_15_0",
+        ":82_17_0"
+      ],
+      "movements": [
+        "W_L",
+        "N_L"
+      ],
+      "zone_id": "cz_019"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 19.794,
+            "distance_from_stop_line_b_m": 21.126,
+            "incoming_lanes_a": [
+              "-23_3"
+            ],
+            "incoming_lanes_b": [
+              "-30_1"
+            ],
+            "lane_a": ":82_17_0",
+            "lane_b": ":82_13_0",
+            "x": 599.988,
+            "y": 318.906
+          },
+          {
+            "distance_from_stop_line_a_m": 23.861,
+            "distance_from_stop_line_b_m": 19.263,
+            "incoming_lanes_a": [
+              "-23_3"
+            ],
+            "incoming_lanes_b": [
+              "-30_2"
+            ],
+            "lane_a": ":82_17_0",
+            "lane_b": ":82_13_1",
+            "x": 603.594,
+            "y": 320.78
+          }
+        ],
+        "incoming_lanes_a": [
+          "-23_3"
+        ],
+        "incoming_lanes_b": [
+          "-30_1",
+          "-30_2"
+        ],
+        "internal_lanes_a": [
+          ":82_11_0",
+          ":82_17_0"
+        ],
+        "internal_lanes_b": [
+          ":82_13_0",
+          ":82_13_1"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "30",
+          "54"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_11_0",
+        ":82_13_0",
+        ":82_13_1",
+        ":82_17_0"
+      ],
+      "movements": [
+        "W_L",
+        "N_S"
+      ],
+      "zone_id": "cz_020"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing",
+        "merge"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 52.27,
+            "distance_from_stop_line_b_m": 44.85,
+            "incoming_lanes_a": [
+              "-23_2"
+            ],
+            "incoming_lanes_b": [
+              "-30_3"
+            ],
+            "lane_a": ":82_9_1",
+            "lane_b": ":82_15_0",
+            "x": 633.28,
+            "y": 310.49
+          }
+        ],
+        "incoming_lanes_a": [
+          "-23_1",
+          "-23_2"
+        ],
+        "incoming_lanes_b": [
+          "-30_3"
+        ],
+        "internal_lanes_a": [
+          ":82_9_0",
+          ":82_9_1"
+        ],
+        "internal_lanes_b": [
+          ":82_15_0"
+        ],
+        "merge_points": [
+          {
+            "distance_from_stop_line_a_m": 52.27,
+            "distance_from_stop_line_b_m": 44.85,
+            "incoming_lanes_a": [
+              "-23_2"
+            ],
+            "incoming_lanes_b": [
+              "-30_3"
+            ],
+            "outgoing_lane": "66_1"
+          }
+        ],
+        "outgoing_edges": [
+          "66",
+          "66"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_15_0",
+        ":82_9_0",
+        ":82_9_1"
+      ],
+      "movements": [
+        "W_S",
+        "N_L"
+      ],
+      "zone_id": "cz_021"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 18.826,
+            "distance_from_stop_line_b_m": 33.133,
+            "incoming_lanes_a": [
+              "-23_1"
+            ],
+            "incoming_lanes_b": [
+              "-30_1"
+            ],
+            "lane_a": ":82_9_0",
+            "lane_b": ":82_13_0",
+            "x": 599.85,
+            "y": 306.906
+          },
+          {
+            "distance_from_stop_line_a_m": 22.471,
+            "distance_from_stop_line_b_m": 33.135,
+            "incoming_lanes_a": [
+              "-23_1"
+            ],
+            "incoming_lanes_b": [
+              "-30_2"
+            ],
+            "lane_a": ":82_9_0",
+            "lane_b": ":82_13_1",
+            "x": 603.496,
+            "y": 306.903
+          },
+          {
+            "distance_from_stop_line_a_m": 18.875,
+            "distance_from_stop_line_b_m": 29.534,
+            "incoming_lanes_a": [
+              "-23_2"
+            ],
+            "incoming_lanes_b": [
+              "-30_1"
+            ],
+            "lane_a": ":82_9_1",
+            "lane_b": ":82_13_0",
+            "x": 599.891,
+            "y": 310.503
+          },
+          {
+            "distance_from_stop_line_a_m": 22.505,
+            "distance_from_stop_line_b_m": 29.537,
+            "incoming_lanes_a": [
+              "-23_2"
+            ],
+            "incoming_lanes_b": [
+              "-30_2"
+            ],
+            "lane_a": ":82_9_1",
+            "lane_b": ":82_13_1",
+            "x": 603.521,
+            "y": 310.501
+          }
+        ],
+        "incoming_lanes_a": [
+          "-23_1",
+          "-23_2"
+        ],
+        "incoming_lanes_b": [
+          "-30_1",
+          "-30_2"
+        ],
+        "internal_lanes_a": [
+          ":82_9_0",
+          ":82_9_1"
+        ],
+        "internal_lanes_b": [
+          ":82_13_0",
+          ":82_13_1"
+        ],
+        "merge_points": [],
+        "outgoing_edges": [
+          "66",
+          "54"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_13_0",
+        ":82_13_1",
+        ":82_9_0",
+        ":82_9_1"
+      ],
+      "movements": [
+        "W_S",
+        "N_S"
+      ],
+      "zone_id": "cz_022"
+    },
+    {
+      "conflict_types": [
+        "trajectory_crossing",
+        "merge"
+      ],
+      "geometry_evidence": {
+        "crossing_points": [
+          {
+            "distance_from_stop_line_a_m": 27.71,
+            "distance_from_stop_line_b_m": 52.31,
+            "incoming_lanes_a": [
+              "-23_0"
+            ],
+            "incoming_lanes_b": [
+              "-30_1"
+            ],
+            "lane_a": ":82_8_0",
+            "lane_b": ":82_13_0",
+            "x": 599.63,
+            "y": 287.74
+          }
+        ],
+        "incoming_lanes_a": [
+          "-23_0"
+        ],
+        "incoming_lanes_b": [
+          "-30_1",
+          "-30_2"
+        ],
+        "internal_lanes_a": [
+          ":82_8_0"
+        ],
+        "internal_lanes_b": [
+          ":82_13_0",
+          ":82_13_1"
+        ],
+        "merge_points": [
+          {
+            "distance_from_stop_line_a_m": 27.71,
+            "distance_from_stop_line_b_m": 52.31,
+            "incoming_lanes_a": [
+              "-23_0"
+            ],
+            "incoming_lanes_b": [
+              "-30_1"
+            ],
+            "outgoing_lane": "54_0"
+          }
+        ],
+        "outgoing_edges": [
+          "54",
+          "54"
+        ],
+        "shared_internal_lanes": []
+      },
+      "internal_lanes": [
+        ":82_13_0",
+        ":82_13_1",
+        ":82_8_0"
+      ],
+      "movements": [
+        "W_R",
+        "N_S"
+      ],
+      "zone_id": "cz_023"
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "junction": {
+    "connecting_roads": [
+      "115",
+      "116",
+      "117",
+      "118",
+      "119",
+      "120",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "126",
+      "127",
+      "128",
+      "129",
+      "130",
+      "131",
+      "132",
+      "133",
+      "134"
+    ],
+    "connection_count": 20,
+    "connections": [
+      {
+        "connecting_road": "115",
+        "contact_point": "start",
+        "id": "0",
+        "incoming_road": "36",
+        "lane_links": [
+          {
+            "from": "-3",
+            "to": "-1"
+          }
+        ],
+        "outgoing_road": "58"
+      },
+      {
+        "connecting_road": "116",
+        "contact_point": "end",
+        "id": "1",
+        "incoming_road": "58",
+        "lane_links": [
+          {
+            "from": "1",
+            "to": "1"
+          }
+        ],
+        "outgoing_road": "36"
+      },
+      {
+        "connecting_road": "117",
+        "contact_point": "end",
+        "id": "2",
+        "incoming_road": "34",
+        "lane_links": [
+          {
+            "from": "1",
+            "to": "1"
+          }
+        ],
+        "outgoing_road": "36"
+      },
+      {
+        "connecting_road": "118",
+        "contact_point": "start",
+        "id": "3",
+        "incoming_road": "36",
+        "lane_links": [
+          {
+            "from": "-2",
+            "to": "-1"
+          }
+        ],
+        "outgoing_road": "34"
+      },
+      {
+        "connecting_road": "119",
+        "contact_point": "end",
+        "id": "4",
+        "incoming_road": "34",
+        "lane_links": [
+          {
+            "from": "3",
+            "to": "1"
+          }
+        ],
+        "outgoing_road": "36"
+      },
+      {
+        "connecting_road": "120",
+        "contact_point": "start",
+        "id": "5",
+        "incoming_road": "36",
+        "lane_links": [
+          {
+            "from": "-3",
+            "to": "-1"
+          }
+        ],
+        "outgoing_road": "34"
+      },
+      {
+        "connecting_road": "121",
+        "contact_point": "start",
+        "id": "6",
+        "incoming_road": "36",
+        "lane_links": [
+          {
+            "from": "-1",
+            "to": "-1"
+          }
+        ],
+        "outgoing_road": "34"
+      },
+      {
+        "connecting_road": "122",
+        "contact_point": "end",
+        "id": "7",
+        "incoming_road": "34",
+        "lane_links": [
+          {
+            "from": "2",
+            "to": "1"
+          }
+        ],
+        "outgoing_road": "36"
+      },
+      {
+        "connecting_road": "123",
+        "contact_point": "start",
+        "id": "8",
+        "incoming_road": "36",
+        "lane_links": [
+          {
+            "from": "-1",
+            "to": "-1"
+          }
+        ],
+        "outgoing_road": "15"
+      },
+      {
+        "connecting_road": "124",
+        "contact_point": "start",
+        "id": "9",
+        "incoming_road": "15",
+        "lane_links": [
+          {
+            "from": "-3",
+            "to": "-1"
+          }
+        ],
+        "outgoing_road": "36"
+      },
+      {
+        "connecting_road": "125",
+        "contact_point": "end",
+        "id": "10",
+        "incoming_road": "58",
+        "lane_links": [
+          {
+            "from": "3",
+            "to": "-1"
+          }
+        ],
+        "outgoing_road": "34"
+      },
+      {
+        "connecting_road": "126",
+        "contact_point": "end",
+        "id": "11",
+        "incoming_road": "34",
+        "lane_links": [
+          {
+            "from": "1",
+            "to": "1"
+          }
+        ],
+        "outgoing_road": "58"
+      },
+      {
+        "connecting_road": "127",
+        "contact_point": "end",
+        "id": "12",
+        "incoming_road": "58",
+        "lane_links": [
+          {
+            "from": "3",
+            "to": "1"
+          }
+        ],
+        "outgoing_road": "15"
+      },
+      {
+        "connecting_road": "128",
+        "contact_point": "start",
+        "id": "13",
+        "incoming_road": "15",
+        "lane_links": [
+          {
+            "from": "-3",
+            "to": "-1"
+          }
+        ],
+        "outgoing_road": "58"
+      },
+      {
+        "connecting_road": "129",
+        "contact_point": "end",
+        "id": "14",
+        "incoming_road": "58",
+        "lane_links": [
+          {
+            "from": "1",
+            "to": "1"
+          }
+        ],
+        "outgoing_road": "15"
+      },
+      {
+        "connecting_road": "130",
+        "contact_point": "end",
+        "id": "15",
+        "incoming_road": "58",
+        "lane_links": [
+          {
+            "from": "2",
+            "to": "1"
+          }
+        ],
+        "outgoing_road": "15"
+      },
+      {
+        "connecting_road": "131",
+        "contact_point": "start",
+        "id": "16",
+        "incoming_road": "15",
+        "lane_links": [
+          {
+            "from": "-1",
+            "to": "-1"
+          }
+        ],
+        "outgoing_road": "58"
+      },
+      {
+        "connecting_road": "132",
+        "contact_point": "start",
+        "id": "17",
+        "incoming_road": "15",
+        "lane_links": [
+          {
+            "from": "-2",
+            "to": "-1"
+          }
+        ],
+        "outgoing_road": "58"
+      },
+      {
+        "connecting_road": "133",
+        "contact_point": "start",
+        "id": "18",
+        "incoming_road": "15",
+        "lane_links": [
+          {
+            "from": "-1",
+            "to": "-1"
+          }
+        ],
+        "outgoing_road": "34"
+      },
+      {
+        "connecting_road": "134",
+        "contact_point": "end",
+        "id": "19",
+        "incoming_road": "34",
+        "lane_links": [
+          {
+            "from": "3",
+            "to": "-1"
+          }
+        ],
+        "outgoing_road": "15"
+      }
+    ],
+    "id": "114",
+    "incoming_roads": [
+      "15",
+      "34",
+      "36",
+      "58"
+    ],
+    "lane_link_count": 20,
+    "name": "junction284",
+    "outgoing_roads": [
+      "15",
+      "34",
+      "36",
+      "58"
+    ]
+  },
+  "movement_evidence": {
+    "N_R": {
+      "connection_count": 1,
+      "connections": [
+        {
+          "connecting_road": "125",
+          "contact_point": "end",
+          "id": "10",
+          "incoming_road": "58",
+          "lane_links": [
+            {
+              "from": "3",
+              "to": "-1"
+            }
+          ],
+          "outgoing_road": "34"
+        }
+      ],
+      "incoming_road": "58",
+      "lane_link_count": 1,
+      "outgoing_road": "34"
+    },
+    "W_R": {
+      "connection_count": 1,
+      "connections": [
+        {
+          "connecting_road": "134",
+          "contact_point": "end",
+          "id": "19",
+          "incoming_road": "34",
+          "lane_links": [
+            {
+              "from": "3",
+              "to": "-1"
+            }
+          ],
+          "outgoing_road": "15"
+        }
+      ],
+      "incoming_road": "34",
+      "lane_link_count": 1,
+      "outgoing_road": "15"
+    }
+  }
+}

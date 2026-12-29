@@ -1,0 +1,62 @@
+{
+  "candidates": [
+    {
+      "path": "stage12_evidence/models/random_pressure_candidates/candidate_0.json",
+      "sha256": "384690f33b10aae43307ff807fde4d188491687e0e595d5feba52e7a56d26d45"
+    },
+    {
+      "path": "stage12_evidence/models/random_pressure_candidates/candidate_1.json",
+      "sha256": "c4829028006fc923e0ee9daef5c056330c67ca45ee6df0eb7c2ea3bee0a9a199"
+    },
+    {
+      "path": "stage12_evidence/models/random_pressure_candidates/candidate_2.json",
+      "sha256": "98b350d0234c15902ee5645c0cb046b3233203f3da833e9a95b2c5019b782680"
+    },
+    {
+      "path": "stage12_evidence/models/random_pressure_candidates/candidate_3.json",
+      "sha256": "b148806ebde53c56860f0862741684be18018e61c0395c5c53b80158be69f9d0"
+    },
+    {
+      "path": "stage12_evidence/models/random_pressure_candidates/candidate_4.json",
+      "sha256": "bdbd7f5b425469641bc87f964b206d66d7b40283adf9776d1b651a06e63a8ee7"
+    },
+    {
+      "path": "stage12_evidence/models/random_pressure_candidates/candidate_5.json",
+      "sha256": "cc4701801af33407f3914bc464206b7583650e1046fc40f5c78182f5678fd24e"
+    }
+  ],
+  "development_seeds": [
+    2201,
+    2202,
+    2203,
+    2204,
+    2205,
+    2206,
+    2207,
+    2208,
+    2209,
+    2210,
+    2211,
+    2212
+  ],
+  "official_evaluation_seeds_excluded": [
+    42,
+    73
+  ],
+  "audit_seeds_excluded": [
+    3101,
+    3102,
+    3103,
+    3104,
+    3105,
+    3106,
+    3107,
+    3108,
+    3109,
+    3110,
+    3111,
+    3112
+  ],
+  "round": 3,
+  "feedback_source_sha256": "8c767713033172f22724d532d1f2669a37b2e403c321e1855f1bb2f933d06fc3"
+}

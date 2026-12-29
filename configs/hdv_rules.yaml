@@ -1,0 +1,27 @@
+junction_id: "82"
+approach_detection_distance: 80.0
+stop_line_buffer: 2.0
+minimum_time_gap: 2.5
+downstream_min_space: 8.0
+stopped_speed_threshold: 0.1
+leader_follow_gap: 8.0
+leader_follow_time_gap: 1.5
+priority_dimensions:
+  - inside_conflict_zone
+  - leader_constraint
+  - downstream_available
+  - occupied_conflict_zone
+  - arrival_sequence
+  - movement_priority
+movement_priority:
+  S: 3
+  R: 2
+  L: 1
+approach_priority:
+  E: 1
+  S: 1
+  W: 1
+  N: 1
+unconfirmed_assumptions:
+  - "Unsignalized equal-priority approaches use arrival_sequence as the first tie-breaker."
+  - "Movement priority defaults to straight > right > left when arrival sequence is not decisive."

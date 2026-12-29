@@ -1,0 +1,9 @@
+# CGC v3 + learned HDV occupancy world model r1: plan with unbounded learned entry, certify with bounded raise 1.0 s.
+courtesy_enabled: true
+plan_log: true
+merge_entry_from_observed_entry: true
+hdv_interval_log: true
+occupancy_model_path: training_assets/occupancy_wm/occ_wm_r1_frozen.npz
+occupancy_enter_quantile: 0.005
+occupancy_max_raise_s: 1.0
+occupancy_plan_max_raise_s: 1000.0

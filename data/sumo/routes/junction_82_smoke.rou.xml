@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <vType id="passenger" vClass="passenger" length="5.00" minGap="2.50" accel="2.60" decel="4.50" sigma="0.50" />
+  <route id="route_E_L" edges="-66 54" />
+  <vehicle id="veh_E_L" type="passenger" route="route_E_L" depart="0" departLane="3" departSpeed="max" />
+  <route id="route_E_S" edges="-66 23" />
+  <vehicle id="veh_E_S" type="passenger" route="route_E_S" depart="10" departLane="1" departSpeed="max" />
+  <route id="route_E_R" edges="-66 30" />
+  <vehicle id="veh_E_R" type="passenger" route="route_E_R" depart="20" departLane="0" departSpeed="max" />
+  <route id="route_S_L" edges="-54 23" />
+  <vehicle id="veh_S_L" type="passenger" route="route_S_L" depart="30" departLane="3" departSpeed="max" />
+  <route id="route_S_S" edges="-54 30" />
+  <vehicle id="veh_S_S" type="passenger" route="route_S_S" depart="40" departLane="1" departSpeed="max" />
+  <route id="route_S_R" edges="-54 66" />
+  <vehicle id="veh_S_R" type="passenger" route="route_S_R" depart="50" departLane="0" departSpeed="max" />
+  <route id="route_W_L" edges="-23 30" />
+  <vehicle id="veh_W_L" type="passenger" route="route_W_L" depart="60" departLane="3" departSpeed="max" />
+  <route id="route_W_S" edges="-23 66" />
+  <vehicle id="veh_W_S" type="passenger" route="route_W_S" depart="70" departLane="1" departSpeed="max" />
+  <route id="route_W_R" edges="-23 54" />
+  <vehicle id="veh_W_R" type="passenger" route="route_W_R" depart="80" departLane="0" departSpeed="max" />
+  <route id="route_N_L" edges="-30 66" />
+  <vehicle id="veh_N_L" type="passenger" route="route_N_L" depart="90" departLane="3" departSpeed="max" />
+  <route id="route_N_S" edges="-30 54" />
+  <vehicle id="veh_N_S" type="passenger" route="route_N_S" depart="100" departLane="1" departSpeed="max" />
+  <route id="route_N_R" edges="-30 23" />
+  <vehicle id="veh_N_R" type="passenger" route="route_N_R" depart="110" departLane="0" departSpeed="max" />
+</routes>

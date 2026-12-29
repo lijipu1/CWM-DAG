@@ -1,0 +1,32 @@
+{
+  "expressions": {
+    "vehicle_interference_weight": "1.877359 + 0.588595 * features[\"icv_followers\"] + 1.750645 * features[\"hdv_followers\"]",
+    "pair_split_preference": "0.789929",
+    "cooperative_priority_bonus": "0.081624",
+    "net_benefit_threshold_s": "0.413090"
+  },
+  "bounds": {
+    "vehicle_interference_weight": [
+      0.1,
+      20.0
+    ],
+    "pair_split_preference": [
+      0.0,
+      1.0
+    ],
+    "cooperative_priority_bonus": [
+      -1.0,
+      1.0
+    ],
+    "net_benefit_threshold_s": [
+      0.1,
+      1.5
+    ]
+  },
+  "origin": "Frozen random_operators generator",
+  "seed": 2201,
+  "proposal": 3,
+  "evaluated": true,
+  "selected": true,
+  "development_result_sha256": "8c767713033172f22724d532d1f2669a37b2e403c321e1855f1bb2f933d06fc3"
+}

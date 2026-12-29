@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "numeric_cross_checks": 738,
+  "matrix_pairs": 12,
+  "paired_vehicles": 2796,
+  "paired_icvs": 1453,
+  "paired_left_turn_icvs": 491,
+  "raw_tail_icvs": 51,
+  "historical_reproduction_passed": true,
+  "original_baseline_runtime_files_unchanged": 388,
+  "frozen_runtime_files_before_after_unchanged": 532,
+  "fingerprint_schema": "runtime_inputs_v2_all_configs",
+  "formal_acceptance_passed": false,
+  "script_commit_at_run": "8e4fca2d195bc36e45568882e48162b3ef08f401",
+  "control_baseline_tag": "control-geometry-baseline-20261019",
+  "source_doc_preserved": {
+    "source": "F:\\simulation_work\\更新项目报告\\5.4.6_图表与正文结构修复_修订版_20261018.docx",
+    "output": "F:\\simulation_work\\更新项目报告\\5.4.7_原始版本实验补充_修订版_20261020.docx",
+    "source_sha256": "81081f686f153b1d0b285bbd638e14e63caab6dd5bf12e0f165cc9d92773fc9f",
+    "source_section_start_block": 2115,
+    "source_section_end_exclusive": 2206,
+    "outside_section_xml_canonical_equal": true,
+    "other_original_zip_parts_byte_equal": 266,
+    "changed_original_zip_parts": [
+      "word/document.xml",
+      "word/_rels/document.xml.rels"
+    ],
+    "added_image_parts": [
+      "word/media/report547_image1.png",
+      "word/media/report547_image2.png",
+      "word/media/report547_image3.png",
+      "word/media/report547_image4.png",
+      "word/media/report547_image5.png",
+      "word/media/report547_image6.png"
+    ],
+    "new_section_tracking": "Replaced 5.4.7 as current text; original tracked revisions outside 5.4.7 preserved.",
+    "numbering": "Preserved figures 98/99, table34, algorithm7; new result figures99-1..99-4 and tables34-1..34-5."
+  },
+  "metrics_sha256": "02d17cc994460f6637e65ae2a1c6575693bf7711a3df8f59f324c9a88b9c8c9b",
+  "pdf_validation": {
+    "chapter": {
+      "page_count": 13,
+      "out_of_page_text_blocks": [],
+      "body_heading_algorithm_results_present": true,
+      "pdf_newer_than_docx": true
+    },
+    "report": {
+      "page_count": 15,
+      "out_of_page_text_blocks": [],
+      "body_heading_algorithm_results_present": true,
+      "pdf_newer_than_docx": true
+    }
+  },
+  "pdf_page_selection": {
+    "whole_report_pdf_pages": 276,
+    "section_pdf_start_page_1based": 213,
+    "section_pdf_end_page_1based": 227,
+    "selection": "Actual rendered PDF headings; final view of existing tracked revisions.",
+    "body_heading_and_algorithm_and_results_present": true,
+    "boundary_includes_next_section_heading": true
+  },
+  "environment": {
+    "passed": true,
+    "package_count": 93,
+    "reference": "environment/windows-cpu-20261019-lock.txt",
+    "scope": "Post-run exact package comparison; report dependencies were installed in outputs/report547_tool_libs only."
+  },
+  "delivery": {
+    "report": {
+      "path": "F:\\simulation_work\\更新项目报告\\5.4.7_原始版本实验补充_修订版_20261020.docx",
+      "bytes": 42615655,
+      "sha256": "fcc9f00f497c09fe889696b45a990455a7956577553595e2a2f0d0df4b879622"
+    },
+    "artifact_directory": "F:\\simulation_work\\更新项目报告\\5.4.7_图表与数据_20261020",
+    "artifact_file_count": 51,
+    "manifest_sha256": "d23f0effad7f8bf0966cad3071f4b2dafe0735c12e819cac11bd9d9557a0e730"
+  }
+}

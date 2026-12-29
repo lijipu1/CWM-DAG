@@ -1,0 +1,8 @@
+target_junction_id: "82"
+target_sumo_junction_id: "82"
+net_path: data/sumo/chongqing_full.net.xml
+xodr_path: data/raw/chongqing_inter.xodr
+geojson_path: data/raw/chongqing_inter.geojson
+movement_map_path: data/metadata/movement_map.json
+route_file: data/sumo/routes/junction_82_smoke.rou.xml
+sumocfg_file: data/sumo/junction_82_smoke.sumocfg

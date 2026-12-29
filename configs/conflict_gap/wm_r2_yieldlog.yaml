@@ -1,0 +1,10 @@
+# Frozen WM r2 candidate + yield-pair logging (no control effect).
+courtesy_enabled: true
+plan_log: true
+merge_entry_from_observed_entry: true
+hdv_interval_log: true
+yield_pair_log: true
+occupancy_model_path: training_assets/occupancy_wm/occ_wm_r2.npz
+occupancy_enter_quantile: 0.005
+occupancy_max_raise_s: 1.0
+occupancy_plan_max_raise_s: 1000.0

@@ -1,0 +1,273 @@
+{
+  "baseline_tag": "control-geometry-baseline-20261019",
+  "default_input_unchanged": {
+    "passed": true,
+    "reference": "environment/windows-geometry-validation-20261019.json",
+    "file_count": 388,
+    "changed_files": []
+  },
+  "baseline_commit": "28fdd84",
+  "promotion": false,
+  "fresh_seed_validation_performed": false,
+  "world_model_or_actor_training_performed": false,
+  "experiments": [
+    {
+      "name": "discrete",
+      "label": "位置误差反馈",
+      "project": "worktrees\\discrete-trajectory",
+      "commit": "ffd597287269751781ebd484afa0d833c16b3801",
+      "matrix": "worktrees\\discrete-trajectory\\outputs\\discrete_tracking_full",
+      "pair_count": 12,
+      "complete": true,
+      "inputs_unchanged": true,
+      "native_metrics_and_trajectory_bytes_identical": true,
+      "formal_acceptance": false,
+      "eligible_for_fresh_seed_validation": false,
+      "promotion": false,
+      "metrics": {
+        "paired_icv_count": 1453,
+        "tail_count": 77,
+        "max_wait_regression": 52.8,
+        "max_loss_regression": 56.27,
+        "mean_wait_improvement": 0.6817618719889882,
+        "mean_loss_improvement": 0.4555953200275293
+      },
+      "icv_flow": {
+        "coordination_stopped_vehicle_count": 217,
+        "coordination_stop_episodes": 302,
+        "coordination_stopped_seconds": 1393.6000000000004,
+        "coordination_creeping_seconds": 492.6
+      },
+      "hdv_flow": {
+        "coordination_stopped_vehicle_count": 305,
+        "coordination_stop_episodes": 323,
+        "coordination_stopped_seconds": 2389.999999999999,
+        "coordination_creeping_seconds": 634.4
+      },
+      "introduced_tail_count": 48,
+      "resolved_tail_count": 22,
+      "tests_passed": 573,
+      "rejection_count": 171,
+      "sha256": {
+        "worktrees\\discrete-trajectory\\outputs\\discrete_tracking_full\\input_manifest.json": "f445d61ecd1e66466936b6d5e20104aaf4d65c19dd6e67420ea6a62cdec52f66",
+        "worktrees\\discrete-trajectory\\outputs\\discrete_tracking_full\\input_unchanged_check.json": "0449f3b09b89be61c25012e5c14696e2ea9eef6a231d1ec04b626ec2ad1c6dc2",
+        "worktrees\\discrete-trajectory\\outputs\\discrete_tracking_full\\paired_matrix_report.json": "f1915f2d40b9b177813aa5caacfb91a6fd9b085875c9e42ccce2e493777dc275",
+        "outputs\\cooperative_20261019\\discrete_audit\\audit.json": "3d2c251fdd18dfb35ce8c1e89e2999e0f4af16df81c525db3f9eb61d46c49626",
+        "worktrees\\discrete-trajectory\\tracking_tests.log": "edf511a9fd997b0bf0a626832e9034f51adf4ac8c0950c446090db59c8f64801"
+      }
+    },
+    {
+      "name": "integrated",
+      "label": "仅离散轨迹积分",
+      "project": "worktrees\\integrated-trajectory",
+      "commit": "3e701f9113e425ce3883ae1f8b4b4e970040bb94",
+      "matrix": "worktrees\\integrated-trajectory\\outputs\\integrated_tracking_full",
+      "pair_count": 12,
+      "complete": true,
+      "inputs_unchanged": true,
+      "native_metrics_and_trajectory_bytes_identical": true,
+      "formal_acceptance": false,
+      "eligible_for_fresh_seed_validation": false,
+      "promotion": false,
+      "metrics": {
+        "paired_icv_count": 1453,
+        "tail_count": 66,
+        "max_wait_regression": 30.6,
+        "max_loss_regression": 41.7,
+        "mean_wait_improvement": 0.7181004817618719,
+        "mean_loss_improvement": 0.5948313833448038
+      },
+      "icv_flow": {
+        "coordination_stopped_vehicle_count": 196,
+        "coordination_stop_episodes": 291,
+        "coordination_stopped_seconds": 1340.5999999999997,
+        "coordination_creeping_seconds": 472.40000000000003
+      },
+      "hdv_flow": {
+        "coordination_stopped_vehicle_count": 301,
+        "coordination_stop_episodes": 313,
+        "coordination_stopped_seconds": 2239.599999999999,
+        "coordination_creeping_seconds": 606.4
+      },
+      "introduced_tail_count": 37,
+      "resolved_tail_count": 22,
+      "tests_passed": 573,
+      "rejection_count": 139,
+      "sha256": {
+        "worktrees\\integrated-trajectory\\outputs\\integrated_tracking_full\\input_manifest.json": "aaf5317e091e6e8073dbc342fea81bb38b5b1d9e460d701c17206b6655a10979",
+        "worktrees\\integrated-trajectory\\outputs\\integrated_tracking_full\\input_unchanged_check.json": "0449f3b09b89be61c25012e5c14696e2ea9eef6a231d1ec04b626ec2ad1c6dc2",
+        "worktrees\\integrated-trajectory\\outputs\\integrated_tracking_full\\paired_matrix_report.json": "ceb50a762b056c42e28f80ea4b05417efffb885291e31fdfb472df5e602ec202",
+        "outputs\\cooperative_20261019\\integrated_audit\\audit.json": "679d3b57b4311b9d33dc830fa97270388ca7956694ff566efbd826884e921682",
+        "worktrees\\integrated-trajectory\\integrated_tests.log": "31a3a3f8ad8bd1fa688b6b1a6224390cc2d827120c15883fbcd3bc7a5473eab4"
+      }
+    },
+    {
+      "name": "spatial",
+      "label": "弯道空间速度预测",
+      "project": "worktrees\\spatial-timing",
+      "commit": "1b194f9187dae87a7e7f2d90d914b9f6f382f718",
+      "matrix": "worktrees\\spatial-timing\\outputs\\spatial_timing_full",
+      "pair_count": 12,
+      "complete": true,
+      "inputs_unchanged": true,
+      "native_metrics_and_trajectory_bytes_identical": true,
+      "formal_acceptance": false,
+      "eligible_for_fresh_seed_validation": false,
+      "promotion": false,
+      "metrics": {
+        "paired_icv_count": 1453,
+        "tail_count": 56,
+        "max_wait_regression": 43.2,
+        "max_loss_regression": 44.5,
+        "mean_wait_improvement": 0.8666207845836201,
+        "mean_loss_improvement": 0.7178251892635926
+      },
+      "icv_flow": {
+        "coordination_stopped_vehicle_count": 191,
+        "coordination_stop_episodes": 251,
+        "coordination_stopped_seconds": 1125.0000000000002,
+        "coordination_creeping_seconds": 418.40000000000003
+      },
+      "hdv_flow": {
+        "coordination_stopped_vehicle_count": 304,
+        "coordination_stop_episodes": 319,
+        "coordination_stopped_seconds": 2386.199999999999,
+        "coordination_creeping_seconds": 633.0
+      },
+      "introduced_tail_count": 38,
+      "resolved_tail_count": 33,
+      "tests_passed": 575,
+      "rejection_count": 159,
+      "sha256": {
+        "worktrees\\spatial-timing\\outputs\\spatial_timing_full\\input_manifest.json": "a6b8574896a3d962145437186c311aa8635b64159ccff7569365bdada8ab534d",
+        "worktrees\\spatial-timing\\outputs\\spatial_timing_full\\input_unchanged_check.json": "0449f3b09b89be61c25012e5c14696e2ea9eef6a231d1ec04b626ec2ad1c6dc2",
+        "worktrees\\spatial-timing\\outputs\\spatial_timing_full\\paired_matrix_report.json": "e85ad44539381e8c8ebe065a4ecce39d88c4873df5e586d164b0614fbd619e74",
+        "outputs\\cooperative_20261019\\spatial_audit\\audit.json": "c4cac5be750ab35b388bf1eba12407355d0aee6c9d932394d8f3408bcd1fe6f1",
+        "worktrees\\spatial-timing\\spatial_tests.log": "11ee290a23b11bd53a5631f868879b9eb31e81ad34c4b5ee779be62a84026891"
+      }
+    },
+    {
+      "name": "consistent",
+      "label": "离散积分＋空间预测",
+      "project": "worktrees\\consistent-trajectory",
+      "commit": "df0d2b77da7abe9e67c5d04b9d9afaf5137342d4",
+      "matrix": "worktrees\\consistent-trajectory\\outputs\\consistent_tracking_full",
+      "pair_count": 12,
+      "complete": true,
+      "inputs_unchanged": true,
+      "native_metrics_and_trajectory_bytes_identical": true,
+      "formal_acceptance": false,
+      "eligible_for_fresh_seed_validation": false,
+      "promotion": false,
+      "metrics": {
+        "paired_icv_count": 1453,
+        "tail_count": 53,
+        "max_wait_regression": 23.2,
+        "max_loss_regression": 30.42,
+        "mean_wait_improvement": 0.8415691672401927,
+        "mean_loss_improvement": 0.7482381280110117
+      },
+      "icv_flow": {
+        "coordination_stopped_vehicle_count": 186,
+        "coordination_stop_episodes": 221,
+        "coordination_stopped_seconds": 1161.1999999999998,
+        "coordination_creeping_seconds": 386.40000000000003
+      },
+      "hdv_flow": {
+        "coordination_stopped_vehicle_count": 304,
+        "coordination_stop_episodes": 317,
+        "coordination_stopped_seconds": 2361.1999999999994,
+        "coordination_creeping_seconds": 632.2
+      },
+      "introduced_tail_count": 34,
+      "resolved_tail_count": 32,
+      "tests_passed": 581,
+      "rejection_count": 161,
+      "sha256": {
+        "worktrees\\consistent-trajectory\\outputs\\consistent_tracking_full\\input_manifest.json": "4033816045802ff278b302f64709e9a794689bbf817c6ab3432bef28e6f03027",
+        "worktrees\\consistent-trajectory\\outputs\\consistent_tracking_full\\input_unchanged_check.json": "0449f3b09b89be61c25012e5c14696e2ea9eef6a231d1ec04b626ec2ad1c6dc2",
+        "worktrees\\consistent-trajectory\\outputs\\consistent_tracking_full\\paired_matrix_report.json": "38e978b319df8fe91a7c0939ad5d4cafb930155a7b94cfe600b8cc547ccc0db7",
+        "outputs\\cooperative_20261019\\consistent_audit\\audit.json": "7baa9019c0932c4b5696629ef5a902a98158c833689ef9e0872d6b60b52efacc",
+        "worktrees\\consistent-trajectory\\consistent_tests.log": "0499624f7d4773a072eabb402676461edae6b82d3b83ac49316f53f4e1f867e9"
+      }
+    },
+    {
+      "name": "binding",
+      "label": "绑定依赖轨迹连续性",
+      "project": "worktrees\\binding-ownership",
+      "commit": "677e1d9510bf06bd09256c4d9be8afb75fd8097b",
+      "matrix": "worktrees\\binding-ownership\\outputs\\binding_ownership_full",
+      "pair_count": 12,
+      "complete": true,
+      "inputs_unchanged": true,
+      "native_metrics_and_trajectory_bytes_identical": true,
+      "formal_acceptance": false,
+      "eligible_for_fresh_seed_validation": false,
+      "promotion": false,
+      "metrics": {
+        "paired_icv_count": 1453,
+        "tail_count": 88,
+        "max_wait_regression": 74.6,
+        "max_loss_regression": 81.94,
+        "mean_wait_improvement": 0.3804542326221611,
+        "mean_loss_improvement": 0.0864487267721955
+      },
+      "icv_flow": {
+        "coordination_stopped_vehicle_count": 191,
+        "coordination_stop_episodes": 302,
+        "coordination_stopped_seconds": 1831.800000000002,
+        "coordination_creeping_seconds": 534.6
+      },
+      "hdv_flow": {
+        "coordination_stopped_vehicle_count": 310,
+        "coordination_stop_episodes": 332,
+        "coordination_stopped_seconds": 2565.399999999999,
+        "coordination_creeping_seconds": 653.8000000000001
+      },
+      "introduced_tail_count": 65,
+      "resolved_tail_count": 28,
+      "tests_passed": 576,
+      "rejection_count": 179,
+      "sha256": {
+        "worktrees\\binding-ownership\\outputs\\binding_ownership_full\\input_manifest.json": "42ef20e44365570384ad7b933124bd6ebebc42a67aa5eb6eb1363af80a502f57",
+        "worktrees\\binding-ownership\\outputs\\binding_ownership_full\\input_unchanged_check.json": "0449f3b09b89be61c25012e5c14696e2ea9eef6a231d1ec04b626ec2ad1c6dc2",
+        "worktrees\\binding-ownership\\outputs\\binding_ownership_full\\paired_matrix_report.json": "46e539886c4506f20dbae03f5cc8da1bca3bf5086950b41bb095e8082235211e",
+        "outputs\\cooperative_20261019\\binding_audit\\audit.json": "815a92f9456451cc17deea97650b8d73b60ad07e7f72a47f158b0cad5eff3b63",
+        "worktrees\\binding-ownership\\binding_tests.log": "9e820b6d354035f02a2f337fa01a644a589d225c847fb321cb30ee84c964db5d"
+      }
+    }
+  ],
+  "root_tests_passed": 577,
+  "baseline_metrics": {
+    "paired_icv_count": 1453,
+    "tail_count": 51,
+    "max_wait_regression": 24.2,
+    "max_loss_regression": 32.07,
+    "mean_wait_improvement": 0.9558155540261527,
+    "mean_loss_improvement": 0.8691741225051618
+  },
+  "baseline_icv_flow": {
+    "coordination_stopped_vehicle_count": 175,
+    "coordination_stop_episodes": 239,
+    "coordination_stopped_seconds": 995.3999999999999,
+    "coordination_creeping_seconds": 392.0
+  },
+  "baseline_hdv_flow": {
+    "coordination_stopped_vehicle_count": 305,
+    "coordination_stop_episodes": 324,
+    "coordination_stopped_seconds": 2425.9999999999995,
+    "coordination_creeping_seconds": 629.8000000000001
+  },
+  "completed_candidate_pairs": 60,
+  "evidence_sha256": {
+    "outputs\\cooperative_20261019\\execution_contract_analysis.json": "5bca25d5519a9036172d33e4488a141ad916c844e17e15c9619e1fa64bbdd40f",
+    "outputs\\cooperative_20261019\\ownership_contract_audit.json": "5068a92c2cce3509ec38221efc68f5395109500b52d35e6038e19b0986daf720",
+    "outputs\\cooperative_20261019\\binding_dependency_evidence.json": "da3fb612d7e6127f598012d41171fd4bb53c18bdc9c69f8e24d2a7b99b9b09fc",
+    "outputs\\cooperative_20261019\\reservation_cascade.png": "7bad8a5cd793d74227809ddfdac362544026e977c824c282f022836d22bd0767",
+    "outputs\\cooperative_20261019\\probe_dependency_p100_s73\\historical_reproduction_check.json": "4af30ba5409792426d29da61c00f729bfba80df435d59d2e456b43e4dc1da591",
+    "scripts\\run_control_probe.py": "0b98b53de5418b7bdbcb0dc8a75dfb0b8a8a755084e29198ad8f198cf14664df",
+    "scripts\\audit_cooperative_flow.py": "b2a92268fd23500b2c7c323694962d35bf619b1912df7d76730eaf8eddca8dc1",
+    "scripts\\analyze_execution_contract.py": "7405a04e9dd179c9255144eb5249ed767c916d39dedb7576faf481c36695b846",
+    "scripts\\plot_reservation_cascade.py": "6d45158dbb881e9f61bea7e62a433b58f4a62e65536791e06cd7f1239ccee1ff"
+  }
+}

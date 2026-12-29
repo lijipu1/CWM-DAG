@@ -1,0 +1,5 @@
+# cgc_frozen_v3 + HDV interval diagnostics (logging only, identical control).
+courtesy_enabled: true
+plan_log: true
+merge_entry_from_observed_entry: true
+hdv_interval_log: true

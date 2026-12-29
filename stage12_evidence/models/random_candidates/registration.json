@@ -1,0 +1,44 @@
+{
+  "candidates": [
+    {
+      "path": "stage12_evidence/models/random_candidates/candidate_0.json",
+      "sha256": "ce33105b7bb185c1ca204f4753c62a55003126ce481bfd96c14c3eaa0781f4b0"
+    },
+    {
+      "path": "stage12_evidence/models/random_candidates/candidate_1.json",
+      "sha256": "259c5be323f4c1a7626ebe7eb8b13d4b37157127cf1170b3d9463050808e5ead"
+    },
+    {
+      "path": "stage12_evidence/models/random_candidates/candidate_2.json",
+      "sha256": "fb5c6cfecfa2e36d06d7db629b6872c7dba225c11f0f8d10c24b440877a950bb"
+    },
+    {
+      "path": "stage12_evidence/models/random_candidates/candidate_3.json",
+      "sha256": "8c3842c9e8c0dc985ec812cf07a3196327445755bab78b58ae56cd0b8388aa4a"
+    },
+    {
+      "path": "stage12_evidence/models/random_candidates/candidate_4.json",
+      "sha256": "4f693562d340e068282ac18f261ae32a37de9e999ec100ac835c2312ce379c61"
+    },
+    {
+      "path": "stage12_evidence/models/random_candidates/candidate_5.json",
+      "sha256": "651a2a7993b96ab8d9658041e9f32ecde3e9d959e6f0a0487bcc0f4807507a2a"
+    }
+  ],
+  "development_seeds": [
+    2201,
+    2202,
+    2203,
+    2204,
+    2205,
+    2206,
+    2207,
+    2208,
+    2209,
+    2210,
+    2211,
+    2212
+  ],
+  "evaluated": false,
+  "simulation_budget": 72
+}

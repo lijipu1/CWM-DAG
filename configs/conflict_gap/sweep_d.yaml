@@ -1,0 +1,5 @@
+courtesy_enabled: true
+plan_log: true
+courtesy_max_delay_s: 1.5
+courtesy_min_benefit_s: 2.0
+courtesy_trigger_delay_s: 2.0

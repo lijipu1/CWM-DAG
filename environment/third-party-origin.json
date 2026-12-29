@@ -1,0 +1,7 @@
+{
+  "dreamerv3_upstream_commit": "e3f02248693a79dc8b0ebd62c93683888ddaccfe",
+  "local_patches_included": true,
+  "source_python": "3.13.9",
+  "source_gpu": "NVIDIA RTX 5080",
+  "driver": "580.178.04"
+}

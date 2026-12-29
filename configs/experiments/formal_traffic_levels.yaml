@@ -1,0 +1,12 @@
+junction_id: "82"
+formal_traffic_levels:
+  low: 1400
+  medium: 2200
+  high: 3100
+capacity_reference:
+  robust_stable_demand: 3390
+  throughput_capacity: 3003.714286
+  estimated_capacity_region:
+    - 3390
+    - 3400
+  note: "HDV rule validation should start with low traffic or deterministic vehicle scripts, not high traffic."

@@ -1,0 +1,15 @@
+# Validated hdv-dreamer311 environment. Do not install the upstream requirements
+# file over this environment; its older JAX and NumPy pins are incompatible with
+# the reviewed local compatibility patch and checkpoints.
+jax[cuda12]==0.10.2
+jaxlib==0.10.2
+numpy==2.4.6
+PyYAML==6.0.3
+ninjax==3.6.3
+optax==0.2.8
+chex==0.1.92
+elements==3.22.0
+portal==3.8.1
+scope==0.7.1
+granular==0.23.1
+# SUMO, libsumo, TraCI, and sumolib are supplied by the system SUMO installation.

@@ -1,0 +1,294 @@
+{
+  "all_connected": false,
+  "movements": [
+    {
+      "approach": "north",
+      "candidates": [
+        {
+          "dir": "l",
+          "from": "58",
+          "fromLane": "2",
+          "tl": null,
+          "to": "36",
+          "toLane": "2",
+          "turn": "left",
+          "via": ":114_3_0"
+        }
+      ],
+      "connected": true,
+      "movement": "north_left",
+      "source": "sumo",
+      "turn": "left"
+    },
+    {
+      "approach": "north",
+      "candidates": [
+        {
+          "dir": "s",
+          "from": "58",
+          "fromLane": "0",
+          "tl": null,
+          "to": "15",
+          "toLane": "0",
+          "turn": "straight",
+          "via": ":114_0_0"
+        },
+        {
+          "dir": "s",
+          "from": "58",
+          "fromLane": "1",
+          "tl": null,
+          "to": "15",
+          "toLane": "1",
+          "turn": "straight",
+          "via": ":114_0_1"
+        },
+        {
+          "dir": "s",
+          "from": "58",
+          "fromLane": "2",
+          "tl": null,
+          "to": "15",
+          "toLane": "2",
+          "turn": "straight",
+          "via": ":114_0_2"
+        }
+      ],
+      "connected": true,
+      "movement": "north_straight",
+      "source": "sumo",
+      "turn": "straight"
+    },
+    {
+      "approach": "north",
+      "candidates": [],
+      "connected": false,
+      "movement": "north_right",
+      "source": "sumo",
+      "turn": "right"
+    },
+    {
+      "approach": "east",
+      "candidates": [
+        {
+          "dir": "l",
+          "from": "-36",
+          "fromLane": "2",
+          "tl": null,
+          "to": "15",
+          "toLane": "2",
+          "turn": "left",
+          "via": ":114_8_0"
+        }
+      ],
+      "connected": true,
+      "movement": "east_left",
+      "source": "sumo",
+      "turn": "left"
+    },
+    {
+      "approach": "east",
+      "candidates": [
+        {
+          "dir": "s",
+          "from": "-36",
+          "fromLane": "0",
+          "tl": null,
+          "to": "-34",
+          "toLane": "0",
+          "turn": "straight",
+          "via": ":114_5_0"
+        },
+        {
+          "dir": "s",
+          "from": "-36",
+          "fromLane": "1",
+          "tl": null,
+          "to": "-34",
+          "toLane": "1",
+          "turn": "straight",
+          "via": ":114_5_1"
+        },
+        {
+          "dir": "s",
+          "from": "-36",
+          "fromLane": "2",
+          "tl": null,
+          "to": "-34",
+          "toLane": "2",
+          "turn": "straight",
+          "via": ":114_5_2"
+        }
+      ],
+      "connected": true,
+      "movement": "east_straight",
+      "source": "sumo",
+      "turn": "straight"
+    },
+    {
+      "approach": "east",
+      "candidates": [
+        {
+          "dir": "r",
+          "from": "-36",
+          "fromLane": "0",
+          "tl": null,
+          "to": "-58",
+          "toLane": "0",
+          "turn": "right",
+          "via": ":114_4_0"
+        }
+      ],
+      "connected": true,
+      "movement": "east_right",
+      "source": "sumo",
+      "turn": "right"
+    },
+    {
+      "approach": "south",
+      "candidates": [
+        {
+          "dir": "l",
+          "from": "-15",
+          "fromLane": "2",
+          "tl": null,
+          "to": "-34",
+          "toLane": "2",
+          "turn": "left",
+          "via": ":114_13_0"
+        }
+      ],
+      "connected": true,
+      "movement": "south_left",
+      "source": "sumo",
+      "turn": "left"
+    },
+    {
+      "approach": "south",
+      "candidates": [
+        {
+          "dir": "s",
+          "from": "-15",
+          "fromLane": "0",
+          "tl": null,
+          "to": "-58",
+          "toLane": "0",
+          "turn": "straight",
+          "via": ":114_10_0"
+        },
+        {
+          "dir": "s",
+          "from": "-15",
+          "fromLane": "1",
+          "tl": null,
+          "to": "-58",
+          "toLane": "1",
+          "turn": "straight",
+          "via": ":114_10_1"
+        },
+        {
+          "dir": "s",
+          "from": "-15",
+          "fromLane": "2",
+          "tl": null,
+          "to": "-58",
+          "toLane": "2",
+          "turn": "straight",
+          "via": ":114_10_2"
+        }
+      ],
+      "connected": true,
+      "movement": "south_straight",
+      "source": "sumo",
+      "turn": "straight"
+    },
+    {
+      "approach": "south",
+      "candidates": [
+        {
+          "dir": "r",
+          "from": "-15",
+          "fromLane": "0",
+          "tl": null,
+          "to": "36",
+          "toLane": "0",
+          "turn": "right",
+          "via": ":114_9_0"
+        }
+      ],
+      "connected": true,
+      "movement": "south_right",
+      "source": "sumo",
+      "turn": "right"
+    },
+    {
+      "approach": "west",
+      "candidates": [
+        {
+          "dir": "l",
+          "from": "34",
+          "fromLane": "2",
+          "tl": null,
+          "to": "-58",
+          "toLane": "2",
+          "turn": "left",
+          "via": ":114_17_0"
+        }
+      ],
+      "connected": true,
+      "movement": "west_left",
+      "source": "sumo",
+      "turn": "left"
+    },
+    {
+      "approach": "west",
+      "candidates": [
+        {
+          "dir": "s",
+          "from": "34",
+          "fromLane": "0",
+          "tl": null,
+          "to": "36",
+          "toLane": "0",
+          "turn": "straight",
+          "via": ":114_14_0"
+        },
+        {
+          "dir": "s",
+          "from": "34",
+          "fromLane": "1",
+          "tl": null,
+          "to": "36",
+          "toLane": "1",
+          "turn": "straight",
+          "via": ":114_14_1"
+        },
+        {
+          "dir": "s",
+          "from": "34",
+          "fromLane": "2",
+          "tl": null,
+          "to": "36",
+          "toLane": "2",
+          "turn": "straight",
+          "via": ":114_14_2"
+        }
+      ],
+      "connected": true,
+      "movement": "west_straight",
+      "source": "sumo",
+      "turn": "straight"
+    },
+    {
+      "approach": "west",
+      "candidates": [],
+      "connected": false,
+      "movement": "west_right",
+      "source": "sumo",
+      "turn": "right"
+    }
+  ],
+  "source": "/home/pc/ii/data/sumo/chongqing_full.net.xml",
+  "sumo_junction_id": "114",
+  "target_opendrive_junction_id": "114"
+}

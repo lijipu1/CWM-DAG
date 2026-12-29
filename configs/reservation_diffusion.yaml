@@ -1,0 +1,17 @@
+roadside_world_model:
+  latent_dimension: 1536
+
+diffusion:
+  horizon: 25
+  maximum_agents: 32
+  trajectory_dimensions: 4
+  phase_embedding_dimension: 64
+  hidden_dimensions: [256, 256, 256]
+  time_embedding_dimension: 32
+  diffusion_steps: 20
+  beta_start: 0.0001
+  # With only 20 denoising steps, 0.02 leaves 81.7% terminal signal and
+  # mismatches pure-noise inference. This schedule leaves about 0.9%.
+  beta_end: 0.4
+  learning_rate: 0.0001
+  gradient_clip: 100.0

@@ -1,0 +1,72 @@
+junction_id: "82"
+source_run: outputs/rule_baseline_formal
+output_dir: outputs/vehicle_rl_preparation
+
+observation:
+  include_missing_mask: true
+  normalization: clip_min_max
+  missing_value: 0.0
+  movement_encoding: ordinal
+  approach_encoding: ordinal
+  turn_encoding: ordinal
+
+actions:
+  tactical_actions:
+    - WAIT
+    - ENTER
+  motion_actions:
+    - ACCELERATE
+    - KEEP
+    - DECELERATE
+    - STOP
+  wait_motion_action: null
+  wait_motion_mask: 0
+  ungranted_agent_action_allowed: false
+  hdv_agent_action_allowed: false
+
+rewards:
+  weight_status: engineering_initial_value
+  weights:
+    progress_reward: 1.0
+    conflict_zone_exit_reward: 5.0
+    route_completion_reward: 10.0
+    safe_enter_reward: 1.0
+    time_cost: -0.01
+    unnecessary_wait_penalty: -0.05
+    collision_penalty: -100.0
+    low_ttc_penalty: -5.0
+    low_pet_penalty: -5.0
+    downstream_block_penalty: -5.0
+    stopline_violation_penalty: -50.0
+    excessive_acceleration_penalty: -1.0
+    excessive_deceleration_penalty: -1.0
+    jerk_penalty: -0.1
+    action_switch_penalty: -0.1
+  thresholds:
+    low_ttc_seconds: 2.5
+    low_pet_seconds: 1.5
+    excessive_acceleration: 3.0
+    excessive_deceleration: -6.0
+    jerk: 5.0
+    safe_wait_penalty_scale: 0.1
+
+replay:
+  storage_format: csv_json_columns
+  sequence_sampler:
+    allow_cross_segment: false
+    allow_cross_episode: false
+  include_only_authorized_icv: true
+
+hard_error_counters:
+  - unauthorized_agent_action_count
+  - hdv_agent_action_count
+  - wait_motion_action_leakage_count
+  - motion_loss_mask_violation_count
+  - cross_segment_sequence_count
+  - cross_episode_sequence_count
+  - invalid_action_mask_count
+  - safety_gate_bypass_count
+  - inside_vehicle_wait_action_count
+  - reward_sum_mismatch_count
+  - observation_nan_count
+  - replay_corruption_count

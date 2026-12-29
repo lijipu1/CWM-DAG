@@ -1,0 +1,18 @@
+# Selected on the closed-loop search (search seeds 1025-1036, selection seeds 1037-1048).
+# tail_defer_strict: proposed by the local LLM (Qwen3-32B), search entry e015.
+# small_shift: hand-derived grid, search entry e000.
+# Deterministic, read-only state predicates; no model is called at run time.
+rules:
+- name: tail_defer_strict
+  when:
+  - {feature: plan_delay_s, op: '>', value: 4.0}
+  - {feature: icv_share, op: '<', value: 0.4}
+  - {feature: distance_m, op: '>=', value: 10.0}
+  - {feature: road, op: in, value: [major, minor]}
+  action: defer
+- name: small_shift
+  when:
+  - {feature: road, op: in, value: [major]}
+  - {feature: plan_delay_s, op: '>', value: 0.3}
+  - {feature: plan_delay_s, op: '<', value: 1.5}
+  action: defer

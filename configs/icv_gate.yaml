@@ -1,0 +1,35 @@
+junction_id: "82"
+request:
+  control_zone_distance: 80.0
+  remove_after_inside_conflict_zone: true
+phase:
+  decision_period: 1.0
+  minimum_hold_time: 2.0
+  clearance_time: 1.0
+  long_wait_threshold: 20.0
+selection:
+  service_count_weight: 100.0
+  total_wait_weight: 1.0
+  longest_wait_weight: 0.5
+  hdv_interference_penalty: 25.0
+  phase_switch_penalty: 10.0
+  downstream_block_penalty: 1000.0
+grant:
+  validity_seconds: 6.0
+  max_grants_per_movement_per_cycle: 1
+  queue_head_sort:
+    - distance_to_stop_line
+    - request_time
+safety:
+  minimum_leader_gap: 6.0
+  minimum_ttc: 2.5
+  minimum_pet: 1.5
+  maximum_acceleration: 3.0
+  maximum_deceleration: -6.0
+  downstream_min_space: 8.0
+sumo_wait:
+  stop_line_buffer: 2.0
+  stop_duration: 1.0
+unconfirmed_assumptions:
+  - "ICV phase scoring uses service count and waiting-time weights as a deterministic baseline until the final paper policy is fixed."
+  - "TTC/PET thresholds are conservative placeholders for rule validation and must be confirmed before formal training."

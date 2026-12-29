@@ -1,0 +1,24 @@
+# Tested source environment: Python 3.13.9 on Linux x86_64.
+# The vendored Dreamer compatibility patch is required; do not replace it.
+jax==0.10.2
+jaxlib==0.10.2
+numpy==2.3.5
+scipy==1.16.3
+PyYAML==6.0.3
+ninjax==3.6.3
+optax==0.2.8
+chex==0.1.92
+elements==3.22.0
+portal==3.8.1
+scope==0.7.1
+granular==0.23.1
+cloudpickle==3.1.1
+msgpack==1.1.1
+ruamel.yaml==0.18.16
+psutil==7.2.2
+einops==0.8.2
+libsumo==1.27.1
+traci==1.27.1
+sumolib==1.27.1
+sumo-data==1.27.1
+pytest==8.4.2

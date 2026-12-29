@@ -1,0 +1,218 @@
+schema_version: joint_online_safe_dreamer_curriculum_v1
+base_traffic_config: configs/curriculum/stage_3_fixed_10.yaml
+train_seeds: [7, 13, 21]
+validation_seed: 42
+paired_validation_seeds: [42, 17, 29, 37, 53, 61, 67]
+paired_anchor_seeds: [42, 17, 29]
+sealed_formal_gate_seed: 73
+forbidden_seed: 100
+
+collection:
+  episodes_per_seed_per_iteration: 2
+  control_zone_distance_m: 100.0
+  spawn_distance_to_stop_line_m: 150.0
+  deadlock_speed_threshold_mps: 0.1
+  deadlock_consecutive_steps: 120
+  maximum_icv_wait_seconds: 20.0
+
+optimization:
+  world_model_sequence_length: 16
+  world_model_batch_size: 8
+  world_model_updates_per_iteration: 200
+  actor_batch_size: 16
+  actor_updates_per_iteration: 400
+  actor_advantage_weighting: true
+  rollback_after_rejected_candidate: true
+  maximum_consecutive_rejections_before_retune: 3
+  maximum_paired_efficiency_regressions_for_development: 1
+
+stages:
+  - stage_id: 1
+    name: sparse_mixed_traffic_cold_start
+    target_vehicles_per_hour: 400
+    fixed_icv_penetration: 0.10
+    warmup_seconds: 30
+    simulation_seconds: 240
+    cooldown_seconds: 60
+    minimum_environment_episodes: 40
+    minimum_validation_pairs: 8
+    initial_exploration_probability: 1.00
+    minimum_exploration_probability: 0.20
+    exploration_decay: 0.90
+    maximum_arrival_delay_seconds: 0.8
+    minimum_completion_rate: 0.95
+    maximum_collision_rate: 0.0
+    maximum_deadlock_rate: 0.0
+    minimum_icv_wait_improvement_seconds: 0.0
+    minimum_icv_time_loss_improvement_seconds: -0.2
+
+  - stage_id: 2
+    name: medium_flow_fixed_10_percent
+    target_vehicles_per_hour: 800
+    fixed_icv_penetration: 0.10
+    warmup_seconds: 45
+    simulation_seconds: 360
+    cooldown_seconds: 90
+    minimum_environment_episodes: 80
+    minimum_validation_pairs: 12
+    initial_exploration_probability: 0.70
+    minimum_exploration_probability: 0.15
+    exploration_decay: 0.92
+    maximum_arrival_delay_seconds: 0.8
+    minimum_completion_rate: 0.97
+    maximum_collision_rate: 0.0
+    maximum_deadlock_rate: 0.0
+    minimum_icv_wait_improvement_seconds: 0.0
+    minimum_icv_time_loss_improvement_seconds: -0.1
+
+  - stage_id: 3
+    name: ramp_flow_1000_fixed_10_percent
+    target_vehicles_per_hour: 1000
+    fixed_icv_penetration: 0.10
+    warmup_seconds: 45
+    simulation_seconds: 420
+    cooldown_seconds: 105
+    minimum_environment_episodes: 100
+    minimum_validation_pairs: 12
+    initial_exploration_probability: 0.55
+    minimum_exploration_probability: 0.12
+    exploration_decay: 0.93
+    maximum_arrival_delay_seconds: 0.75
+    minimum_completion_rate: 0.97
+    maximum_collision_rate: 0.0
+    maximum_deadlock_rate: 0.0
+    minimum_icv_wait_improvement_seconds: 0.0
+    minimum_icv_time_loss_improvement_seconds: 0.0
+
+  - stage_id: 4
+    name: ramp_flow_1200_fixed_10_percent
+    target_vehicles_per_hour: 1200
+    fixed_icv_penetration: 0.10
+    warmup_seconds: 60
+    simulation_seconds: 510
+    cooldown_seconds: 150
+    minimum_environment_episodes: 125
+    minimum_validation_pairs: 16
+    initial_exploration_probability: 0.50
+    minimum_exploration_probability: 0.10
+    exploration_decay: 0.94
+    maximum_arrival_delay_seconds: 0.68
+    minimum_completion_rate: 0.98
+    maximum_collision_rate: 0.0
+    maximum_deadlock_rate: 0.005
+    minimum_icv_wait_improvement_seconds: 0.0
+    minimum_icv_time_loss_improvement_seconds: 0.0
+
+  - stage_id: 5
+    name: design_flow_fixed_10_percent
+    target_vehicles_per_hour: 1400
+    fixed_icv_penetration: 0.10
+    warmup_seconds: 60
+    simulation_seconds: 600
+    cooldown_seconds: 180
+    minimum_environment_episodes: 150
+    minimum_validation_pairs: 20
+    initial_exploration_probability: 0.45
+    minimum_exploration_probability: 0.10
+    exploration_decay: 0.94
+    maximum_arrival_delay_seconds: 0.6
+    minimum_completion_rate: 0.98
+    maximum_collision_rate: 0.0
+    maximum_deadlock_rate: 0.01
+    minimum_icv_wait_improvement_seconds: 0.0
+    minimum_icv_time_loss_improvement_seconds: 0.0
+
+  - stage_id: 6
+    name: design_flow_fixed_20_percent
+    target_vehicles_per_hour: 1400
+    fixed_icv_penetration: 0.20
+    warmup_seconds: 60
+    simulation_seconds: 600
+    cooldown_seconds: 180
+    minimum_environment_episodes: 200
+    minimum_validation_pairs: 20
+    initial_exploration_probability: 0.40
+    minimum_exploration_probability: 0.08
+    exploration_decay: 0.95
+    maximum_arrival_delay_seconds: 0.5
+    minimum_completion_rate: 0.98
+    maximum_collision_rate: 0.0
+    maximum_deadlock_rate: 0.01
+    minimum_icv_wait_improvement_seconds: 0.05
+    minimum_icv_time_loss_improvement_seconds: 0.05
+
+  - stage_id: 7
+    name: design_flow_fixed_40_percent
+    target_vehicles_per_hour: 1400
+    fixed_icv_penetration: 0.40
+    warmup_seconds: 60
+    simulation_seconds: 600
+    cooldown_seconds: 180
+    minimum_environment_episodes: 250
+    minimum_validation_pairs: 24
+    initial_exploration_probability: 0.30
+    minimum_exploration_probability: 0.06
+    exploration_decay: 0.96
+    maximum_arrival_delay_seconds: 0.4
+    minimum_completion_rate: 0.98
+    maximum_collision_rate: 0.0
+    maximum_deadlock_rate: 0.01
+    minimum_icv_wait_improvement_seconds: 0.10
+    minimum_icv_time_loss_improvement_seconds: 0.10
+
+  - stage_id: 8
+    name: design_flow_fixed_60_percent
+    target_vehicles_per_hour: 1400
+    fixed_icv_penetration: 0.60
+    warmup_seconds: 60
+    simulation_seconds: 600
+    cooldown_seconds: 180
+    minimum_environment_episodes: 300
+    minimum_validation_pairs: 24
+    initial_exploration_probability: 0.25
+    minimum_exploration_probability: 0.05
+    exploration_decay: 0.97
+    maximum_arrival_delay_seconds: 0.35
+    minimum_completion_rate: 0.98
+    maximum_collision_rate: 0.0
+    maximum_deadlock_rate: 0.01
+    minimum_icv_wait_improvement_seconds: 0.15
+    minimum_icv_time_loss_improvement_seconds: 0.15
+
+  - stage_id: 9
+    name: design_flow_fixed_80_percent
+    target_vehicles_per_hour: 1400
+    fixed_icv_penetration: 0.80
+    warmup_seconds: 60
+    simulation_seconds: 600
+    cooldown_seconds: 180
+    minimum_environment_episodes: 350
+    minimum_validation_pairs: 30
+    initial_exploration_probability: 0.20
+    minimum_exploration_probability: 0.04
+    exploration_decay: 0.97
+    maximum_arrival_delay_seconds: 0.30
+    minimum_completion_rate: 0.98
+    maximum_collision_rate: 0.0
+    maximum_deadlock_rate: 0.01
+    minimum_icv_wait_improvement_seconds: 0.20
+    minimum_icv_time_loss_improvement_seconds: 0.20
+
+  - stage_id: 10
+    name: design_flow_fixed_100_percent
+    target_vehicles_per_hour: 1400
+    fixed_icv_penetration: 1.00
+    warmup_seconds: 60
+    simulation_seconds: 600
+    cooldown_seconds: 180
+    minimum_environment_episodes: 400
+    minimum_validation_pairs: 30
+    initial_exploration_probability: 0.15
+    minimum_exploration_probability: 0.03
+    exploration_decay: 0.98
+    maximum_arrival_delay_seconds: 0.25
+    minimum_completion_rate: 0.98
+    maximum_collision_rate: 0.0
+    maximum_deadlock_rate: 0.01
+    minimum_icv_wait_improvement_seconds: 0.25
+    minimum_icv_time_loss_improvement_seconds: 0.25

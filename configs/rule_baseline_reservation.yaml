@@ -1,0 +1,441 @@
+junction_id: "82"
+timing:
+  simulation_step: 0.2
+  vehicle_decision_interval: 0.2
+  roadside_decision_interval: 0.2
+  minimum_phase_hold: 6.0
+  clearance_duration: 1.0
+  grant_validity_duration: 20.0
+request:
+  control_zone_distance: 50.0
+coordination:
+  mode: spatiotemporal_reservation
+  # At high penetration the roadside can coordinate most ICV conflict pairs;
+  # native HDVs remain fixed occupancies in the same timeline. Lower
+  # penetrations retain no-regret SUMO opportunities around sparse ICVs.
+  full_reservation_minimum_icv_penetration: 0.6
+  # Schedule above the statutory 1.5 s hard floor with 1.2 s of execution
+  # headroom. Multi-seed trajectory validation found up to about 0.9 s of PET
+  # compression when one ICV entered late and its peer entered early; the
+  # rolling gate remains authoritative on every 0.2 s frame.
+  minimum_pet: 2.7
+  # Junction 82 internal paths are about 52 m. This covers a stopped ICV's
+  # acceleration and clearance through the conflict corridor.
+  traversal_seconds: 6.5
+  conflict_occupancy_distance_m: 52.5
+  # Conflict points are stored as distance along each SUMO internal path. Map
+  # that distance onto the 6.5 s stop-line-to-exit reservation trajectory.
+  conflict_point_path_distance_m: 52.5
+  # Match the generated ICV vType. Using the broader 3.0 m/s2 safety bound in
+  # projection predicts an arrival that the physical vehicle cannot make.
+  conflict_prediction_acceleration_mps2: 2.6
+  conflict_entry_offset_seconds: 3.8
+  # Keep 0.5 s above the unsafe one-second occupancy ablation while allowing
+  # denser conflict-point time sharing under the hard gate.
+  conflict_occupancy_seconds: 1.5
+  conflict_entry_distance_m: 18.0
+  conflict_exit_distance_m: 42.0
+  maximum_delay_seconds: 30.0
+  maximum_new_reservations: 8
+  validity_grace_seconds: 5.0
+  # Dense 1400 veh/h all-ICV traffic can hold more than 12 s of already-safe
+  # conflict-point reservations.  Keep new arrivals inside the coordinated
+  # schedule instead of dropping them back to an unmanaged high-speed approach.
+  planning_horizon_seconds: 30.0
+  # HDVs remain pure SUMO vehicles. If a head-of-lane HDV has waited at the
+  # stop line for this long, pause only conflicting, still-stoppable ICV entry
+  # rights until SUMO admits that HDV; non-conflicting ICVs keep moving.
+  native_hdv_service_protection: true
+  native_hdv_service_wait_threshold_seconds: 4.0
+  # Junction 82 has short connector approach edges. A true head-of-queue HDV
+  # can therefore wait on the upstream segment about 9.5 m from the final stop
+  # line. Keep service detection inside the existing 12 m immediate-conflict
+  # envelope; the no-leader, stopped-time, downstream, and movement-conflict
+  # checks still have to pass before any ICV-only hold is created.
+  native_hdv_service_stopline_distance_m: 12.0
+  # After one native HDV service interval, restore a compact ICV platoon rather
+  # than just its head vehicle. Every member still receives an individual
+  # reservation and rolling TTC/PET check. A non-ICV leader or a large gap
+  # ends the batch, so HDVs retain bounded access to the junction.
+  native_hdv_service_recovery_batch_size: 3
+  native_hdv_service_recovery_follower_gap_m: 12.0
+  # One native-HDV service interval is followed by one short executable ICV
+  # recovery opportunity before another conflicting HDV service may start.
+  native_hdv_service_recovery_window_seconds: 4.0
+  # v26 treats a revoked ICV as a service debt. After the active native HDV
+  # clears, another conflicting HDV cannot open a new artificial service gap
+  # until that ICV receives one executable recovery opportunity. The debt is
+  # bounded to the roadside perception/control zone and disappears if the ICV
+  # leaves, loses downstream space, or is explicitly delegated to SUMO.
+  native_hdv_service_recovery_debt_maximum_distance_m: 80.0
+  # If a waiting native HDV has no deterministic release time, a rejected ICV
+  # remains visible to the joint solver as a fixed occupancy while SUMO
+  # arbitrates only that legal HDV/ICV pair. This avoids turning service
+  # protection into a stop command from the 50 m perception boundary.
+  # v26 keeps every reversible ICV under roadside authority. A protected HDV
+  # is inserted as fixed occupancy and the ICV is transactionally replanned.
+  joint_native_hdv_service_sumo_arbitration: false
+  # A finite-horizon rejection caused only by hard HDV occupancy is not a red
+  # signal. Keep the ICV under SUMO's native unsignalized approach control and
+  # in every 5 Hz joint solve; ICV conflicts and blocked downstream still hold.
+  joint_rejected_hdv_native_approach: true
+  # If a verified rolling slot cannot be retained while the live gate sees
+  # only native HDVs, a SUMO handoff is allowed only after the ICV has settled
+  # below the reviewed safe-handoff speed. A faster ICV remains under the
+  # transactional stop/replan contract; switching a rolling vehicle directly
+  # back to native acceleration can invalidate the trajectory that HDVs saw.
+  joint_unverified_tracking_native_hdv_arbitration: true
+  # Ignore only tiny rolling-MPC delays that would otherwise move a free-flow
+  # ICV behind a later HDV platoon. This is a one-tick coast, not an entry grant:
+  # exact foes, HDV-only conflicts, downstream space, and a comfortable stopping
+  # envelope are mandatory, and every ICV conflict disables it.
+  joint_no_regret_hdv_retime_coast_enabled: true
+  joint_no_regret_hdv_retime_coast_maximum_shift_seconds: 0.5
+  joint_no_regret_hdv_retime_coast_initiation_maximum_shift_seconds: 0.2
+  joint_no_regret_hdv_retime_coast_minimum_distance_m: 50.0
+  joint_no_regret_hdv_retime_coast_maximum_distance_m: 65.0
+  joint_no_regret_hdv_retime_coast_minimum_speed_mps: 13.8
+  joint_no_regret_hdv_retime_coast_latch_seconds: 2.0
+  missed_slot_tolerance_seconds: 3.0
+  entry_lateness_tolerance_seconds: 1.0
+  same_lane_headway_seconds: 0.8
+  safe_gap_advance_distance_m: 3.0
+  # A rolling ICV may reclaim its own future slot before coming to a full stop
+  # when the exact SUMO foe set, legal priority, TTC/PET, downstream space, and
+  # the non-displacement check all agree. The speed/distance limits retain a
+  # comfortable stopping margin if the next 5 Hz observation closes the gap.
+  joint_rolling_safe_gap_reclaim_distance_m: 18.0
+  joint_rolling_safe_gap_reclaim_maximum_speed_mps: 6.0
+  # Required-stop vehicles stage 12 m upstream. Keep that point inside the
+  # exact-gap startup envelope; the live priority/TTC/PET gate, lane-head
+  # check, downstream-space check, and pairwise projection must still approve
+  # every commitment on every 0.2 s control tick.
+  joint_immediate_commitment_distance_m: 12.5
+  # Far-horizon slots remain rollback-capable while the ICV can stop. Promote
+  # a revalidated slot to an atomic transaction only when it is also close in
+  # time; the distance boundary above remains an independent promotion gate.
+  v39_transaction_lock_horizon_seconds: 3.0
+  # Pair-local transactional handoff for a stopped ICV when getNextLinks()
+  # explicitly reports either an open ICV connection or a closed, stopped HDV
+  # connection. The HDV stays in the ST graph and moving priority is exempted
+  # only by SUMO's aggregate live gap decision, never by a static rule guess.
+  v39_stopped_hdv_handoff_enabled: true
+  v39_stopped_hdv_handoff_maximum_hdv_speed_mps: 0.15
+  v39_stopped_hdv_handoff_maximum_hdv_distance_m: 0.5
+  v39_stopped_hdv_handoff_maximum_icv_speed_mps: 0.5
+  # Must cover safety.stop_line_buffer so a correctly staged ICV can consume a
+  # SUMO-verified current gap instead of waiting for numerical creep past it.
+  v39_stopped_hdv_handoff_maximum_icv_distance_m: 2.0
+  # SUMO waiting time resets when a stopped ICV creeps. Preserve roadside
+  # request age instead, and in the service-ready stop-line envelope prioritize
+  # older executable conflicts. A request blocked by live TTC/PET or statutory
+  # priority never becomes a virtual red signal for a different safe gap.
+  joint_service_order_protection_age_seconds: 4.0
+  joint_service_order_protection_distance_m: 3.0
+  # Freeze natural stop-line ETA before roadside speed control changes SUMO's
+  # dynamic response flags. On two equal minor links, a later HDV may not take
+  # the slot of an earlier ICV unless the HDV is already unable to yield
+  # comfortably. Straight/right priority still applies inside the configured
+  # 2.5 s HDV rule gap, and live SUMO/TTC/PET authority remains unchanged.
+  joint_equal_priority_arrival_minimum_lead_seconds: 0.4
+  # Only a close arrival-order reversal needs a physical response handshake.
+  # With more than the ordinary 2.5 s unsignalized-rule gap, the earlier ICV
+  # keeps its rolling order so later HDVs cannot create a handshake queue.
+  joint_equal_priority_arrival_response_maximum_lead_seconds: 2.5
+  # At 5 Hz, allow three reversible braking ticks for SUMO's HDV response to
+  # become observable before an ICV-first legal slot is atomically revoked.
+  joint_failed_yield_preview_response_grace_seconds: 0.6
+  # The rolling slot may guide a vehicle from farther upstream, but an
+  # uninterruptible startup right is only valid at the stop line and without
+  # a blocking same-lane leader. Farther vehicles remain under 5 Hz TTC/PET
+  # and newly observed HDV revalidation while they approach their slot.
+  reservation_entry_latch_distance_m: 3.0
+  # If a future reservation cannot yet be issued, an ICV that conflicts with
+  # an already committed ICV must preserve a comfortable stop. Non-conflicting
+  # ungranted ICVs remain under native SUMO motion.
+  ungranted_conflicting_icv_controlled_yield: true
+  # SUMO-native motion is retained for ungranted ICVs when no active conflict
+  # exists. If an HDV becomes physically committed after that handoff, reacquire
+  # the still-stoppable ICV until the HDV passage clears.
+  ungranted_conflicting_hdv_controlled_yield: true
+  # Immediate gap insertion uses the same reviewed 1.2 s headroom as the
+  # scheduler. Command-to-line startup delay is modeled separately, so this
+  # margin does not serialize geometrically compatible movements.
+  safe_gap_minimum_pet_seconds: 2.7
+  # Exact SUMO foe timing and geometry-validated SSM differed by about 1.1 s
+  # for a slow-start ICV versus a turning HDV. Preserve additional uncertainty
+  # headroom for mixed traffic while keeping ICV-ICV coordination at 2.0 s.
+  safe_gap_minimum_hdv_pet_seconds: 2.7
+  # Natural conflict-point separation above the reviewed SSM PET threshold is
+  # not conditional on HDV yielding and must not be rolled back behind it. The
+  # value remains clamped to the independent hard PET floor; 2.7 s stays as the
+  # soft insertion preference and the live TTC/PET gate remains authoritative.
+  joint_hdv_response_handshake_minimum_pet_seconds: 2.0
+  # hdv_precedence stores an ordered HDV-first passage, not a permanent red
+  # signal. Once the same HDV is the only exact foe, SUMO opens the connection,
+  # robust PET/TTC pass, and the transactional occupancy explicitly marks the
+  # ICV nonblocking, the joint executor may consume the following time gap.
+  joint_exact_hdv_first_gap_execution: true
+  joint_exact_hdv_first_gap_minimum_pet_seconds: 2.7
+  # Suppress SUMO's static junction-priority bit only long enough to consume
+  # that already-approved pair-specific gap. The contract never admits a new
+  # HDV/ICV conflict and is bounded by the startup-right hard cap.
+  joint_exact_hdv_first_gap_priority_override_max_seconds: 2.0
+  # A stopped/slow joint-owned ICV may reclaim an exact SUMO-open gap with a
+  # smaller but still conservative margin. The independent 1.5 s hard PET gate
+  # remains authoritative, and conflicting younger ICV slots are moved
+  # atomically rather than invalidated.
+  joint_safe_gap_reclaim_minimum_hdv_pet_seconds: 2.2
+  # During future-slot tracking, begin non-accelerating conflict mitigation at
+  # the SSM review threshold instead of waiting for the statutory 1.5 s floor.
+  joint_tracking_minimum_hdv_ttc_seconds: 3.0
+  maximum_safe_gap_preemptions_per_vehicle: 1
+  # A stop-required passage completes its legal stop close to the stop line.
+  # The frozen HDV-follower ST transaction is prepared before launch. An
+  # upstream staging point only adds avoidable second-start delay. Stop at
+  # the ordinary SUMO stop-line tolerance so a verified gap remains reachable.
+  # live TTC/PET/downstream/leader gate remains authoritative every 0.2 s.
+  joint_required_stop_staging_buffer_m: 0.5
+  joint_required_stop_completion_tolerance_m: 0.1
+  joint_required_stop_release_lead_seconds: 0.6
+  joint_stopped_restart_hdv_prediction_guard_seconds: 0.2
+  joint_hdv_prediction_revalidation_horizon_seconds: 0.2
+  # Never replace an already open, hard-verified SUMO crossing opportunity
+  # with a materially later reservation. Such ICVs remain roadside-observed
+  # and are treated as fixed predicted occupancies for all controlled traffic.
+  no_regret_late_binding: true
+  no_regret_minimum_speed_mps: 1.0
+  no_regret_maximum_waiting_seconds: 0.5
+  # A proactive grant may preserve, but never postpone, an ICV's natural
+  # arrival. Delayed or incomplete schedules remain under native SUMO logic.
+  no_regret_maximum_proactive_delay_seconds: 0.0
+  # Coordinate inside the configured roadside perception zone. Formal v40
+  # experiments use 100 m at 50 km/h and insert traffic at least 150 m away,
+  # preserving a usable observation and comfortable-braking interval.
+  no_regret_maximum_proactive_distance_m: 40.0
+  no_regret_native_approach_until_slot: false
+  # A later ICV may accept a delayed slot only when that delay is created by
+  # an earlier controlled conflict window and can be tracked with comfortable
+  # deceleration. This turns both sides of the encounter into one executable
+  # schedule instead of braking the first ICV for an unmanaged second ICV.
+  no_regret_coordinated_yield_enabled: true
+  no_regret_maximum_coordinated_deceleration_mps2: 2.8
+  # Stay strictly below the 3.0 m/s2 DRAC review threshold. This value is used
+  # by both reachable-slot projection and execution tracking, so a delayed slot
+  # is accepted only when it can be followed without threshold-edge braking.
+  reservation_tracking_maximum_deceleration_mps2: 2.8
+  # Preserve a rolling entry speed whenever the assigned slot remains
+  # reachable. The hard conflict gate, not a planned stop, owns final entry.
+  reservation_tracking_minimum_entry_speed_mps: 6.0
+  # When statutory order requires one ICV to follow another conflicting ICV,
+  # plan the actual lane-resolved conflict-point arrival instead of turning
+  # the follower's stop-line slot into a virtual red. The executor carries the
+  # selected speed through the last relevant conflict point, while TTC/PET and
+  # SUMO longitudinal safety remain authoritative on every 0.2 s frame.
+  joint_conflict_point_profile_enabled: true
+  joint_conflict_profile_minimum_speed_mps: 3.0
+  # Jointly search stop-line time and terminal speed across the physical speed
+  # range. A fixed 6 m/s cap can satisfy PET by carrying an otherwise fast ICV
+  # slowly for the full distance to the shared point. The transactional graph
+  # still enforces the same PET, but now selects the least-disruptive feasible
+  # speed profile instead of turning safety headroom into avoidable delay.
+  joint_conflict_profile_maximum_speed_mps: 13.89
+  joint_conflict_profile_speed_step_mps: 0.1
+  joint_conflict_profile_minimum_rolling_speed_mps: 0.5
+  joint_conflict_profile_maximum_delay_seconds: 8.0
+  # Both vehicles in this relation follow one roadside-locked trajectory and
+  # are reprojected at 5 Hz. Use the statutory hard PET floor for that exact
+  # ICV-ICV point pair; mixed/HDV and ordinary reservation pairs retain 2.7 s.
+  joint_conflict_profile_minimum_pet_seconds: 1.5
+  # A native HDV remains an immutable predecessor. Its rolling profile must use
+  # the complete reviewed mixed-traffic margin; 5 Hz replanning does not reduce
+  # the uncertainty or legal clearance represented by this 2.7 s contract.
+  joint_conflict_profile_minimum_hdv_pet_seconds: 2.7
+  # A rolling ICV may use the lane-resolved interval before a future HDV when
+  # the transactional graph proves that the ICV rear clears every shared point
+  # first. Keep the independent TTC/PET hard floor, revalidate at 5 Hz, and
+  # retain 2.7 s for the opposite HDV-first/follower relation.
+  joint_conflict_profile_minimum_leading_hdv_pet_seconds: 1.5
+  # Legal priority applies only while the vehicles' frozen, uncontrolled
+  # lane-level conflict windows interact. Require SUMO's full unsignalized
+  # 2.5 s acceptance gap before treating an earlier yielding ICV as already
+  # clear; true overlap still enforces turn/yield and right-before-left order.
+  joint_statutory_precedence_minimum_clearance_pet_seconds: 2.5
+  # A fully managed reservation pair may keep tracking its assigned times while
+  # the exact conflict-point gate verifies separation. Keep a geometric guard
+  # so the front bumper cannot cross the stop line before its slot opens.
+  reservation_tracking_minimum_stop_margin_m: 0.5
+  # A future slot may guide an ICV toward the line, but a live TTC/PET or legal
+  # priority failure must become a full hold before the entry-latch envelope.
+  reservation_tracking_conflict_hold_distance_m: 3.0
+  # Once a vehicle has accepted one schedule repair, later arrivals must be
+  # planned behind it. This prevents repeated slot displacement and starvation.
+  maximum_reservation_retimes_per_vehicle: 1
+  # Joint 5 Hz planning receives rolling HDV/ICV trajectory updates. Permit a
+  # small bounded number of executable safety repairs instead of revoking the
+  # vehicle after the first prediction update and creating a long native wait.
+  joint_maximum_reservation_retimes_per_vehicle: 3
+  # An upstream issued slot remains a provisional receding-horizon MPC target
+  # while the ICV can still stop comfortably. Only a physical startup/crossing
+  # commitment freezes its absolute time; provisional replans do not consume
+  # the bounded safety-repair budget below.
+  # Write sub-step timing corrections through to the executable schedule, but
+  # do not let numerical changes below one 5 Hz control step spend a repair.
+  reservation_fixed_occupancy_retime_deadband_seconds: 0.2
+  # A still-stoppable slot revoke remains under roadside braking for three
+  # control frames before the next rolling solve may issue a replacement slot.
+  # This prevents a one-frame SUMO_NATIVE gap from undoing the safety response.
+  joint_stoppable_replan_hold_seconds: 0.6
+  # Bound control-attributed stopping. Handoffs are serialized across crossing
+  # streams so two explicitly stopped ICVs are never released in the same gap;
+  # same-stream and geometrically compatible vehicles remain concurrent.
+  no_regret_controlled_wait_budget_seconds: 3.0
+  # A native HDV following an observed queue head cannot independently occupy
+  # the junction first. Keep it in the scene/risk observation, but defer its
+  # hard occupancy until the leader enters or the physical queue gap opens.
+  joint_queue_causal_hdv_maximum_leader_gap_m: 12.0
+phase_scoring_weights:
+  served_vehicle_count: 100.0
+  total_waiting_time: 2.0
+  maximum_direction_wait: 2.0
+  hdv_disturbance: 25.0
+  phase_switch_cost: 15.0
+  downstream_space: 1000.0
+  safety_feasibility: 1000000.0
+safety:
+  minimum_leader_gap: 6.0
+  minimum_ttc: 1.5
+  minimum_pet: 1.5
+  downstream_min_space: 8.0
+  downstream_projection_seconds: 1.0
+  stop_line_buffer: 2.0
+  wait_stop_duration: 2.0
+  maximum_acceleration: 3.0
+  maximum_deceleration: -6.0
+grant:
+  max_vehicles_per_movement_per_cycle: 6
+  grant_validity_duration: 20.0
+  # Promote an old reservation before the 10 s authorized-stop supervisor
+  # fires, so later safe-gap insertions cannot repeatedly displace it.
+  maximum_wait_before_priority_boost: 4.0
+  maximum_consecutive_service: 6
+deadlock:
+  no_arrival_duration_threshold: 60.0
+  minimum_waiting_vehicle_count: 2
+  queue_non_decrease_window: 30.0
+metrics:
+  stopped_speed_threshold: 0.1
+  following_gap_threshold: 12.0
+  decelerating_acceleration_threshold: -0.5
+integration:
+  hdv_execution_mode: sumo_native
+  hdv_immediate_conflict_distance: 12.0
+  # Keep the learned/request observation zone at 50 m, while giving the
+  # rule planner a modest preview of native HDV priority.
+  hdv_priority_detection_distance: 60.0
+  # This independent preview is also activated briefly before a moving ICV
+  # crosses its comfortable stopping boundary. It must not become an 80 m
+  # sliding hard occupancy for every request, which causes reservation drift.
+  hdv_hard_safety_preview_distance_m: 80.0
+  hdv_hard_safety_preview_stopline_distance_m: 3.0
+  hdv_hard_safety_preview_speed_threshold_mps: 2.0
+  hdv_reaction_time_seconds: 1.0
+  hdv_comfortable_deceleration: 4.2
+  # Legal priority alone is insufficient for an ICV-first lock. The native
+  # HDV must still be able to yield at a comfortable, non-emergency rate. An
+  # exact SUMO foeResponse or a lane-resolved M/m link relation means that the
+  # native SUMO response is already active, so its proof uses braking distance
+  # without adding a second human-reaction interval.
+  joint_hdv_yield_comfortable_deceleration_mps2: 3.0
+  # A frozen first-arrival relation may shape an abortable ICV-first plan while
+  # the HDV can still yield comfortably. The ICV uses bounded acceleration until
+  # the native HDV has shown three consecutive 5 Hz deceleration samples over
+  # 0.6 s. At the irreversible bound, the live SUMO/TTC/PET gate either validates
+  # the no-stop trajectory or delegates that HDV-only pair to native arbitration.
+  # HDV speed and acceleration remain uncontrolled.
+  joint_approaching_hdv_yield_response_deceleration_mps2: -0.5
+  # A single strong braking observation is Prepare evidence only. The pair is
+  # committed only after the exact PET/physical gate validates the transaction;
+  # otherwise the bounded preview rolls back instead of entering a half-state.
+  joint_approaching_hdv_yield_immediate_response_deceleration_mps2: -1.0
+  joint_approaching_hdv_yield_response_duration_seconds: 0.6
+  # A geometrically safe HDV-first slot can still look like an ICV assertion to
+  # SUMO's native ROW model. Keep the prepared ICV rolling farther behind the
+  # slot until the native HDV response transaction resolves.
+  joint_pending_response_native_yield_buffer_seconds: 2.5
+  joint_arrival_precedence_pending_maximum_acceleration_mps2: 2.0
+  hdv_prediction_acceleration: 1.5
+  hdv_physical_yield_buffer_m: 2.0
+  # A creeping internal HDV counts as yielding only while it is not starting.
+  # Positive startup acceleration means its passage order is already committed.
+  joint_internal_hdv_yield_speed_threshold_mps: 0.5
+  joint_internal_hdv_yield_maximum_acceleration_mps2: 0.1
+  minimum_conflict_occupancy_seconds: 1.0
+  hdv_stop_application_distance: 0.0
+  block_hdv_immediate_conflicts_in_candidates: false
+  block_hdv_inside_conflicts_in_candidates: false
+  sumo_native_priority_authority: true
+  # Do not interrupt an active SUMO priority/yield deceleration when a
+  # reservation becomes available; transfer control only after it settles.
+  sumo_native_takeover_deceleration_threshold: -3.0
+  # A missed slot remains recoverable while SUMO waits for a legal gap. Once
+  # the gap is continuously verified, the roadside retimes that vehicle now
+  # and shifts only overlapping future conflict-point windows.
+  sumo_native_arbitration_max_lateness_seconds: 12.0
+  # Two consecutive 5 Hz observations are sufficient after the exact SUMO
+  # foe set, native priority, TTC, PET, occupancy, and leader checks all pass.
+  # A longer debounce lets a new conflicting arrival repeatedly close the gap
+  # one frame before handoff and can starve an already authorized ICV.
+  sumo_native_safe_open_handoff_seconds: 0.2
+  # A staged ICV may discover an earlier legal gap after SUMO serves an HDV.
+  # Reclaim it only after two consecutive 5 Hz exact-foe/TTC/PET checks. A
+  # younger, still-stoppable ICV reservation may be atomically shifted behind
+  # the reclaimed passage; committed reservations remain non-displaceable.
+  joint_stopped_safe_gap_reclaim_seconds: 0.2
+  # A rolling ICV remains inside the comfortable-stop envelope and is checked
+  # again every 0.2 s, so do not consume a fleeting verified gap with an extra
+  # debounce interval. All ROW, lane-geometry, TTC/PET and schedule gates stay
+  # mandatory on the release frame.
+  joint_rolling_safe_gap_reclaim_seconds: 0.0
+  # Required-stop ICVs stage upstream. When an exact native HDV gap satisfies
+  # the statutory hard floor but not the larger direct-control PET margin, the
+  # roadside keeps the grant while SUMO arbitrates only the final ROW crossing.
+  joint_staged_native_arbitration_distance_m: 12.5
+  # Handoff while the vehicle is still creeping, before a later conflicting
+  # arrival becomes physically non-displaceable. The motion layer remains
+  # acceleration bounded and SUMO continues longitudinal collision safety.
+  sumo_native_safe_handoff_speed_threshold: 2.0
+  # If an ICV and its legal-yield HDV foe have both stably stopped, release
+  # only the final unsignalized ROW arbitration to SUMO. The ICV remains a hard
+  # native occupancy in the ST graph; this is not a direct entry permission.
+  joint_mutual_stop_native_arbitration_minimum_hold_seconds: 0.4
+  joint_mutual_stop_hdv_maximum_stopline_distance_m: 3.0
+  # SUMO keeps collision-free car following. The roadside controls conflict
+  # timing, but must not turn a short same-stream leader gap into a virtual red.
+  sumo_native_longitudinal_safety: true
+  # Reservation/Dreamer controls arrival at the stop line. Once on an internal
+  # junction lane, or SUMO starts a near-entry stabilization brake, SUMO
+  # retains curvature-speed and car-following authority without restoring the
+  # junction-priority bit.
+  sumo_native_inside_longitudinal: true
+  sumo_native_longitudinal_stabilization_distance_m: 12.0
+  sumo_native_minimum_entry_speed_mps: 6.0
+  turn_braking_native_lock_distance_m: 20.0
+  turn_braking_native_lock_deceleration_mps2: -3.0
+  predictive_conflict_zone_release: true
+  # HDVs are never commanded by the roadside controller. Reserve around every
+  # observed native HDV trajectory, including vehicles SUMO may later yield.
+  reservation_include_all_approaching_hdv: true
+  # A reservation is provisional until the ICV is physically committed. When
+  # a native HDV enters the 50 m perception zone, revalidate and smoothly
+  # retime (or atomically revoke) every affected future ICV conflict interval.
+  rolling_fixed_occupancy_revalidation: true
+  # Without an executable reservation, leave legal junction arbitration to
+  # SUMO and do not impose a virtual red-light stop on the ICV.
+  ungranted_icv_sumo_native: true
+  icv_wait_control_mode: kinematic_stop
+parameter_status:
+  phase_scoring_weights: reservation_prior_only_v2
+  safety_thresholds: hard_authority
+  grant_parameters: vehicle_level_spatiotemporal_reservation_primary_v2
+  sensitivity_analysis_required: true

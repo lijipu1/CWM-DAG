@@ -1,0 +1,79 @@
+schema_version: v39_model_driven_curriculum_stage_v1
+stage_id: 0
+stage_name: causal_contract_smoke
+train_seeds: [7, 13, 21]
+validation_seeds: [42]
+max_iterations: 4
+episodes_per_seed: 1
+evaluation_repeats: 1
+random_service_probability: 0.65
+random_efss_boundary_probability: 0.50
+random_denial_hold_seconds: 2.0
+collection_exploration_std: 0.10
+optimization:
+  imagination_horizon: 40
+  world_model_updates: 180
+  actor_updates: 180
+  sequence_length: 16
+  batch_size: 8
+  validation_batch_size: 8
+  validation_sample_count: 64
+  safety_validation_sample_count: 16
+  validation_every: 20
+  world_model_learning_rate: 0.0001
+  active_reward_loss_weight: 5.0
+  safety_event_reward_loss_weight: 2.0
+  safety_priority_fraction: 0.25
+supervision:
+  plateau_patience: 3
+  minimum_score_improvement: 0.5
+  deadlock_consecutive_steps: 120
+  maximum_icv_wait_seconds: 30.0
+  unnecessary_wait_consecutive_steps: 25
+  authorized_stop_consecutive_steps: 50
+episode:
+  junction_id: "82"
+  run_type: v39_stage_0_contract
+  simulation_step: 0.2
+  warmup_seconds: 0
+  simulation_seconds: 90
+  cooldown_seconds: 45
+  traffic_level: v39_contract
+  target_vehicles_per_hour: 320
+  weibull_shape: 1.6
+  icv_penetration: 1.0
+  seed: 7
+  traffic: {penetration_assignment: exact}
+  route_generation:
+    extend_routes_upstream: true
+    spawn_distance_to_stop_line: 150.0
+    maximum_vehicle_count: 8
+    depart_speed_by_type: {ICV: max, HDV: max}
+  sumo: {backend: libsumo, allow_subprocess_fallback: false}
+  surrogate_safety:
+    enabled: true
+    measures: [TTC, DRAC, PET]
+    thresholds: [3.0, 3.0, 2.0]
+    range_m: 100.0
+    extra_time_seconds: 5.0
+  metrics:
+    queue_speed_threshold_mps: 0.1
+    stuck_speed_threshold_mps: 0.1
+    stuck_duration_threshold_seconds: 30
+  paths: {}
+  movement_probabilities:
+    E_L: 0.08333333333333333
+    E_S: 0.08333333333333333
+    E_R: 0.08333333333333333
+    S_L: 0.08333333333333333
+    S_S: 0.08333333333333333
+    S_R: 0.08333333333333333
+    W_L: 0.08333333333333333
+    W_S: 0.08333333333333333
+    W_R: 0.08333333333333333
+    N_L: 0.08333333333333333
+    N_S: 0.08333333333333333
+    N_R: 0.08333333333333337
+  vehicle_types:
+    ICV: {vClass: passenger, length: 5.0, minGap: 2.5, accel: 2.6, decel: 4.5, sigma: 0.0, maxSpeed: 13.89}
+    HDV: {vClass: passenger, length: 5.0, minGap: 2.5, accel: 2.4, decel: 4.2, sigma: 0.6, maxSpeed: 13.89}

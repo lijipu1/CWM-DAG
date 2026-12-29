@@ -1,0 +1,8 @@
+{
+  "source_sha256": "59e2e6db530c05e12f7913b8dd37a9bf8a26eb47fb0f2f2ceda71bdfa8db0a2a",
+  "target_sha256": "c27b1ef6ec43ccf62c6419eef0f086553668c200b92f664c58248295822b9d7c",
+  "east_waiting_retreat_m": 2.0,
+  "west_waiting_retreat_m": 2.0,
+  "evidence": "v356 seed37 repeat0: stopped east-left HDV/ICV swept by north-left HDV",
+  "unchanged_centerlines_lengths_connections_priority": true
+}

@@ -1,0 +1,31 @@
+{
+  "expressions": {
+    "vehicle_interference_weight": "1 + 0.5 * features[\"icv_followers\"] + 1.5 * features[\"hdv_followers\"] + 0.15 * min(20, max(0, features[\"starvation_s\"])) + 1 / (0.1 + max(0, features[\"regret_slack\"]))",
+    "pair_split_preference": "0.5 + 0.15 * tanh((u_feat[\"starvation_s\"] - v_feat[\"starvation_s\"]) / 5)",
+    "cooperative_priority_bonus": "0.1 * tanh((u_feat[\"starvation_s\"] - v_feat[\"starvation_s\"]) / 5)",
+    "net_benefit_threshold_s": "0.25 - 0.1 * tanh((u_feat[\"icv_followers\"] + v_feat[\"icv_followers\"]) / 3)"
+  },
+  "bounds": {
+    "vehicle_interference_weight": [
+      0.1,
+      20.0
+    ],
+    "pair_split_preference": [
+      0.0,
+      1.0
+    ],
+    "cooperative_priority_bonus": [
+      -1.0,
+      1.0
+    ],
+    "net_benefit_threshold_s": [
+      0.1,
+      1.5
+    ]
+  },
+  "proposal": 1,
+  "origin": "Assistant-authored symbolic proposal; no external API call or measured improvement is claimed.",
+  "purpose": "Queue and overdue weighting across the disjoint multi-demand development episodes",
+  "evaluated": false,
+  "selected": false
+}

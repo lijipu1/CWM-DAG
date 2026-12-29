@@ -1,0 +1,13 @@
+# Slow-loop regime supervisor backed by the local Qwen3-14B (GPTQ-Int4, vLLM).
+# Same summary, period, latency and 120 s dwell as supervisor_rule_dwell.yaml.
+backend: openai_compatible
+endpoint: http://127.0.0.1:8848/v1/chat/completions
+model: qwen3-14b-gptq
+period_s: 30.0
+latency_s: 10.0
+min_dwell_s: 120
+max_tokens: 200
+timeout_s: 300
+extra_body:
+  chat_template_kwargs:
+    enable_thinking: false

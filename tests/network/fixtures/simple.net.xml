@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<net version="1.20">
+  <junction id="north" type="dead_end" x="0.00" y="100.00" incLanes="" intLanes=""/>
+  <junction id="east" type="dead_end" x="100.00" y="0.00" incLanes="" intLanes=""/>
+  <junction id="south" type="dead_end" x="0.00" y="-100.00" incLanes="" intLanes=""/>
+  <junction id="west" type="dead_end" x="-100.00" y="0.00" incLanes="" intLanes=""/>
+  <junction id="114" type="priority" x="0.00" y="0.00"
+    incLanes="north_in_0 east_in_0 south_in_0 west_in_0"
+    intLanes=":114_0_0 :114_1_0 :114_2_0 :114_3_0 :114_4_0 :114_5_0 :114_6_0 :114_7_0 :114_8_0 :114_9_0 :114_10_0 :114_11_0"/>
+
+  <edge id="north_in" from="north" to="114"><lane id="north_in_0" index="0" speed="13.89" length="100.00" shape="0.00,100.00 0.00,0.00"/></edge>
+  <edge id="east_in" from="east" to="114"><lane id="east_in_0" index="0" speed="13.89" length="100.00" shape="100.00,0.00 0.00,0.00"/></edge>
+  <edge id="south_in" from="south" to="114"><lane id="south_in_0" index="0" speed="13.89" length="100.00" shape="0.00,-100.00 0.00,0.00"/></edge>
+  <edge id="west_in" from="west" to="114"><lane id="west_in_0" index="0" speed="13.89" length="100.00" shape="-100.00,0.00 0.00,0.00"/></edge>
+
+  <edge id="north_out" from="114" to="north"><lane id="north_out_0" index="0" speed="13.89" length="100.00" shape="0.00,0.00 0.00,100.00"/></edge>
+  <edge id="east_out" from="114" to="east"><lane id="east_out_0" index="0" speed="13.89" length="100.00" shape="0.00,0.00 100.00,0.00"/></edge>
+  <edge id="south_out" from="114" to="south"><lane id="south_out_0" index="0" speed="13.89" length="100.00" shape="0.00,0.00 0.00,-100.00"/></edge>
+  <edge id="west_out" from="114" to="west"><lane id="west_out_0" index="0" speed="13.89" length="100.00" shape="0.00,0.00 -100.00,0.00"/></edge>
+
+  <connection from="north_in" to="west_out" fromLane="0" toLane="0" via=":114_0_0" dir="l" state="M"/>
+  <connection from="north_in" to="south_out" fromLane="0" toLane="0" via=":114_1_0" dir="s" state="M"/>
+  <connection from="north_in" to="east_out" fromLane="0" toLane="0" via=":114_2_0" dir="r" state="M"/>
+  <connection from="east_in" to="north_out" fromLane="0" toLane="0" via=":114_3_0" dir="l" state="M"/>
+  <connection from="east_in" to="west_out" fromLane="0" toLane="0" via=":114_4_0" dir="s" state="M"/>
+  <connection from="east_in" to="south_out" fromLane="0" toLane="0" via=":114_5_0" dir="r" state="M"/>
+  <connection from="south_in" to="east_out" fromLane="0" toLane="0" via=":114_6_0" dir="l" state="M"/>
+  <connection from="south_in" to="north_out" fromLane="0" toLane="0" via=":114_7_0" dir="s" state="M"/>
+  <connection from="south_in" to="west_out" fromLane="0" toLane="0" via=":114_8_0" dir="r" state="M"/>
+  <connection from="west_in" to="south_out" fromLane="0" toLane="0" via=":114_9_0" dir="l" state="M"/>
+  <connection from="west_in" to="east_out" fromLane="0" toLane="0" via=":114_10_0" dir="s" state="M"/>
+  <connection from="west_in" to="north_out" fromLane="0" toLane="0" via=":114_11_0" dir="r" state="M"/>
+</net>

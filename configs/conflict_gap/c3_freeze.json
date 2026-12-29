@@ -1,0 +1,98 @@
+{
+ "frozen_at": "2026-11-11T23:45+08:00",
+ "c3": "configs/conflict_gap/wm_c2c_frozen.yaml (default hand-written operators, no policy_operators_path)",
+ "decision": "Neither the LLM arm nor the random arm beat c2c on the selection set (seeds 1037-1048, 1200/1400 x p60/p80/p100, 72 pairs); by the pre-registered rule no searched operator is promoted, so c3 = c2c.",
+ "selection": [
+  {
+   "tag": "c2",
+   "fitness": -3.5599,
+   "pass": 2,
+   "safety_fail": 0,
+   "over2": 292,
+   "icv_improve_pct": 54.7,
+   "hdv_improve_pct": 6.6,
+   "icv_crit": 770
+  },
+  {
+   "tag": "llm_e008",
+   "fitness": -3.5659,
+   "pass": 2,
+   "safety_fail": 0,
+   "over2": 279,
+   "icv_improve_pct": 54.6,
+   "hdv_improve_pct": 6.7,
+   "icv_crit": 768
+  },
+  {
+   "tag": "llm_e001",
+   "fitness": -3.5599,
+   "pass": 2,
+   "safety_fail": 0,
+   "over2": 292,
+   "icv_improve_pct": 54.7,
+   "hdv_improve_pct": 6.6,
+   "icv_crit": 770
+  },
+  {
+   "tag": "random_e009",
+   "fitness": -3.9982,
+   "pass": 2,
+   "safety_fail": 0,
+   "over2": 286,
+   "icv_improve_pct": 54.3,
+   "hdv_improve_pct": 6.4,
+   "icv_crit": 787
+  },
+  {
+   "tag": "random_e013",
+   "fitness": -4.616,
+   "pass": 3,
+   "safety_fail": 0,
+   "over2": 303,
+   "icv_improve_pct": 53.1,
+   "hdv_improve_pct": 6.3,
+   "icv_crit": 792
+  }
+ ],
+ "git_head": "86b5a62dcfd4c071a5afe51529c56d13b291d0ad",
+ "sha256": {
+  "src/control/conflict_gap_controller.py": "bcc6ec8b52d6e74439c11806741c091f3a477d978ce8cedf2564368811b6c45f",
+  "src/control/policy_operators.py": "8ed7559d6a02441f61c00a84d48d152b191d22ca85d57ab95895b8d76f794f8a",
+  "configs/conflict_gap/wm_c2c_frozen.yaml": "b54011d5d2f02531f58d8eb3ae1f98b51b558d3c1bdc386b4774d5d7a41dd02e",
+  "configs/conflict_gap/wm_c1c_frozen.yaml": "78ca4bb87acfba9850887e8f6fabfb041711e6df82b3943d82817f366af7fdac",
+  "configs/conflict_gap/wm_r6_frozen.yaml": "f0b7a0fd11f8a8e6b8419f5e776c77a0fe8464a08e0694b45194709458c1044b",
+  "configs/conflict_gap/wm_r4a_frozen.yaml": "30feb3b64e03194b35d3def923d6b8400da07bd843d5d701e63ec4aca19d70ff",
+  "configs/conflict_gap/wm_r4b_frozen.yaml": "bd2fbe7812e8540afd0499956e4dad4ad2f7b8a63cbb2ffa289c7268446ae77a"
+ },
+ "final_validation": {
+  "seeds": [
+   7001,
+   7102,
+   7203,
+   7304
+  ],
+  "flows": [
+   1400,
+   1200,
+   800
+  ],
+  "penetrations": [
+   0.1,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0
+  ],
+  "variants": [
+   "c3=c2c",
+   "c1c",
+   "r6",
+   "r4a",
+   "r4b",
+   "V348/v142+V235 (hist_eval.sh)"
+  ],
+  "llm_service": "off during runs"
+ },
+ "default_unchanged": "V348/v142 + V235 remains the default; acceptance thresholds unchanged."
+}

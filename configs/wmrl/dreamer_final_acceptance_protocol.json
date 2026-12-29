@@ -1,0 +1,69 @@
+{
+  "schema": "dreamer_final_acceptance_v1",
+  "purpose": "Freeze scope before using blind seeds; curriculum success alone is not final acceptance",
+  "required_curriculum_stages": 6,
+  "development_seeds": [
+    1061,
+    1062,
+    1063,
+    1064,
+    1065,
+    1066,
+    1067,
+    1068,
+    1069,
+    1070,
+    1071,
+    1072
+  ],
+  "blind_seeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012
+  ],
+  "flows": [
+    800,
+    1000,
+    1200,
+    1400
+  ],
+  "penetrations": [
+    0.1,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "movements": "all twelve physical movements",
+  "evaluation_modes": [
+    "sample",
+    "mean_stress"
+  ],
+  "comparators": [
+    "paired SUMO native",
+    "zero-residual CGC with identical safety and delay contract"
+  ],
+  "expected_cases_per_mode_per_split": 288,
+  "formal_acceptance_implementation": "src/evaluation/paired_penetration.py::aggregate_paired_matrix",
+  "requirements": [
+    "All requested cases present; no censored failures or unfinished vehicles",
+    "All original safety, ICV tail, HDV externality and completion gates unchanged",
+    "Original aggregate significance and penetration trend criteria evaluated per flow and full matrix, for both policy modes",
+    "Zero-residual comparison reports whether the actor adds benefit; no attribution of CGC-only benefit to RL",
+    "Checkpoint, model/optimizer state identity, source, configuration and environment frozen before blind use",
+    "Development full matrix before blind evaluation; blind results never enter replay or repeated tuning",
+    "LLM contribution requires matched no-language curriculum/compute/data ablation; calls alone do not establish gain"
+  ],
+  "historical_defaults_replaced": false,
+  "blind_use_currently_authorized_by_readiness": false
+}

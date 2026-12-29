@@ -1,0 +1,30 @@
+{
+  "expressions": {
+    "vehicle_interference_weight": "1 + 0.25 * features[\"icv_followers\"] + 1.5 * features[\"hdv_followers\"] + 1 / (0.1 + max(0, features[\"regret_slack\"]))",
+    "pair_split_preference": "0.5 - 0.15 * clip(u_feat[\"icv_followers\"] + v_feat[\"icv_followers\"] - 2, 0, 1) * tanh((u_feat[\"starvation_s\"] - v_feat[\"starvation_s\"]) / 5)",
+    "cooperative_priority_bonus": "0",
+    "net_benefit_threshold_s": "0.25"
+  },
+  "bounds": {
+    "vehicle_interference_weight": [
+      0.1,
+      20.0
+    ],
+    "pair_split_preference": [
+      0.0,
+      1.0
+    ],
+    "cooperative_priority_bonus": [
+      -1.0,
+      1.0
+    ],
+    "net_benefit_threshold_s": [
+      0.1,
+      1.5
+    ]
+  },
+  "evaluated": false,
+  "selected": false,
+  "origin": "Assistant-authored pressure-gated mutation",
+  "feedback": "Round one changed several functions together and showed small low-flow regressions. This round isolates one physical effect per candidate. No official evaluation outcomes used."
+}

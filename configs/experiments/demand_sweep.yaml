@@ -1,0 +1,71 @@
+junction_id: "82"
+simulation_step: 1.0
+warmup_seconds: 300
+simulation_seconds: 900
+cooldown_seconds: 300
+traffic_level: demand_sweep
+target_vehicles_per_hour: 400
+weibull_shape: 1.6
+icv_penetration: 0.5
+seed: 7
+
+traffic:
+  penetration_assignment: exact
+
+sumo:
+  backend: libsumo
+  allow_subprocess_fallback: false
+
+demand_sweep:
+  demand_levels:
+    - 400
+    - 600
+    - 800
+    - 1000
+    - 1200
+    - 1400
+    - 1600
+    - 1800
+    - 2000
+  completion_ratio_threshold: 0.99
+  queue_growth_slope_threshold: 0.01
+  output_dir: outputs/traffic_calibration
+
+paths:
+  net_file: data/sumo/chongqing_full.net.xml
+  movement_map: data/metadata/movement_map.json
+  route_file: outputs/traffic_calibration/base/demand_sweep.rou.xml
+  generation_summary: outputs/traffic_calibration/base/traffic_generation_summary.json
+  output_dir: outputs/traffic_calibration/base
+
+movement_probabilities:
+  E_L: 0.08333333333333333
+  E_S: 0.08333333333333333
+  E_R: 0.08333333333333333
+  S_L: 0.08333333333333333
+  S_S: 0.08333333333333333
+  S_R: 0.08333333333333333
+  W_L: 0.08333333333333333
+  W_S: 0.08333333333333333
+  W_R: 0.08333333333333333
+  N_L: 0.08333333333333333
+  N_S: 0.08333333333333333
+  N_R: 0.08333333333333337
+
+vehicle_types:
+  ICV:
+    vClass: passenger
+    length: 5.00
+    minGap: 2.50
+    accel: 2.60
+    decel: 4.50
+    sigma: 0.50
+    maxSpeed: 13.89
+  HDV:
+    vClass: passenger
+    length: 5.00
+    minGap: 2.50
+    accel: 2.40
+    decel: 4.20
+    sigma: 0.60
+    maxSpeed: 13.89

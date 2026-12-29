@@ -1,0 +1,11 @@
+Warning: Found sharp turn with radius 5.80 at the end of edge '-50#0'.
+Warning: Found sharp turn with radius 2.78 at the end of edge '-50#1'.
+Warning: Found sharp turn with radius 5.80 at the start of edge '50#0'.
+Warning: Found sharp turn with radius 2.78 at the start of edge '50#1'.
+Warning: Lane '-46#3_0' is not connected from any incoming edge at junction '46#3'.
+Warning: Lane '-50#2_0' is not connected from any incoming edge at junction '50#2'.
+Warning: Lane '-50#2_1' is not connected from any incoming edge at junction '50#2'.
+Warning: Lane '-55#2_0' is not connected from any incoming edge at junction '55#2'.
+Warning: Lane '-6#0_0' is not connected from any incoming edge at junction '6.18'.
+Warning: Speed of straight connection '-50#1_0->-50#2_2' reduced by 6.00 due to turning radius of 25.65 (length=7.31, angle=31.90).
+Warning: 10 total messages of type: Lane '%' is not connected from any incoming edge at junction '%'.

@@ -1,0 +1,25 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Simulation outputs & temporary files
+outputs/
+.runtime_tmp/
+tmp/
+*.log
+*.tmp
+
+# Manuscripts, papers, and rendered figures (strictly excluded)
+*.docx
+*.doc
+*.pdf
+*.tex
+*.bib
+paper_trc/
+figures/
+reports/
+docs/
